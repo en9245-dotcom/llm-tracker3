@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-02T05:24+09:00",
+  "updated": "2026-12-02T07:14+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-85f65d7fb2",
+      "source": "뽐뿌",
+      "title": "[네이버] 신라면 20입/신신안너짜/프링글스 12입 외 (다양/무료)",
+      "shop": "네이버",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753307",
+      "published": "2026-12-02T05:25+09:00"
+    },
+    {
+      "id": "pp-57253cce69",
+      "source": "뽐뿌",
+      "title": "[토스] 배스킨라빈스 피스타치오 크림 모찌 파이, 22g, 12개입, 3개(11,120/무료배송)",
+      "shop": "토스",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753306",
+      "published": "2026-12-02T05:23+09:00"
+    },
     {
       "id": "pp-ec3fbbff28",
       "source": "뽐뿌",
@@ -1148,17 +1170,6 @@
       "published": "2026-11-26T04:31+09:00"
     },
     {
-      "id": "gn-b04aefb9fa",
-      "source": "뉴스",
-      "title": "LG 울트라기어 27GX700A-B 게이밍 모니터 블랙 프라이데이 $200 할인",
-      "shop": "games.gg",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQbUFXdEJLRVItM0Q2T1k5X0pLQUpsSUc0bDBWU2Y4TWIxME5hd21yZlR4TVRoU0N0UDdCbi10bGRiWjNNT2xrMTZoQURJN3c0eHBCNnNpUmZKYlBBUlg2VFJYZGc1RzBQR0xvOFE2bjRRNFZJb2xLQVNBcDg0NUw1SmpOYjA0dzdnUlJfSG9IRjhUb1JDSlF3Q1VhODdMeTQ2ZUJuNDdrVEQzUUU5N09CRlhfeGpBN1A2WnU5bmVFM1N1LWNOamhqclRtZ3pGT2lEY09RNUowaXY1U2JScWRKZnptTU9YME5fdFZ6dHZiemxNd29zNGUyeDUyZEVNbTZLQ1J0ME1oenRHbjVpN1JpdHJKSnNNbG13TWdfcw?oc=5",
-      "published": "2026-11-26T04:31+09:00"
-    },
-    {
       "id": "gn-89d0c41805",
       "source": "뉴스",
       "title": "에이서 니트로 V 블랙 프라이데이 특가, RTX 5050 모델 255달러 할인 판매 정보",
@@ -1167,6 +1178,17 @@
       "category": "에이서 할인",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOZUhydWdaX1Zrb1BxNzVvM2lvNXRTc0JXQWRZWG9YcGNodng3TnJpMDl1eVhXWmpBVnBlc1lULXdOWXhPMWhlN2Z6ZWExX09hMTJGaGNCR19qWlhrSk9yVHlJTy1hc2ZUX295cWMzMjlwZndSRTBqZC00WlFfbFAzaVlJc0FEQnB1OUlsSi1aN3B5Z1duWS1mclRXblRhM3dwVHlQRDB0OV8tUGw0SGlxVjB4WEtmTkJGQy1qRndYSGNUUmtsai1yUFJMMjlaQUdpcG1nVG43ZXpkdXhTNW4ycm5GZGZHQU9Xa1JLSk1JdjJ6N3E3VFVldFJHNDZPdExSSkhWaVB0dHhBMURzR1RVVmhYV1pPN1lYMVM4UHFRX0Y1eUt6SDlmUVZyYXY5MGtTZF92T25vVEYzbHN3eGJtcmZkblpHb0xRaWs0VDU0bHZOMzNyajkyanF3SUF1QTczaUZsUW5VUXlzMVZGb3hQbw?oc=5",
+      "published": "2026-11-26T04:31+09:00"
+    },
+    {
+      "id": "gn-b04aefb9fa",
+      "source": "뉴스",
+      "title": "LG 울트라기어 27GX700A-B 게이밍 모니터 블랙 프라이데이 $200 할인",
+      "shop": "games.gg",
+      "price": "",
+      "category": "LG 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQbUFXdEJLRVItM0Q2T1k5X0pLQUpsSUc0bDBWU2Y4TWIxME5hd21yZlR4TVRoU0N0UDdCbi10bGRiWjNNT2xrMTZoQURJN3c0eHBCNnNpUmZKYlBBUlg2VFJYZGc1RzBQR0xvOFE2bjRRNFZJb2xLQVNBcDg0NUw1SmpOYjA0dzdnUlJfSG9IRjhUb1JDSlF3Q1VhODdMeTQ2ZUJuNDdrVEQzUUU5N09CRlhfeGpBN1A2WnU5bmVFM1N1LWNOamhqclRtZ3pGT2lEY09RNUowaXY1U2JScWRKZnptTU9YME5fdFZ6dHZiemxNd29zNGUyeDUyZEVNbTZLQ1J0ME1oenRHbjVpN1JpdHJKSnNNbG13TWdfcw?oc=5",
       "published": "2026-11-26T04:31+09:00"
     },
     {
@@ -1219,7 +1241,7 @@
       "title": "연중 최대 할인제 나선 삼성·LG, 가전 불황 속 실적 방어 총력전",
       "shop": "글로벌이코노믹",
       "price": "",
-      "category": "삼성 할인",
+      "category": "LG 할인",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUF5Nmc3RHMyeUxZa2g0bWxVSlJILWFZYjM2VEJ0eXZBT1pBbXktQnpxTVdoSlE3c3ZYZ0pjRlJGNTI0STBKSklBLXlQd3BxY3FzWlo4bmxNbzViZG4zbkYwTi0wbkhXRzIxdnFkRmtjdFJsckJoUm9iVVB2X0FjVWhONlZvUQ?oc=5",
       "published": "2026-11-25T14:44+09:00"
