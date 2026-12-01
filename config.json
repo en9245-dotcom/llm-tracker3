@@ -1,0 +1,11 @@
+{
+  "keywords": ["데스크탑", "삼성", "ASUS", "LG", "MSI", "HP", "DELL", "레노버", "에이서", "기가바이트"],
+  "ppomppu": {
+    "rss": "https://www.ppomppu.co.kr/rss.php?id=ppomppu"
+  },
+  "google_news": {
+    "queries": ["데스크탑 할인", "삼성 할인", "ASUS 할인", "LG 할인", "MSI 할인", "HP 할인", "DELL 할인", "레노버 할인", "에이서 할인", "기가바이트 할인"]
+  },
+  "keep_days": 7,
+  "max_items": 300
+}

@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Update Tracker — 핫딜 트래커</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root {
+    --primary: #73F3C3;
+    --primary-hover: #5FE8B5;
+    --on-primary: #191F28;
+    --primary-soft: #E8FDF5;
+    --primary-text: #0B7A55;
+    --bg: #FFFFFF;
+    --surface: #F2F4F6;
+    --surface-hover: #E5E8EB;
+    --ink: #191F28;
+    --muted: #4E5968;
+    --subtle: #8B95A1;
+    --error: #C8363B;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Noto Sans KR', sans-serif; -webkit-font-smoothing: antialiased; }
+  button, select { font-family: inherit; }
+  button { cursor: pointer; }
+  button:disabled { opacity: .4; cursor: default; }
+  button:focus-visible, select:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  a { color: var(--ink); }
+  a:hover { color: var(--primary-text); }
+
+  main { max-width: 1200px; margin: 0 auto; padding: 40px 24px 64px; box-sizing: content-box; display: flex; flex-direction: column; gap: 24px; }
+  header { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+  .brand { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  h1 { margin: 0; font-family: 'Pretendard', 'Noto Sans KR', sans-serif; font-size: 28px; font-weight: 700; line-height: 1.3; letter-spacing: -0.02em; }
+  .last { margin: 0; font-size: 12px; line-height: 1.5; color: var(--muted); }
+
+  .box { background: var(--surface); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; overflow: hidden; }
+  .tags.collapsed { max-height: 72px; }
+  .chip { display: flex; align-items: center; gap: 2px; height: 32px; padding: 0 4px 0 12px; border-radius: 8px; background: var(--bg); transition: background-color .15s, box-shadow .15s, transform .15s; }
+  .chip.sel { background: var(--primary); }
+  .chip-k, .chip-ex { height: 32px; padding: 0; border: 0; background: transparent; color: var(--ink); font-size: 13px; font-weight: 500; line-height: 1.5; white-space: nowrap; }
+  .chip-ex { padding-left: 6px; color: var(--muted); }
+
+  .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+  .group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .group.end { justify-content: flex-end; gap: 12px; }
+  .btn { height: 44px; padding: 0 16px; border: 0; border-radius: 12px; font-size: 15px; line-height: 1.6; transition: background-color .15s; }
+  .btn-pri { background: var(--primary); color: var(--on-primary); font-weight: 500; }
+  .btn-pri:hover:not(:disabled) { background: var(--primary-hover); }
+  .btn-sec { background: var(--surface); color: var(--ink); }
+  .btn-sec.on-surface { background: var(--bg); }
+  .btn-sec:hover:not(:disabled) { background: var(--surface-hover); }
+  .btn-icon { width: 44px; padding: 0; display: flex; align-items: center; justify-content: center; }
+  .btn-text { height: 44px; display: flex; align-items: center; gap: 4px; padding: 0 8px; border: 0; background: transparent; color: var(--muted); font-size: 14px; line-height: 1.55; }
+  .btn-text:hover { color: var(--ink); }
+  .chev { transition: transform .15s; }
+  .chev.up { transform: rotate(180deg); }
+
+  .select { position: relative; }
+  .select select { appearance: none; -webkit-appearance: none; height: 44px; padding: 0 40px 0 16px; border: 0; border-radius: 12px; background: var(--surface); color: var(--ink); font-size: 15px; line-height: 1.6; cursor: pointer; transition: background-color .15s; }
+  .select.on-surface select { background: var(--bg); }
+  .select select:hover { background: var(--surface-hover); }
+  .select svg { position: absolute; right: 12px; top: 12px; pointer-events: none; }
+
+  .status { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+  .bar { width: 160px; height: 4px; border-radius: 2px; background: var(--bg); overflow: hidden; }
+  .bar > div { height: 4px; background: var(--ink); transition: width .12s linear; }
+  .note { margin: 0; font-size: 14px; line-height: 1.55; color: var(--muted); }
+  .empty-kw { margin: 0; padding: 8px 0; text-align: center; font-size: 15px; line-height: 1.6; color: var(--muted); }
+
+  .sug { background: var(--surface); border-radius: 16px; padding: 20px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; }
+  .sug-body { display: flex; flex-direction: column; gap: 4px; flex: 1 1 480px; min-width: 0; }
+  .sug-cause { margin: 0; font-size: 15px; line-height: 1.6; }
+  .sug-title { margin: 0; font-size: 16px; font-weight: 800; line-height: 1.45; }
+  .sug-ev { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 2px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+
+  .board-wrap { display: flex; flex-direction: column; gap: 16px; }
+  .board { display: flex; align-items: flex-start; gap: 16px; overflow-x: auto; padding-bottom: 4px; scroll-behavior: smooth; scrollbar-width: none; }
+  .board::-webkit-scrollbar { display: none; }
+  .col { flex: 0 0 320px; width: 320px; background: var(--surface); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .col-head { display: flex; align-items: baseline; gap: 8px; padding: 0 4px; }
+  .col-head h2 { margin: 0; font-size: 18px; font-weight: 800; line-height: 1.4; letter-spacing: -0.01em; }
+  .label { font-size: 13px; font-weight: 500; line-height: 1.5; color: var(--muted); }
+  .cards { display: flex; flex-direction: column; gap: 8px; }
+  .col-empty { margin: 0; padding: 8px 4px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+
+  .card { position: relative; background: var(--bg); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+  .card h3 { margin: 0; font-size: 16px; font-weight: 800; line-height: 1.45; }
+  .card-link { color: var(--ink); text-decoration: none; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card-link:hover { color: var(--ink); }
+  .card-link::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
+  .card-link:focus-visible { outline: none; }
+  .card-link:focus-visible::after { box-shadow: 0 0 0 2px var(--ink); }
+  .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .orig { font-size: 13px; font-weight: 500; line-height: 1.5; }
+  .card:hover .orig { color: var(--primary-text); text-decoration: underline; }
+  .above { position: relative; z-index: 1; }
+  .sim-btn { display: flex; align-items: center; gap: 2px; height: 28px; padding: 0 4px; margin-right: -4px; border: 0; border-radius: 6px; background: transparent; color: var(--muted); font-size: 13px; font-weight: 500; line-height: 1.5; }
+  .sim-btn:hover { color: var(--ink); }
+  .sim { margin: 0; padding: 8px 0 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.55; }
+  .sim a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+  .sim a:hover { color: var(--primary-text); }
+
+  .sk { background: var(--bg); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .sk div { height: 16px; border-radius: 4px; background: var(--surface); }
+
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <h1>Update Tracker</h1>
+      <p class="last" id="last"></p>
+      <p class="last" id="ai-diag" role="status"></p>
+    </div>
+  </header>
+  <div id="app" style="display: contents"></div>
+</main>
+
+<!-- 번역(한↔영)과 on-device LLM 준비·진단. 아래 메인 스크립트보다 먼저 불러와야 해요 -->
+<script src="js/translator-ko.js"></script>
+<script src="js/ai.js"></script>
+<script>
+/* ──────────────────────────────────────────────────────────
+ * 설정: config.json의 keywords를 사용하고, data/data.json (수집 결과)을 키워드별 카드로 바꿔요.
+ * data.json 형식: { updated, items: [{ id, source: '뽐뿌'|'뉴스', title, shop, price, link, published }] }
+ * 1차 거르기: 키워드가 제목에 들어 있는 글만 그 키워드 칸에 넣어요 (띄어쓰기·대소문자 무시)
+ * 2차 거르기: "관심사에 맞는 글만 보기"를 누르면 AI가 판단해요 (아래 LLM 판단)
+ * ────────────────────────────────────────────────────────── */
+const CONFIG_URL = 'config.json';
+const DATA_URL = 'data/data.json';
+let ITEMS = [];            // data.json의 items 그대로
+let DATA_UPDATED = null;   // data.json의 updated (마지막 수집 시각)
+let dataError = null;
+let configError = null;
+let configLoading = true;
+let loading = true;        // data.json을 읽는 동안에만 스켈레톤 카드를 보여줘요
+
+const norm = (s) => String(s).toLowerCase().replace(/\s+/g, '');
+const mmdd = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : `${d.getMonth() + 1}.${String(d.getDate()).padStart(2, '0')}`; };
+
+// 키워드 × 글 → 카드 목록. 같은 글이 여러 키워드에 걸리면 키워드마다 카드가 생겨요 (id = 글id|키워드)
+let dealsMemo = { key: null, list: [] };
+function allDeals() {
+  const key = state.keywords.join('\u0001') + '|' + ITEMS.length;
+  if (dealsMemo.key === key) return dealsMemo.list;
+  const list = [];
+  for (const kw of state.keywords) {
+    for (const it of ITEMS) {
+      if (!norm(it.title).includes(norm(kw))) continue;
+      list.push({
+        id: it.id + '|' + kw, kw, src: it.source, title: it.title, url: it.link,
+        start: mmdd(it.published), end: null, ts: it.published || '', similar: []
+      });
+    }
+  }
+  dealsMemo = { key, list };
+  return list;
+}
+
+async function loadConfig() {
+  try {
+    const res = await fetch(CONFIG_URL, { cache: 'no-store' });
+    if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
+    const config = await res.json();
+    if (!Array.isArray(config.keywords) || config.keywords.some((kw) => typeof kw !== 'string' || !kw.trim())) {
+      throw new Error('config.json에 비어 있지 않은 keywords 배열이 필요해요');
+    }
+    state.keywords = [...new Set(config.keywords.map((kw) => kw.trim()))];
+    state.selected = state.selected.filter((kw) => state.keywords.includes(kw));
+    configError = null;
+  } catch (e) {
+    configError = e instanceof Error ? e.message : String(e);
+  }
+  configLoading = false;
+  persist();
+  render();
+}
+
+async function loadData() {
+  try {
+    const res = await fetch(DATA_URL, { cache: 'no-store' });
+    if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
+    const data = await res.json();
+    ITEMS = Array.isArray(data.items) ? data.items : [];
+    DATA_UPDATED = data.updated || null;
+    dataError = null;
+  } catch (e) {
+    dataError = e.message;
+  }
+  loading = false;
+  updateLast();
+  render();
+}
+
+/* 키워드 개선 에이전트 제안 (더미). canApply:false 는 repo 설정을 바꿔야 하는 제안이에요. */
+const SUGGESTIONS = [
+  { id:'s-vacuum-overseas', kw:'청소기', word:'해외', canApply:true,
+    cause:'‘청소기’에 해외 직구 기사가 섞여 있어요', title:'제외어 ‘해외’를 추가하면 3개가 빠져요' },
+  { id:'s-monitor-repo', kw:'모니터', canApply:false,
+    cause:'‘모니터’ 뉴스에 업계 동향 기사가 많이 걸러졌어요', title:'repo 설정에서 ‘모니터’를 ‘모니터 할인’으로 바꿔보세요',
+    evidence:['모니터 패널 가격 3개월 연속 하락','글로벌 모니터 출하량, 전년보다 늘어'] }
+];
+
+/* Prompt API(ai.js)와 Translator API(translator-ko.js)가 둘 다 있어야 판단할 수 있어요. */
+const LLM_SUPPORTED = AI.isSupported() && KoTranslate.isSupported();
+const STORE_KEY = 'update-tracker:v1';
+
+/* ────────────────────────── 상태 ────────────────────────── */
+const saved = (() => { try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch (e) { return {}; } })();
+const state = {
+  keywords: [],                                                // config.json의 키워드 목록
+  selected: Array.isArray(saved.selected) ? saved.selected : [], // 선택한 키워드
+  kwSort: ['asc', 'desc'].includes(saved.kwSort) ? saved.kwSort : 'config',
+  dealSort: saved.dealSort || 'start',                         // start(최신순, 기본) | end
+  expanded: !!saved.expanded,                                  // 태그 박스 펼침
+  aiCache: saved.aiCache || {},                              // { dealId: { relevant, price, discount } } (예전 형식: true | false)
+  excludes: saved.excludes || {},                              // { 키워드: [제외어] }
+  dismissed: saved.dismissed || [],                            // 닫은 제안 id
+  // 저장하지 않는 상태
+  // llm: idle | downloading(모델 받는 중) | judging(판단 중) | on(거른 결과 보기)
+  llm: 'idle', dl: 0, judged: 0, toJudge: 0, reapplying: false, open: {}
+};
+function persist() {
+  const { selected, kwSort, dealSort, expanded, aiCache, excludes, dismissed } = state;
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({ selected, kwSort, dealSort, expanded, aiCache, excludes, dismissed })); } catch (e) {}
+}
+function set(patch) { Object.assign(state, patch); persist(); render(); }
+
+/* ────────────────────────── 유틸 ────────────────────────── */
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+const num = (d) => { if (!d) return 0; const [m, day] = d.split('.'); return +m * 100 + +day; };
+const icon = {
+  chev: (up) => `<svg aria-hidden="true" class="chev${up ? ' up' : ''}" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>`,
+  left: '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>',
+  right: '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+};
+
+function sortedKeywords() {
+  const list = state.keywords.slice();
+  if (state.kwSort === 'asc') list.sort((a, b) => a.localeCompare(b, 'ko'));
+  if (state.kwSort === 'desc') list.sort((a, b) => b.localeCompare(a, 'ko'));
+  return list;
+}
+function isExcluded(d) { return (state.excludes[d.kw] || []).some((w) => d.title.includes(w)); }
+function isHiddenByLlm(d) {
+  const v = state.aiCache[d.id];
+  return state.llm !== 'idle' && (v === false || v?.relevant === false);
+}
+function dealsFor(kw) {
+  const items = allDeals().filter((d) => d.kw === kw && !isExcluded(d) && !isHiddenByLlm(d));
+  const time = (d) => Date.parse(d.ts) || 0;
+  const newer = (a, b) => time(b) - time(a);   // 최신 글이 위로 (published 기준)
+  if (state.dealSort === 'end') items.sort((a, b) => (num(a.end) || 9999) - (num(b.end) || 9999) || newer(a, b));
+  else items.sort(newer);
+  return items;
+}
+function currentSuggestion() {
+  if (state.llm !== 'on' || state.reapplying) return null;
+  for (const s of SUGGESTIONS) {
+    if (state.dismissed.includes(s.id)) continue;
+    if (!state.keywords.includes(s.kw)) continue;
+    if (s.word && (state.excludes[s.kw] || []).includes(s.word)) continue;
+    const evidence = s.evidence
+      ? s.evidence.filter((t) => allDeals().some((d) => d.title === t))
+      : allDeals().filter((d) => d.kw === s.kw && d.title.includes(s.word)).map((d) => d.title);
+    if (!evidence.length) continue;   // 실제 데이터에 근거가 없으면 제안하지 않아요
+    return { ...s, evidence: evidence.slice(0, 3) };
+  }
+  return null;
+}
+
+/* ────────────────────────── 렌더 ────────────────────────── */
+const app = document.getElementById('app');
+function updateLast() {
+  const el = document.getElementById('last');
+  if (dataError) { el.textContent = `데이터를 불러오지 못했어요 (${dataError}) · localhost 주소로 열었는지 확인해요`; return; }
+  if (!DATA_UPDATED) { el.textContent = '데이터 불러오는 중…'; return; }
+  const min = Math.round((Date.now() - new Date(DATA_UPDATED)) / 60000);
+  const d = new Date(DATA_UPDATED);
+  el.textContent = '마지막 수집: ' + (min < 1 ? '방금' : min < 60 ? `${min}분 전` : min < 1440 ? `${Math.floor(min / 60)}시간 전`
+    : `${mmdd(DATA_UPDATED)} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`);
+}
+updateLast();
+
+function renderTagBox() {
+  if (configLoading) {
+    return `<section class="box" aria-label="키워드"><p class="empty-kw">config.json을 불러오는 중이에요</p></section>`;
+  }
+  if (configError) {
+    return `<section class="box" aria-label="키워드"><p class="empty-kw">config.json을 불러오지 못했어요: ${esc(configError)}</p></section>`;
+  }
+  if (!state.keywords.length) {
+    return `<section class="box" aria-label="키워드"><p class="empty-kw">config.json의 keywords에 키워드를 추가해 주세요</p></section>`;
+  }
+  const chips = sortedKeywords().map((k) => {
+    const sel = state.selected.includes(k);
+    const ex = state.excludes[k] || [];
+    return `<div class="chip${sel ? ' sel' : ''}" data-k="${esc(k)}">
+      <button type="button" class="chip-k" data-act="toggle" aria-pressed="${sel}">${esc(k)}</button>
+      ${ex.length ? `<button type="button" class="chip-ex" data-act="unexclude" aria-label="제외어 ${esc(ex.join(', '))} 빼기">${ex.map((w) => '−' + esc(w)).join(' ')}</button>` : ''}
+    </div>`;
+  }).join('');
+
+  let right = '';
+  if (state.llm === 'downloading') {
+    right += `<div class="status" role="status"><div class="bar"><div style="width:${Math.round(state.dl * 100)}%"></div></div></div>`;
+  } else if (state.llm === 'judging') {
+    right += `<div class="status" role="status"><span>새 소식 ${state.toJudge}개를 살펴보고 있어요</span><div class="bar"><div style="width:${Math.round(state.judged / state.toJudge * 100)}%"></div></div></div>`;
+  } else if (state.reapplying) {
+    right += `<div class="status" role="status"><span>다시 살펴보고 있어요</span></div>`;
+  }
+  if (!LLM_SUPPORTED) {
+    right += `<p class="note">Chrome에서 열면 관심사에 맞는 글만 골라볼 수 있어요</p>`;
+  } else if (state.llm === 'on') {
+    right += `<button type="button" class="btn btn-sec on-surface" data-act="llm-off">모든 글 보기</button>`;
+  } else {
+    const busy = state.llm === 'downloading' || state.llm === 'judging' || loading;
+    right += `<button type="button" class="btn btn-pri" data-act="llm-on" ${busy ? 'disabled' : ''}>${state.llm === 'downloading' ? 'AI 모델 받는 중이에요' : '관심사에 맞는 글만 보기'}</button>`;
+  }
+
+  return `<section class="box" aria-label="키워드">
+    <div class="tags${state.expanded ? '' : ' collapsed'}" id="tags">${chips}</div>
+    <div class="row">
+      <div class="group">
+        <button type="button" class="btn-text" id="more" data-act="more" aria-expanded="${state.expanded}" hidden>${state.expanded ? '접기' : '더보기'}${icon.chev(state.expanded)}</button>
+        <div class="select on-surface">
+          <select aria-label="키워드 정렬" data-act="kw-sort">
+            <option value="config"${state.kwSort === 'config' ? ' selected' : ''}>설정 순서</option>
+            <option value="asc"${state.kwSort === 'asc' ? ' selected' : ''}>가나다순</option>
+            <option value="desc"${state.kwSort === 'desc' ? ' selected' : ''}>가나다 역순</option>
+          </select>${icon.chev(false).replace('class="chev"', 'class="chev" style="color:#4E5968"')}
+        </div>
+        ${state.selected.length ? `<button type="button" class="btn btn-sec on-surface" data-act="clear">선택 풀기</button>` : ''}
+      </div>
+      <div class="group end">${right}</div>
+    </div>
+  </section>`;
+}
+
+function renderSuggestion() {
+  const s = currentSuggestion();
+  if (!s) return '';
+  return `<section class="sug" aria-label="키워드 개선 제안">
+    <div class="sug-body">
+      <p class="sug-cause">${esc(s.cause)}</p>
+      <p class="sug-title">${esc(s.title)}</p>
+      <ul class="sug-ev">${s.evidence.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
+    </div>
+    <div class="group">
+      <button type="button" class="btn btn-sec on-surface" data-act="sug-close" data-id="${s.id}">닫기</button>
+      ${s.canApply ? `<button type="button" class="btn btn-sec on-surface" data-act="sug-apply" data-id="${s.id}">적용하기</button>` : ''}
+    </div>
+  </section>`;
+}
+
+// AI가 뽑은 가격·할인 (검사를 거친 값). 판단 전이거나 예전 캐시(true/false)면 안 보여줘요
+function renderAiInfo(d) {
+  const v = state.aiCache[d.id];
+  if (state.llm === 'idle' || !v || typeof v !== 'object') return '';
+  return `<span class="label">가격 ${esc(v.price)} · 할인 ${esc(v.discount)}</span>`;
+}
+
+function renderCard(d) {
+  const open = !!state.open[d.id];
+  return `<article class="card">
+    <span class="label">${esc(d.src)}</span>
+    <h3><a class="card-link" href="${esc(d.url)}" target="_blank" rel="noopener noreferrer">${esc(d.title)}</a></h3>
+    ${d.end ? `<span class="label">${esc(d.start)} – ${esc(d.end)}</span>` : ''}
+    ${renderAiInfo(d)}
+    <div class="card-foot">
+      <span class="orig">원문 보기</span>
+      ${d.similar.length ? `<button type="button" class="sim-btn above" data-act="similar" data-id="${d.id}" aria-expanded="${open}">비슷한 기사 ${d.similar.length}개${icon.chev(open)}</button>` : ''}
+    </div>
+    ${open ? `<ul class="sim above">${d.similar.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a></li>`).join('')}</ul>` : ''}
+  </article>`;
+}
+
+function renderBoard() {
+  if (!state.keywords.length) return '';
+  const kws = sortedKeywords().filter((k) => !state.selected.length || state.selected.includes(k));
+  const skeleton = '<div class="sk" aria-hidden="true"><div style="width:30%"></div><div></div><div style="width:70%"></div></div>';
+  const cols = kws.map((k) => {
+    if (loading) {
+      return `<section class="col" aria-label="${esc(k)}" aria-busy="true">
+        <div class="col-head"><h2>${esc(k)}</h2></div>
+        <div class="cards">${skeleton}${skeleton}</div>
+      </section>`;
+    }
+    const deals = dealsFor(k);
+    return `<section class="col" aria-label="${esc(k)}">
+      <div class="col-head"><h2>${esc(k)}</h2><span class="label">${deals.length}개</span></div>
+      <div class="cards">
+        ${deals.length ? deals.map(renderCard).join('') : '<p class="col-empty">이 키워드로 모은 소식이 아직 없어요. 15분마다 새로 모아요</p>'}
+      </div>
+    </section>`;
+  }).join('');
+  return `<section class="board-wrap" aria-label="할인 소식">
+    <div class="row">
+      <div class="select">
+        <select aria-label="소식 정렬" data-act="deal-sort">
+          <option value="start"${state.dealSort === 'start' ? ' selected' : ''}>최근 시작한 순</option>
+          <option value="end"${state.dealSort === 'end' ? ' selected' : ''}>끝나는 순</option>
+        </select>${icon.chev(false).replace('class="chev"', 'class="chev" style="color:#4E5968"')}
+      </div>
+      <div class="group">
+        <button type="button" class="btn btn-sec btn-icon" id="prev" data-act="prev" aria-label="이전 키워드">${icon.left}</button>
+        <button type="button" class="btn btn-sec btn-icon" id="next" data-act="next" aria-label="다음 키워드">${icon.right}</button>
+      </div>
+    </div>
+    <div class="board" id="board">${cols}</div>
+  </section>`;
+}
+
+function updateArrows() {
+  const b = document.getElementById('board');
+  if (!b) return;
+  const max = b.scrollWidth - b.clientWidth;
+  document.getElementById('prev').disabled = b.scrollLeft <= 2;
+  document.getElementById('next').disabled = b.scrollLeft >= max - 2;
+}
+function updateMore() {
+  const tags = document.getElementById('tags');
+  const more = document.getElementById('more');
+  if (!tags || !more) return;
+  more.hidden = !(state.expanded || tags.scrollHeight > 80);
+}
+
+function render() {
+  const oldBoard = document.getElementById('board');
+  const scroll = oldBoard ? oldBoard.scrollLeft : 0;
+  app.innerHTML = renderTagBox() + renderSuggestion() + renderBoard();
+  const board = document.getElementById('board');
+  if (board) {
+    board.style.scrollBehavior = 'auto';
+    board.scrollLeft = scroll;
+    board.style.scrollBehavior = '';
+    board.addEventListener('scroll', updateArrows, { passive: true });
+  }
+  updateArrows();
+  updateMore();
+}
+
+/* ────────────────────────── LLM 판단 (ai.js + translator-ko.js) ────────────────────────── */
+const aiDiag = document.getElementById('ai-diag');
+const showAiStatus = (msg) => { aiDiag.textContent = msg; };
+let running = false;
+
+/* AI 답을 화면에 붙이기 전 검사: price·discount의 숫자가 원래(한국어) 제목에 없으면 '정보 없음'
+ * 예) 제목 "… 549,000원 …", AI "549,000 won" → 통과 / AI "499,000 won" → 정보 없음
+ * 숫자는 쉼표를 빼고 통째로 비교해요 ("30"이 "300" 안에 있다고 통과시키지 않도록) */
+const NO_INFO = '정보 없음';
+const numbersIn = (s) => String(s ?? '').replace(/(\d),(?=\d)/g, '$1').match(/\d+(?:\.\d+)?/g) || [];
+function checkNumber(value, title) {
+  const nums = numbersIn(value);
+  if (!nums.length) return NO_INFO;                       // "none"처럼 숫자가 없으면 정보 없음
+  const inTitle = new Set(numbersIn(title));
+  return nums.every((n) => inTitle.has(n)) ? String(value).trim() : NO_INFO;
+}
+function checkAiResult(out, title) {
+  return {
+    relevant: !!out?.relevant,
+    price: checkNumber(out?.price, title),
+    discount: checkNumber(out?.discount, title),
+  };
+}
+
+function runLlm() {
+  if (running || loading) return;
+  const pending = allDeals().filter((d) => typeof state.aiCache[d.id] !== 'object');   // 예전 캐시(true/false)는 다시 판단
+  if (!pending.length) { set({ llm: 'on' }); return; }   // 이미 판단한 글은 캐시 사용
+  running = true;
+  // 모델 다운로드는 클릭 직후(사용자 활성화가 살아 있을 때)에만 시작돼요 → 어떤 await보다 먼저 호출
+  // 진행률: 언어 모델 1개 + 번역 모델 2개(ko>en, en>ko)의 평균
+  const prog = { lm: 0, 'ko>en': 0, 'en>ko': 0 };
+  const onProgress = (p, key) => {
+    prog[key === 'language-model' ? 'lm' : key] = p;
+    if (state.llm === 'downloading') set({ dl: (prog.lm + prog['ko>en'] + prog['en>ko']) / 3 });
+  };
+  const ready = Promise.all([AI.prepare(onProgress), KoTranslate.prepare(onProgress)]);
+  set({ llm: 'downloading', dl: 0, judged: 0, toJudge: pending.length });
+  judge(pending, ready);
+}
+
+async function judge(pending, ready) {
+  try {
+    await ready;
+    set({ llm: 'judging' });
+    showAiStatus('');
+    const interests = await KoTranslate.toEnglish(state.keywords.slice());   // 관심사(키워드)도 영어로
+    const session = await AI.createSession(await AI.loadPrompt('ai/prompt.md', { interests }));   // 판단 기준
+    const schema = await AI.loadSchema('ai/schema.json');                                              // 답 형식
+    for (const d of pending) {
+      try {
+        const [kw, title] = await KoTranslate.toEnglish([d.kw, d.title]);
+        const out = await AI.ask(session, `Keyword: ${kw}\nItem (${d.src === '뉴스' ? 'news headline' : 'deal post'}): ${title}`, schema);
+        state.aiCache[d.id] = checkAiResult(out, d.title);   // 원래 제목과 대조한 뒤에 저장·표시
+      } catch (e) {
+        console.warn('판단 실패 (숨기지 않고 보여줘요):', d.title, e);
+        state.aiCache[d.id] = { relevant: true, price: NO_INFO, discount: NO_INFO };
+      }
+      set({ judged: state.judged + 1 });
+    }
+    session.destroy();
+    set({ llm: 'on' });
+    AI.showDiagnosis(aiDiag);
+  } catch (e) {
+    console.error(e);
+    set({ llm: 'idle' });
+    showAiStatus('AI 준비 실패: ' + e.message);
+  } finally {
+    running = false;
+  }
+}
+
+/* ────────────────────────── 이벤트 ────────────────────────── */
+document.addEventListener('click', (e) => {
+  const el = e.target.closest('[data-act]');
+  if (!el) return;
+  const act = el.dataset.act;
+  const chip = el.closest('.chip');
+  const k = chip && chip.dataset.k;
+
+  if (act === 'toggle') set({ selected: state.selected.includes(k) ? state.selected.filter((x) => x !== k) : state.selected.concat(k) });
+  else if (act === 'unexclude') { const ex = { ...state.excludes }; delete ex[k]; set({ excludes: ex }); }
+  else if (act === 'clear') set({ selected: [] });
+  else if (act === 'more') set({ expanded: !state.expanded });
+  else if (act === 'llm-on') runLlm();
+  else if (act === 'llm-off') set({ llm: 'idle' });
+  else if (act === 'similar') { state.open[el.dataset.id] = !state.open[el.dataset.id]; render(); }
+  else if (act === 'prev') document.getElementById('board').scrollBy({ left: -336, behavior: 'smooth' });
+  else if (act === 'next') document.getElementById('board').scrollBy({ left: 336, behavior: 'smooth' });
+  else if (act === 'sug-close') set({ dismissed: state.dismissed.concat(el.dataset.id) });
+  else if (act === 'sug-apply') {
+    const s = SUGGESTIONS.find((x) => x.id === el.dataset.id);
+    const ex = { ...state.excludes, [s.kw]: (state.excludes[s.kw] || []).concat(s.word) };
+    set({ excludes: ex, reapplying: true });
+    setTimeout(() => set({ reapplying: false }), 1400);
+  }
+});
+
+document.addEventListener('change', (e) => {
+  const act = e.target.dataset && e.target.dataset.act;
+  if (act === 'kw-sort') set({ kwSort: e.target.value });
+  if (act === 'deal-sort') set({ dealSort: e.target.value });
+});
+
+window.addEventListener('resize', () => { updateArrows(); updateMore(); });
+document.fonts && document.fonts.ready.then(() => { updateArrows(); updateMore(); });
+
+render();
+loadConfig();
+loadData();
+AI.showDiagnosis(aiDiag);
+</script>
+</body>
+</html>
