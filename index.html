@@ -43,8 +43,7 @@
   .tags.collapsed { max-height: 72px; }
   .chip { display: flex; align-items: center; gap: 2px; height: 32px; padding: 0 4px 0 12px; border-radius: 8px; background: var(--bg); transition: background-color .15s, box-shadow .15s, transform .15s; }
   .chip.sel { background: var(--primary); }
-  .chip-k, .chip-ex { height: 32px; padding: 0; border: 0; background: transparent; color: var(--ink); font-size: 13px; font-weight: 500; line-height: 1.5; white-space: nowrap; }
-  .chip-ex { padding-left: 6px; color: var(--muted); }
+  .chip-k { height: 32px; padding: 0; border: 0; background: transparent; color: var(--ink); font-size: 13px; font-weight: 500; line-height: 1.5; white-space: nowrap; }
 
   .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
   .group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
@@ -72,12 +71,6 @@
   .bar > div { height: 4px; background: var(--ink); transition: width .12s linear; }
   .note { margin: 0; font-size: 14px; line-height: 1.55; color: var(--muted); }
   .empty-kw { margin: 0; padding: 8px 0; text-align: center; font-size: 15px; line-height: 1.6; color: var(--muted); }
-
-  .sug { background: var(--surface); border-radius: 16px; padding: 20px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; }
-  .sug-body { display: flex; flex-direction: column; gap: 4px; flex: 1 1 480px; min-width: 0; }
-  .sug-cause { margin: 0; font-size: 15px; line-height: 1.6; }
-  .sug-title { margin: 0; font-size: 16px; font-weight: 800; line-height: 1.45; }
-  .sug-ev { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 2px; font-size: 14px; line-height: 1.55; color: var(--muted); }
 
   .board-wrap { display: flex; flex-direction: column; gap: 16px; }
   .board { display: flex; align-items: flex-start; gap: 16px; overflow-x: auto; padding-bottom: 4px; scroll-behavior: smooth; scrollbar-width: none; }
@@ -199,15 +192,6 @@ async function loadData() {
   render();
 }
 
-/* 키워드 개선 에이전트 제안 (더미). canApply:false 는 repo 설정을 바꿔야 하는 제안이에요. */
-const SUGGESTIONS = [
-  { id:'s-vacuum-overseas', kw:'청소기', word:'해외', canApply:true,
-    cause:'‘청소기’에 해외 직구 기사가 섞여 있어요', title:'제외어 ‘해외’를 추가하면 3개가 빠져요' },
-  { id:'s-monitor-repo', kw:'모니터', canApply:false,
-    cause:'‘모니터’ 뉴스에 업계 동향 기사가 많이 걸러졌어요', title:'repo 설정에서 ‘모니터’를 ‘모니터 할인’으로 바꿔보세요',
-    evidence:['모니터 패널 가격 3개월 연속 하락','글로벌 모니터 출하량, 전년보다 늘어'] }
-];
-
 /* Prompt API(ai.js)와 Translator API(translator-ko.js)가 둘 다 있어야 판단할 수 있어요. */
 const LLM_SUPPORTED = AI.isSupported() && KoTranslate.isSupported();
 const STORE_KEY = 'update-tracker:v1';
@@ -221,15 +205,13 @@ const state = {
   dealSort: saved.dealSort || 'start',                         // start(최신순, 기본) | end
   expanded: !!saved.expanded,                                  // 태그 박스 펼침
   aiCache: saved.aiCache || {},                              // { dealId: { relevant, price, discount } } (예전 형식: true | false)
-  excludes: saved.excludes || {},                              // { 키워드: [제외어] }
-  dismissed: saved.dismissed || [],                            // 닫은 제안 id
   // 저장하지 않는 상태
   // llm: idle | downloading(모델 받는 중) | judging(판단 중) | on(거른 결과 보기)
-  llm: 'idle', dl: 0, judged: 0, toJudge: 0, reapplying: false, open: {}
+  llm: 'idle', dl: 0, judged: 0, toJudge: 0, open: {}
 };
 function persist() {
-  const { selected, kwSort, dealSort, expanded, aiCache, excludes, dismissed } = state;
-  try { localStorage.setItem(STORE_KEY, JSON.stringify({ selected, kwSort, dealSort, expanded, aiCache, excludes, dismissed })); } catch (e) {}
+  const { selected, kwSort, dealSort, expanded, aiCache } = state;
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({ selected, kwSort, dealSort, expanded, aiCache })); } catch (e) {}
 }
 function set(patch) { Object.assign(state, patch); persist(); render(); }
 
@@ -248,34 +230,18 @@ function sortedKeywords() {
   if (state.kwSort === 'desc') list.sort((a, b) => b.localeCompare(a, 'ko'));
   return list;
 }
-function isExcluded(d) { return (state.excludes[d.kw] || []).some((w) => d.title.includes(w)); }
 function isHiddenByLlm(d) {
   const v = state.aiCache[d.id];
   return state.llm !== 'idle' && (v === false || v?.relevant === false);
 }
 function dealsFor(kw) {
-  const items = allDeals().filter((d) => d.kw === kw && !isExcluded(d) && !isHiddenByLlm(d));
+  const items = allDeals().filter((d) => d.kw === kw && !isHiddenByLlm(d));
   const time = (d) => Date.parse(d.ts) || 0;
   const newer = (a, b) => time(b) - time(a);   // 최신 글이 위로 (published 기준)
   if (state.dealSort === 'end') items.sort((a, b) => (num(a.end) || 9999) - (num(b.end) || 9999) || newer(a, b));
   else items.sort(newer);
   return items;
 }
-function currentSuggestion() {
-  if (state.llm !== 'on' || state.reapplying) return null;
-  for (const s of SUGGESTIONS) {
-    if (state.dismissed.includes(s.id)) continue;
-    if (!state.keywords.includes(s.kw)) continue;
-    if (s.word && (state.excludes[s.kw] || []).includes(s.word)) continue;
-    const evidence = s.evidence
-      ? s.evidence.filter((t) => allDeals().some((d) => d.title === t))
-      : allDeals().filter((d) => d.kw === s.kw && d.title.includes(s.word)).map((d) => d.title);
-    if (!evidence.length) continue;   // 실제 데이터에 근거가 없으면 제안하지 않아요
-    return { ...s, evidence: evidence.slice(0, 3) };
-  }
-  return null;
-}
-
 /* ────────────────────────── 렌더 ────────────────────────── */
 const app = document.getElementById('app');
 function updateLast() {
@@ -301,10 +267,8 @@ function renderTagBox() {
   }
   const chips = sortedKeywords().map((k) => {
     const sel = state.selected.includes(k);
-    const ex = state.excludes[k] || [];
     return `<div class="chip${sel ? ' sel' : ''}" data-k="${esc(k)}">
       <button type="button" class="chip-k" data-act="toggle" aria-pressed="${sel}">${esc(k)}</button>
-      ${ex.length ? `<button type="button" class="chip-ex" data-act="unexclude" aria-label="제외어 ${esc(ex.join(', '))} 빼기">${ex.map((w) => '−' + esc(w)).join(' ')}</button>` : ''}
     </div>`;
   }).join('');
 
@@ -313,8 +277,6 @@ function renderTagBox() {
     right += `<div class="status" role="status"><div class="bar"><div style="width:${Math.round(state.dl * 100)}%"></div></div></div>`;
   } else if (state.llm === 'judging') {
     right += `<div class="status" role="status"><span>새 소식 ${state.toJudge}개를 살펴보고 있어요</span><div class="bar"><div style="width:${Math.round(state.judged / state.toJudge * 100)}%"></div></div></div>`;
-  } else if (state.reapplying) {
-    right += `<div class="status" role="status"><span>다시 살펴보고 있어요</span></div>`;
   }
   if (!LLM_SUPPORTED) {
     right += `<p class="note">Chrome에서 열면 관심사에 맞는 글만 골라볼 수 있어요</p>`;
@@ -340,22 +302,6 @@ function renderTagBox() {
         ${state.selected.length ? `<button type="button" class="btn btn-sec on-surface" data-act="clear">선택 풀기</button>` : ''}
       </div>
       <div class="group end">${right}</div>
-    </div>
-  </section>`;
-}
-
-function renderSuggestion() {
-  const s = currentSuggestion();
-  if (!s) return '';
-  return `<section class="sug" aria-label="키워드 개선 제안">
-    <div class="sug-body">
-      <p class="sug-cause">${esc(s.cause)}</p>
-      <p class="sug-title">${esc(s.title)}</p>
-      <ul class="sug-ev">${s.evidence.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
-    </div>
-    <div class="group">
-      <button type="button" class="btn btn-sec on-surface" data-act="sug-close" data-id="${s.id}">닫기</button>
-      ${s.canApply ? `<button type="button" class="btn btn-sec on-surface" data-act="sug-apply" data-id="${s.id}">적용하기</button>` : ''}
     </div>
   </section>`;
 }
@@ -435,7 +381,7 @@ function updateMore() {
 function render() {
   const oldBoard = document.getElementById('board');
   const scroll = oldBoard ? oldBoard.scrollLeft : 0;
-  app.innerHTML = renderTagBox() + renderSuggestion() + renderBoard();
+  app.innerHTML = renderTagBox() + renderBoard();
   const board = document.getElementById('board');
   if (board) {
     board.style.scrollBehavior = 'auto';
@@ -528,7 +474,6 @@ document.addEventListener('click', (e) => {
   const k = chip && chip.dataset.k;
 
   if (act === 'toggle') set({ selected: state.selected.includes(k) ? state.selected.filter((x) => x !== k) : state.selected.concat(k) });
-  else if (act === 'unexclude') { const ex = { ...state.excludes }; delete ex[k]; set({ excludes: ex }); }
   else if (act === 'clear') set({ selected: [] });
   else if (act === 'more') set({ expanded: !state.expanded });
   else if (act === 'llm-on') runLlm();
@@ -536,13 +481,6 @@ document.addEventListener('click', (e) => {
   else if (act === 'similar') { state.open[el.dataset.id] = !state.open[el.dataset.id]; render(); }
   else if (act === 'prev') document.getElementById('board').scrollBy({ left: -336, behavior: 'smooth' });
   else if (act === 'next') document.getElementById('board').scrollBy({ left: 336, behavior: 'smooth' });
-  else if (act === 'sug-close') set({ dismissed: state.dismissed.concat(el.dataset.id) });
-  else if (act === 'sug-apply') {
-    const s = SUGGESTIONS.find((x) => x.id === el.dataset.id);
-    const ex = { ...state.excludes, [s.kw]: (state.excludes[s.kw] || []).concat(s.word) };
-    set({ excludes: ex, reapplying: true });
-    setTimeout(() => set({ reapplying: false }), 1400);
-  }
 });
 
 document.addEventListener('change', (e) => {

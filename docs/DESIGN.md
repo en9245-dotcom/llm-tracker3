@@ -268,18 +268,6 @@ Korean copy follows Toss's voice & tone guidelines.
 - Posts already judged use the cached result and are not judged again.
 - In browsers without the Chrome built-in LLM, show only the keyword-filter results plus a one-line notice.
 
-### Keyword Suggestion (keyword-improvement agent)
-- Appears one at a time directly below the tag box, only after the LLM filter finishes and only when it finds something to improve. If it finds nothing, nothing appears.
-- Structure: cause → suggestion → evidence → buttons.
-  - Cause: "'청소기'에 해외 직구 기사가 섞여 있어요" (`body-md`)
-  - Suggestion: "제외어 '해외'를 추가하면 3개가 빠져요" (`header-md`). Always state how many posts would be removed.
-  - Evidence: 2–3 titles of posts that would be removed, in `body-sm`, `on-surface-muted`, so the user can judge for themselves.
-  - Buttons: [닫기] on the left, [적용하기] (Apply) on the right. Both `button-secondary`; the only mint button on the screen stays the LLM filter.
-- Background `surface`, no border. No exclamation icons or yellow — it must not look like a warning.
-- Pressing [적용하기] reruns the filter and looks for the next suggestion based on the new results. Show "다시 살펴보고 있어요" only while this is in progress.
-- Applied exclusion words appear in small text inside the tag chip: `청소기 −해외` (`label-md`, `on-surface-subtle`). Clicking it removes just the exclusion word.
-- Suggestions that would require changing the collection keywords (repo config) show guidance instead of an apply button — "repo 설정에서 '청소기'를 '무선청소기'로 바꿔보세요" — with only [닫기]. Never make the page look like it can do something it can't.
-
 ### Icons
 - 20–24px, one consistent line-icon set. Never place an icon next to an emoji.
 - Used for: `←` `→` (kanban navigation), `▾` (more / sort). No other decorative icons.
@@ -292,12 +280,10 @@ Persist the following in browser storage (localStorage) so they survive closing 
 | Item | Contents |
 |---|---|
 | Selected keywords | Multi-selection state |
-| Keyword sort mode | A–Z ↑/↓, manual |
+| Keyword sort mode | config.json order, A–Z ↑/↓ |
 | Deal sort mode | End date ↑, start date ↓ |
 | Tag box expanded | More/Less state |
 | LLM filter results | Per-keyword cache (so the same post isn't judged twice) |
-| Approved exclusion words | Per-keyword exclusion list |
-| Dismissed suggestions | So the same suggestion doesn't reappear |
 
 ## Do's and Don'ts
 
