@@ -25,7 +25,7 @@
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Noto Sans KR', sans-serif; -webkit-font-smoothing: antialiased; }
-  button, select { font-family: inherit; }
+  button, select, input { font-family: inherit; }
   button { cursor: pointer; }
   button:disabled { opacity: .4; cursor: default; }
   button:focus-visible, select:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
@@ -44,6 +44,15 @@
   .chip { display: flex; align-items: center; gap: 2px; height: 32px; padding: 0 4px 0 12px; border-radius: 8px; background: var(--bg); transition: background-color .15s, box-shadow .15s, transform .15s; }
   .chip.sel { background: var(--primary); }
   .chip-k { height: 32px; padding: 0; border: 0; background: transparent; color: var(--ink); font-size: 13px; font-weight: 500; line-height: 1.5; white-space: nowrap; }
+  .exclude-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .exclude-label { font-size: 14px; font-weight: 500; line-height: 1.55; }
+  .exclude-form { display: flex; flex: 1 1 300px; gap: 8px; }
+  .exclude-input { flex: 1; min-width: 120px; height: 44px; padding: 0 16px; border: 0; border-radius: 12px; background: var(--bg); color: var(--ink); font-size: 15px; }
+  .exclude-input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .exclude-tags { overflow: visible; }
+  .exclude-chip { display: flex; align-items: center; gap: 8px; min-height: 32px; padding: 0 4px 0 12px; border-radius: 8px; background: var(--bg); font-size: 13px; }
+  .exclude-chip button { height: 32px; padding: 0 8px; border: 0; background: transparent; color: var(--muted); font-size: 13px; }
+  .exclude-chip button:hover { color: var(--ink); }
 
   .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
   .group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
@@ -73,6 +82,7 @@
   .empty-kw { margin: 0; padding: 8px 0; text-align: center; font-size: 15px; line-height: 1.6; color: var(--muted); }
 
   .board-wrap { display: flex; flex-direction: column; gap: 16px; }
+  .result-count { margin: 0; }
   .board { display: flex; align-items: flex-start; gap: 16px; overflow-x: auto; padding-bottom: 4px; scroll-behavior: smooth; scrollbar-width: none; }
   .board::-webkit-scrollbar { display: none; }
   .col { flex: 0 0 320px; width: 320px; background: var(--surface); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
@@ -123,8 +133,8 @@
 /* ──────────────────────────────────────────────────────────
  * 설정: config.json의 keywords를 사용하고, data/data.json (수집 결과)을 키워드별 카드로 바꿔요.
  * data.json 형식: { updated, items: [{ id, source: '뽐뿌'|'뉴스', title, shop, price, link, published }] }
- * 1차 거르기: 키워드가 제목에 들어 있는 글만 그 키워드 칸에 넣어요 (띄어쓰기·대소문자 무시)
- * 2차 거르기: "관심사에 맞는 글만 보기"를 누르면 AI가 판단해요 (아래 LLM 판단)
+ * 1차 거르기: 제목에 config.json 키워드가 있고, 등록한 제외어가 없는 글만 남겨요
+ * 2차 거르기: "관심사에 맞는 글만 보기"를 누르면 1차 결과만 AI가 판단해요 (아래 LLM 판단)
  * ────────────────────────────────────────────────────────── */
 const CONFIG_URL = 'config.json';
 const DATA_URL = 'data/data.json';
@@ -157,9 +167,14 @@ function allDeals() {
   return list;
 }
 
+function keywordDeals() {
+  const exclusions = state.excludes.map(norm).filter(Boolean);
+  return allDeals().filter((deal) => !exclusions.some((word) => norm(deal.title).includes(word)));
+}
+
 function uniqueDeals() {
   const byId = new Map();
-  for (const deal of allDeals()) {
+  for (const deal of keywordDeals()) {
     const existing = byId.get(deal.itemId);
     if (existing) existing.keywords.push(deal.kw);
     else byId.set(deal.itemId, { ...deal, keywords: [deal.kw] });
@@ -213,6 +228,7 @@ const saved = (() => { try { return JSON.parse(localStorage.getItem(STORE_KEY)) 
 const state = {
   keywords: [],                                                // config.json의 키워드 목록
   selected: Array.isArray(saved.selected) ? saved.selected : [], // 선택한 키워드
+  excludes: Array.isArray(saved.excludes) ? saved.excludes.filter((word) => typeof word === 'string' && word.trim()) : [],
   kwSort: ['asc', 'desc'].includes(saved.kwSort) ? saved.kwSort : 'config',
   dealSort: saved.dealSort || 'start',                         // start(최신순, 기본) | end
   expanded: !!saved.expanded,                                  // 태그 박스 펼침
@@ -224,9 +240,9 @@ const state = {
   llm: 'idle', dl: 0, judged: 0, toJudge: 0, open: {}
 };
 function persist() {
-  const { selected, kwSort, dealSort, expanded, aiCache } = state;
+  const { selected, excludes, kwSort, dealSort, expanded, aiCache } = state;
   try {
-    localStorage.setItem(STORE_KEY, JSON.stringify({ selected, kwSort, dealSort, expanded, aiCache }));
+    localStorage.setItem(STORE_KEY, JSON.stringify({ selected, excludes, kwSort, dealSort, expanded, aiCache }));
     storageError = null;
   } catch (e) {
     storageError = e instanceof Error ? e.message : String(e);
@@ -252,11 +268,12 @@ function sortedKeywords() {
   return list;
 }
 function isHiddenByLlm(d) {
-  const result = state.aiCache[d.itemId]?.result;
+  const entry = state.aiCache[d.itemId];
+  const result = entry?.promptHash === promptHash ? entry.result : null;
   return state.llm !== 'idle' && result?.relevant === false;
 }
 function dealsFor(kw) {
-  const items = allDeals().filter((d) => d.kw === kw && !isHiddenByLlm(d));
+  const items = keywordDeals().filter((d) => d.kw === kw && !isHiddenByLlm(d));
   const time = (d) => Date.parse(d.ts) || 0;
   const newer = (a, b) => time(b) - time(a);   // 최신 글이 위로 (published 기준)
   if (state.dealSort === 'end') items.sort((a, b) => (num(a.end) || 9999) - (num(b.end) || 9999) || newer(a, b));
@@ -286,12 +303,18 @@ function renderTagBox() {
   if (!state.keywords.length) {
     return `<section class="box" aria-label="키워드"><p class="empty-kw">config.json의 keywords에 키워드를 추가해 주세요</p></section>`;
   }
+  const filterBusy = state.llm === 'downloading' || state.llm === 'judging';
   const chips = sortedKeywords().map((k) => {
     const sel = state.selected.includes(k);
     return `<div class="chip${sel ? ' sel' : ''}" data-k="${esc(k)}">
       <button type="button" class="chip-k" data-act="toggle" aria-pressed="${sel}">${esc(k)}</button>
     </div>`;
   }).join('');
+  const excludeChips = state.excludes.map((word, index) => `
+    <span class="exclude-chip">
+      <span>${esc(word)}</span>
+    <button type="button" data-act="exclude-remove" data-index="${index}" aria-label="제외어 ${esc(word)} 삭제" ${filterBusy ? 'disabled' : ''}>삭제</button>
+    </span>`).join('');
 
   let right = '';
   if (state.llm === 'downloading') {
@@ -310,6 +333,14 @@ function renderTagBox() {
 
   return `<section class="box" aria-label="키워드">
     <div class="tags${state.expanded ? '' : ' collapsed'}" id="tags">${chips}</div>
+    <div class="exclude-row">
+      <label class="exclude-label" for="exclude-input">제외어</label>
+      <form class="exclude-form" id="exclude-form">
+        <input class="exclude-input" id="exclude-input" name="exclude" type="text" autocomplete="off" placeholder="제외어 입력" ${filterBusy ? 'disabled' : ''}>
+        <button type="submit" class="btn btn-sec on-surface" ${filterBusy ? 'disabled' : ''}>추가</button>
+      </form>
+    </div>
+    ${excludeChips ? `<div class="tags exclude-tags" aria-label="등록된 제외어">${excludeChips}</div>` : ''}
     <div class="row">
       <div class="group">
         <button type="button" class="btn-text" id="more" data-act="more" aria-expanded="${state.expanded}" hidden>${state.expanded ? '접기' : '더보기'}${icon.chev(state.expanded)}</button>
@@ -329,7 +360,8 @@ function renderTagBox() {
 
 // AI가 뽑은 가격·할인 (검사를 거친 값). 판단 전이거나 예전 캐시(true/false)면 안 보여줘요
 function renderAiInfo(d) {
-  const result = state.aiCache[d.itemId]?.result;
+  const entry = state.aiCache[d.itemId];
+  const result = entry?.promptHash === promptHash ? entry.result : null;
   if (state.llm === 'idle' || !result) return '';
   return `<span class="label">가격 ${esc(result.price)} · 할인 ${esc(result.discount)}</span>`;
 }
@@ -385,6 +417,12 @@ function renderBoard() {
   </section>`;
 }
 
+function renderCounts() {
+  const deals = uniqueDeals();
+  const aiCount = state.llm === 'idle' ? deals.length : deals.filter((deal) => !isHiddenByLlm(deal)).length;
+  return `<p class="note result-count" role="status" aria-live="polite">수집 ${ITEMS.length}건 → 키워드 ${deals.length}건 → AI ${aiCount}건</p>`;
+}
+
 function updateArrows() {
   const b = document.getElementById('board');
   if (!b) return;
@@ -402,7 +440,7 @@ function updateMore() {
 function render() {
   const oldBoard = document.getElementById('board');
   const scroll = oldBoard ? oldBoard.scrollLeft : 0;
-  app.innerHTML = renderTagBox() + renderBoard();
+  app.innerHTML = renderTagBox() + renderCounts() + renderBoard();
   const board = document.getElementById('board');
   if (board) {
     board.style.scrollBehavior = 'auto';
@@ -531,7 +569,7 @@ async function judge(pending, ready, judgmentPromptHash) {
     }
     session.destroy();
     set({ llm: 'on' });
-    await refreshAiDiagnosis();
+    refreshAiDiagnosis();
   } catch (e) {
     console.error(e);
     set({ llm: 'idle' });
@@ -554,9 +592,27 @@ document.addEventListener('click', (e) => {
   else if (act === 'more') set({ expanded: !state.expanded });
   else if (act === 'llm-on') runLlm();
   else if (act === 'llm-off') set({ llm: 'idle' });
+  else if (act === 'exclude-remove') {
+    const index = Number(el.dataset.index);
+    if (!Number.isInteger(index) || index < 0 || index >= state.excludes.length || running) return;
+    set({ excludes: state.excludes.filter((_, i) => i !== index), llm: 'idle' });
+  }
   else if (act === 'similar') { state.open[el.dataset.id] = !state.open[el.dataset.id]; render(); }
   else if (act === 'prev') document.getElementById('board').scrollBy({ left: -336, behavior: 'smooth' });
   else if (act === 'next') document.getElementById('board').scrollBy({ left: 336, behavior: 'smooth' });
+});
+
+document.addEventListener('submit', (e) => {
+  if (e.target.id !== 'exclude-form') return;
+  e.preventDefault();
+  if (running) return;
+  const input = e.target.elements.exclude;
+  const word = input.value.trim();
+  if (!word) return;
+  input.value = '';
+  if (state.excludes.some((existing) => norm(existing) === norm(word))) return;
+  set({ excludes: state.excludes.concat(word), llm: 'idle' });
+  document.getElementById('exclude-input')?.focus();
 });
 
 document.addEventListener('change', (e) => {

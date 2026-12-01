@@ -173,8 +173,10 @@ The screen is a single top-to-bottom flow. No decorative sections, and this orde
 │             Service name (title)             │
 │ ┌──────────────────────────────────────────┐ │
 │ │ [desktop] [Samsung] [ASUS] … More ▾       │ │  ← config.json keywords
+│ │ 제외어 [입력______________] [추가]         │ │
 │ │ Sort: A–Z ▾   Clear selection [LLM filter] │ │
 │ └──────────────────────────────────────────┘ │
+│  수집 300건 → 키워드 20건 → AI 3건             │
 │  Sort deals: ending soonest ▾          ←  →  │
 │ ┌────────┐ ┌────────┐ ┌────────┐ ┌──────      │
 │ │ vacuum │ │AirPods │ │Nintendo│ │ …          │  ← kanban board (keyword = column)
@@ -185,6 +187,8 @@ The screen is a single top-to-bottom flow. No decorative sections, and this orde
 ```
 
 - **Tag box**: shows the keywords in `config.json` and appears below the header. Shows two rows by default and expands with `더보기` (More) when it overflows. The expanded state is persisted.
+- **Exclusions**: one global list applies to all configured keywords. Add and delete terms in the tag box; persist the list in localStorage. Match titles without regard to whitespace or letter case.
+- **Result counts**: show `수집 n건 → 키워드 m건 → AI k건` immediately above the board. Count unique posts at each stage.
 - **Kanban board**: one column per keyword. Columns extend horizontally; when they overflow, `←` `→` buttons move one column at a time. A button is disabled when there is nowhere further to go.
 - Repeating equal-width kanban columns is an exception to the "no uniform grid" rule because it reflects the information structure (grouping by keyword). Card heights inside a column vary with content.
 - Max content width is 1200px; only the kanban board scrolls horizontally.
@@ -243,6 +247,11 @@ Korean copy follows Toss's voice & tone guidelines.
 ### Tag Box
 - Two rows by default; `더보기 ▾` / `접기 ▴` (More / Less) when it overflows.
 - Keyword sort control: config.json order / A–Z ↑ / A–Z ↓.
+- Exclusion input and removable exclusion terms use secondary controls; they never change `config.json`.
+
+### Filter Counts
+- Collected count = posts in `data/data.json`; keyword count = unique posts matching at least one configured keyword and no exclusion term.
+- AI count = currently visible unique posts after the AI filter. Before AI filtering, it equals the keyword count.
 
 ### Kanban Column
 - Column title = keyword (`header-lg`) + post count (`label-md`, `on-surface-muted`).
@@ -264,6 +273,7 @@ Korean copy follows Toss's voice & tone guidelines.
 - `button-primary` at the bottom right of the tag box. Label: "관심사에 맞는 글만 보기".
 - If the model hasn't been downloaded yet, the first click starts the download. Change the label to "AI 모델 받는 중이에요" and show progress.
 - While judging, show "새 소식 12개를 살펴보고 있어요" next to the button. Filter out cards as soon as each judgment finishes; never leave the screen empty while waiting.
+- Judge only posts that pass the keyword filter. Translate the configured keywords with `KoTranslate` and pass them as `interests` to `AI.loadPrompt`.
 - While the filter is on, the button becomes "모든 글 보기" (Show all posts, `button-secondary`), so users can compare against the first-pass keyword results.
 - Posts already judged use the cached result and are not judged again.
 - In browsers without the Chrome built-in LLM, show only the keyword-filter results plus a one-line notice.
@@ -280,10 +290,11 @@ Persist the following in browser storage (localStorage) so they survive closing 
 | Item | Contents |
 |---|---|
 | Selected keywords | Multi-selection state |
+| Exclusion words | Global list |
 | Keyword sort mode | config.json order, A–Z ↑/↓ |
 | Deal sort mode | End date ↑, start date ↓ |
 | Tag box expanded | More/Less state |
-| LLM filter results | Per-keyword cache (so the same post isn't judged twice) |
+| LLM filter results | Per-post result and prompt hash |
 
 ## Do's and Don'ts
 
