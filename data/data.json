@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T03:15+09:00",
+  "updated": "2026-12-02T05:24+09:00",
   "note": "",
   "errors": [],
   "items": [
@@ -708,14 +708,14 @@
       "published": "2026-12-01T19:50+09:00"
     },
     {
-      "id": "gn-d547ccc118",
+      "id": "gn-8eabdd8aa8",
       "source": "뉴스",
       "title": "MSI, G마켓·옥션 '월첫세일'서 게이밍 데스크탑 할인",
       "shop": "게임메카",
       "price": "",
       "category": "데스크탑 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tVGp4ZTA2aFEtMThaSTQtMWlhZDh4Wmg3bnhka3JoWmk3RmpXaS10WnluTjFJU2owaU5EOVVzY2hrX090bEFyWG5LMkRKMWl6cTFPV0dNZ3nSAVtBVV95cUxQenNRd0EyX3FULW5nZnRkS0U1SDNMRmlzM3pkV25LaHg0RjdERkxMSi0xRlNGLVN4NktiaFJCcU1mT2h6b3dXaWhNdDRJRi05ajZkYTVpeDVIVmFF?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6c1F3QTJfcVQtbmdmdGRLRTVIM0xGaXMzemRXbktoeDRGN0RGTExKLTFGU0YtU3g2S2JoUkJxTWZPaHpvd1dpaE10NElGLTlqNmRhNWl4NUhWYUXSAVtBVV95cUxQenNRd0EyX3FULW5nZnRkS0U1SDNMRmlzM3pkV25LaHg0RjdERkxMSi0xRlNGLVN4NktiaFJCcU1mT2h6b3dXaWhNdDRJRi05ajZkYTVpeDVIVmFF?oc=5",
       "published": "2026-12-01T17:00+09:00"
     },
     {
@@ -796,6 +796,17 @@
       "published": "2026-12-01T02:17+09:00"
     },
     {
+      "id": "gn-99f794cfe7",
+      "source": "뉴스",
+      "title": "LG유플러스, 유튜브 구독료 50% 할인 프로모션 진행",
+      "shop": "테크월드",
+      "price": "",
+      "category": "LG 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YMzVnSm9ab0NpZl85c1YtZFd6dzdsM2FPanM0SXBVSDRLM09POFJQRUp2cDhqbmdPTEZ2bUlzNTVCdGctYkRFNFphR0otNFhrQ3RJdEVrQWF4QWNqN3JiSGVRQW1jRURm?oc=5",
+      "published": "2026-11-30T17:00+09:00"
+    },
+    {
       "id": "gn-a186531f37",
       "source": "뉴스",
       "title": "에스라이즈, 11번가 월간 십일절 맞아 게이밍 노트북 및 프리미엄 노트북 특별 할인 진행",
@@ -807,14 +818,14 @@
       "published": "2026-11-30T15:07+09:00"
     },
     {
-      "id": "gn-e7d98da300",
+      "id": "gn-8cdecfdded",
       "source": "뉴스",
       "title": "LF·LG유플러스, 방한객에 22개 패션 브랜드 최대 10% 할인 제휴",
-      "shop": "연합뉴스",
+      "shop": "매일경제 마켓",
       "price": "",
       "category": "LG 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uZHJjbWlOaDRGb1U1elR1djZWenFWVjFCaDI4NHpFMjZwZTQ2em1lc3hHMjdoY1dUMzdsWTZVWF9zb2taQkRfQzQ0Mk1YOXJFdDRVdVhOREdnblHSAWBBVV95cUxONEpsbDlvTTlMY1MwX0QxZzBfdlJzQTEtMXJRRnN6dzlyVDBZUlpPUWZyYm5JbGtZaHhlZzN0Szc3MlRLZWRHeThPb0JaRlFGcXJpWC16aGh2QlA0MHNEOXk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xM1VvemFZQjVXRWpTNDBqZktJTDFJSXE4REVITnJCWUd5RTBLODhJY1l1cHI3ZjgtckUyejdBazNwR05Temp6UFJXU2s5clRTNHc?oc=5",
       "published": "2026-11-30T10:44+09:00"
     },
     {
@@ -1137,17 +1148,6 @@
       "published": "2026-11-26T04:31+09:00"
     },
     {
-      "id": "gn-89d0c41805",
-      "source": "뉴스",
-      "title": "에이서 니트로 V 블랙 프라이데이 특가, RTX 5050 모델 255달러 할인 판매 정보",
-      "shop": "games.gg",
-      "price": "",
-      "category": "에이서 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOZUhydWdaX1Zrb1BxNzVvM2lvNXRTc0JXQWRZWG9YcGNodng3TnJpMDl1eVhXWmpBVnBlc1lULXdOWXhPMWhlN2Z6ZWExX09hMTJGaGNCR19qWlhrSk9yVHlJTy1hc2ZUX295cWMzMjlwZndSRTBqZC00WlFfbFAzaVlJc0FEQnB1OUlsSi1aN3B5Z1duWS1mclRXblRhM3dwVHlQRDB0OV8tUGw0SGlxVjB4WEtmTkJGQy1qRndYSGNUUmtsai1yUFJMMjlaQUdpcG1nVG43ZXpkdXhTNW4ycm5GZGZHQU9Xa1JLSk1JdjJ6N3E3VFVldFJHNDZPdExSSkhWaVB0dHhBMURzR1RVVmhYV1pPN1lYMVM4UHFRX0Y1eUt6SDlmUVZyYXY5MGtTZF92T25vVEYzbHN3eGJtcmZkblpHb0xRaWs0VDU0bHZOMzNyajkyanF3SUF1QTczaUZsUW5VUXlzMVZGb3hQbw?oc=5",
-      "published": "2026-11-26T04:31+09:00"
-    },
-    {
       "id": "gn-b04aefb9fa",
       "source": "뉴스",
       "title": "LG 울트라기어 27GX700A-B 게이밍 모니터 블랙 프라이데이 $200 할인",
@@ -1156,6 +1156,17 @@
       "category": "LG 할인",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQbUFXdEJLRVItM0Q2T1k5X0pLQUpsSUc0bDBWU2Y4TWIxME5hd21yZlR4TVRoU0N0UDdCbi10bGRiWjNNT2xrMTZoQURJN3c0eHBCNnNpUmZKYlBBUlg2VFJYZGc1RzBQR0xvOFE2bjRRNFZJb2xLQVNBcDg0NUw1SmpOYjA0dzdnUlJfSG9IRjhUb1JDSlF3Q1VhODdMeTQ2ZUJuNDdrVEQzUUU5N09CRlhfeGpBN1A2WnU5bmVFM1N1LWNOamhqclRtZ3pGT2lEY09RNUowaXY1U2JScWRKZnptTU9YME5fdFZ6dHZiemxNd29zNGUyeDUyZEVNbTZLQ1J0ME1oenRHbjVpN1JpdHJKSnNNbG13TWdfcw?oc=5",
+      "published": "2026-11-26T04:31+09:00"
+    },
+    {
+      "id": "gn-89d0c41805",
+      "source": "뉴스",
+      "title": "에이서 니트로 V 블랙 프라이데이 특가, RTX 5050 모델 255달러 할인 판매 정보",
+      "shop": "games.gg",
+      "price": "",
+      "category": "에이서 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOZUhydWdaX1Zrb1BxNzVvM2lvNXRTc0JXQWRZWG9YcGNodng3TnJpMDl1eVhXWmpBVnBlc1lULXdOWXhPMWhlN2Z6ZWExX09hMTJGaGNCR19qWlhrSk9yVHlJTy1hc2ZUX295cWMzMjlwZndSRTBqZC00WlFfbFAzaVlJc0FEQnB1OUlsSi1aN3B5Z1duWS1mclRXblRhM3dwVHlQRDB0OV8tUGw0SGlxVjB4WEtmTkJGQy1qRndYSGNUUmtsai1yUFJMMjlaQUdpcG1nVG43ZXpkdXhTNW4ycm5GZGZHQU9Xa1JLSk1JdjJ6N3E3VFVldFJHNDZPdExSSkhWaVB0dHhBMURzR1RVVmhYV1pPN1lYMVM4UHFRX0Y1eUt6SDlmUVZyYXY5MGtTZF92T25vVEYzbHN3eGJtcmZkblpHb0xRaWs0VDU0bHZOMzNyajkyanF3SUF1QTczaUZsUW5VUXlzMVZGb3hQbw?oc=5",
       "published": "2026-11-26T04:31+09:00"
     },
     {
@@ -1179,17 +1190,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NTG5lZm54QVBzaDFsNURtbEhsNlBxaE0wakxZTGFnZTNPM05iNEJqWFBONkpUbkh3TkhjWGJabmFTXzhDc0Y3OGNGYWVGSkwtUkU1Zk1IQUxTZ9IBX0FVX3lxTE8tWnQxVnJMX2dLTEJUZnVCWUJkN0FkdVJNem52UUR5UUMwbTlVRU1iZ1p5Y0pMc2ZqUzdKSFVqbE8yZzdISGpyZC1WSHNfcklMUGJmZnZ6dDR6dXhtOENR?oc=5",
       "published": "2026-11-25T20:04+09:00"
-    },
-    {
-      "id": "gn-99f794cfe7",
-      "source": "뉴스",
-      "title": "LG유플러스, 유튜브 구독료 50% 할인 프로모션 진행",
-      "shop": "테크월드",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YMzVnSm9ab0NpZl85c1YtZFd6dzdsM2FPanM0SXBVSDRLM09POFJQRUp2cDhqbmdPTEZ2bUlzNTVCdGctYkRFNFphR0otNFhrQ3RJdEVrQWF4QWNqN3JiSGVRQW1jRURm?oc=5",
-      "published": "2026-11-25T17:41+09:00"
     },
     {
       "id": "gn-49e6dcd64a",
@@ -1322,17 +1322,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ta3c3SFlJUGtJLWY4OC1QTUxPNUphRkxIMFJvam5uVFJTVFY4UmZMNEk0UUtrVjBnWU5uNmU3WDl3bjVpR0NLVTZOVzFxZkhFODZZRQ?oc=5",
       "published": "2026-11-25T09:00+09:00"
-    },
-    {
-      "id": "gn-20ef91f300",
-      "source": "뉴스",
-      "title": "Dell Technologies Inc (DELL) 주식 움직였습니다 하락 11.08%에 11월24일: 투자자가 알아야 할 정보",
-      "shop": "TradingKey",
-      "price": "",
-      "category": "DELL 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWGNteGdSZHQ0UXRWMnd3d2xfRUJkNmNITE9obldTdHdENFNGVWdYV1RVMlljNkdvT1RocW9CUTk5ZUxZLUhWT0pUeW5VM1hJeUpQZHIzSW95M2s1SDhId2dfYzNEWXRLM010TXVjS1REUkM2MFJfX1hyYmhQb0d6WmhYTjREeS01elNCZ2UzOA?oc=5",
-      "published": "2026-11-25T03:17+09:00"
     }
   ]
 }
