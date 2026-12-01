@@ -136,11 +136,11 @@ components:
 
 ## Overview
 
-A personal tracker that gathers hot-deal and sale news matching configured keywords on a single screen. White background with black text by default; mint (`#73F3C3`) is the only accent. The user does two things here: **filter by keyword and jump to the original post.** Every element is judged by whether it helps one of those actions.
+A personal tracker that gathers hot-deal and sale news matching configured keywords on a single screen. White background with black text by default; mint (`#73F3C3`) is the only accent. The user filters posts, labels examples, reviews agent suggestions, and opens original posts. Every element is judged by whether it helps one of those actions.
 
 - Target: desktop browser (Chrome), served from localhost or GitHub Pages.
 - Data: the page reads `config.json` for keywords and `data/data.json` for collected posts. GitHub Actions refreshes the collected posts every 15 minutes.
-- The LLM filter (Chrome built-in LLM) runs when the user presses a button. Automatic runs are out of scope because the LLM only runs inside the browser and the first model download requires a user gesture.
+- The LLM filter (Chrome built-in LLM) runs when the user presses a button. The agent loop is also user-initiated and applies an exclusion only after approval. Automatic runs are out of scope because the LLM only runs inside the browser and the first model download requires a user gesture.
 - Out of scope: notifications, dark mode, workarounds for pages that can't be collected via RSS, automatic LLM runs.
 - UI copy is Korean. Korean strings in this document are the actual UI text and should be used as written.
 
@@ -174,7 +174,11 @@ The screen is a single top-to-bottom flow. No decorative sections, and this orde
 │ ┌──────────────────────────────────────────┐ │
 │ │ [desktop] [Samsung] [ASUS] … More ▾       │ │  ← config.json keywords
 │ │ 제외어 [입력______________] [추가]         │ │
-│ │ Sort: A–Z ▾   Clear selection [LLM filter] │ │
+│ │ Sort: A–Z ▾   Clear selection [AI로 거르기]│ │
+│ └──────────────────────────────────────────┘ │
+│ ┌──────────────────────────────────────────┐ │
+│ │ 정답 O/X · 현재 점수          [에이전트 실행]│ │
+│ │ [행동 제안 · 이유 · 승인]                  │ │
 │ └──────────────────────────────────────────┘ │
 │  수집 300건 → 키워드 20건 → AI 3건             │
 │  Sort deals: ending soonest ▾          ←  →  │
@@ -188,6 +192,7 @@ The screen is a single top-to-bottom flow. No decorative sections, and this orde
 
 - **Tag box**: shows the keywords in `config.json` and appears below the header. Shows two rows by default and expands with `더보기` (More) when it overflows. The expanded state is persisted.
 - **Exclusions**: one global list applies to all configured keywords. Add and delete terms in the tag box; persist the list in localStorage. Match titles without regard to whitespace or letter case.
+- **Agent panel**: follows the tag box. Each post has O/X answer-sheet controls; labels persist in localStorage. The panel shows the current score, an agent's action/value/reason, approval/rejection controls, and a per-round score history.
 - **Result counts**: show `수집 n건 → 키워드 m건 → AI k건` immediately above the board. Count unique posts at each stage.
 - **Kanban board**: one column per keyword. Columns extend horizontally; when they overflow, `←` `→` buttons move one column at a time. A button is disabled when there is nowhere further to go.
 - Repeating equal-width kanban columns is an exception to the "no uniform grid" rule because it reflects the information structure (grouping by keyword). Card heights inside a column vary with content.
@@ -228,9 +233,10 @@ Korean copy follows Toss's voice & tone guidelines.
 - Empty state (no results for filter): "이 키워드로 모은 소식이 아직 없어요. 15분마다 새로 모아요"
 - LLM judging in progress: "새 소식 12개를 살펴보고 있어요"
 - Browser without LLM support: "Chrome에서 열면 관심사에 맞는 글만 골라볼 수 있어요"
+- Agent panel: "정답 O/X를 표시하면 점수를 계산해요. 제안된 제외어는 승인 후에만 적용됩니다."
 
 **CTAs**
-- The label alone predicts the next action: "LLM 필터" ✕ → "관심사에 맞는 글만 보기" (Show only posts that match my interests) ○
+- The label alone predicts the next action: "LLM 필터" ✕ → "AI로 거르기" (Filter with AI) ○
 - Don't add helper text above a button that repeats what the button says.
 
 ## Components
@@ -264,13 +270,20 @@ Korean copy follows Toss's voice & tone guidelines.
 - No thumbnails: RSS doesn't provide them consistently, and they conflict with the text-first principle.
 - Articles grouped from the same press release show as one card with a collapsible "비슷한 기사 n개" (n similar articles).
 - If a post has no end date, omit the date line. No placeholder like "종료일 없음" (no end date).
+- Add `정답 O` / `정답 X` controls above the card link layer so users can mark whether a post should remain. Persist labels by post ID in localStorage; clicking the selected label again clears it.
+
+### Agent Panel
+- Place the panel after the tag box and before the result counts. It uses the same gray surface and spacing as the tag box.
+- Show the count of labeled posts and current exact-match score. The agent receives O/X examples, current funnel counts, keywords, and exclusions.
+- Show each suggested action, value, and reason with secondary `승인` / `거절` buttons. Never apply an exclusion before approval.
+- Record each round's action, reason, and score before/after. Stop after a score of at least 90%, three suggestions, or the agent's `stop` action.
 
 ### Buttons
-- There is exactly one `button-primary` (mint) on the screen: **관심사에 맞는 글만 보기** (the Chrome built-in LLM second-pass filter).
-- Everything else (clear selection, sort, more, ← →) is `button-secondary` or a text button.
+- There is exactly one `button-primary` (mint) on the screen: **AI로 거르기** (the Chrome built-in LLM second-pass filter).
+- Everything else (agent run/approval, clear selection, sort, more, ← →) is `button-secondary` or a text button.
 
 ### LLM Filter Button
-- `button-primary` at the bottom right of the tag box. Label: "관심사에 맞는 글만 보기".
+- `button-primary` at the bottom right of the tag box. Label: "AI로 거르기".
 - If the model hasn't been downloaded yet, the first click starts the download. Change the label to "AI 모델 받는 중이에요" and show progress.
 - While judging, show "새 소식 12개를 살펴보고 있어요" next to the button. Filter out cards as soon as each judgment finishes; never leave the screen empty while waiting.
 - Judge only posts that pass the keyword filter. Translate the configured keywords with `KoTranslate` and pass them as `interests` to `AI.loadPrompt`.
