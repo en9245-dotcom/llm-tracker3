@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-02T01:10+09:00",
+  "updated": "2026-12-02T03:15+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-ec3fbbff28",
+      "source": "뽐뿌",
+      "title": "[네이버쇼핑] 진라면(매운맛/순한맛 선택 가능) 20개 (10,060원/무료)",
+      "shop": "네이버쇼핑",
+      "price": "10,060원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753305",
+      "published": "2026-12-02T01:56+09:00"
+    },
+    {
+      "id": "pp-bf9f48a01a",
+      "source": "뽐뿌",
+      "title": "[무신사]2PACK / 2TYPE 베이직 반목 긴목 폴라 긴팔 티셔츠_4color (1,000원/무료)",
+      "shop": "무신사",
+      "price": "1,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753304",
+      "published": "2026-12-02T01:28+09:00"
+    },
     {
       "id": "pp-62ea4bbabe",
       "source": "뽐뿌",
@@ -686,14 +708,14 @@
       "published": "2026-12-01T19:50+09:00"
     },
     {
-      "id": "gn-8eabdd8aa8",
+      "id": "gn-d547ccc118",
       "source": "뉴스",
       "title": "MSI, G마켓·옥션 '월첫세일'서 게이밍 데스크탑 할인",
       "shop": "게임메카",
       "price": "",
       "category": "데스크탑 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6c1F3QTJfcVQtbmdmdGRLRTVIM0xGaXMzemRXbktoeDRGN0RGTExKLTFGU0YtU3g2S2JoUkJxTWZPaHpvd1dpaE10NElGLTlqNmRhNWl4NUhWYUXSAVtBVV95cUxQenNRd0EyX3FULW5nZnRkS0U1SDNMRmlzM3pkV25LaHg0RjdERkxMSi0xRlNGLVN4NktiaFJCcU1mT2h6b3dXaWhNdDRJRi05ajZkYTVpeDVIVmFF?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tVGp4ZTA2aFEtMThaSTQtMWlhZDh4Wmg3bnhka3JoWmk3RmpXaS10WnluTjFJU2owaU5EOVVzY2hrX090bEFyWG5LMkRKMWl6cTFPV0dNZ3nSAVtBVV95cUxQenNRd0EyX3FULW5nZnRkS0U1SDNMRmlzM3pkV25LaHg0RjdERkxMSi0xRlNGLVN4NktiaFJCcU1mT2h6b3dXaWhNdDRJRi05ajZkYTVpeDVIVmFF?oc=5",
       "published": "2026-12-01T17:00+09:00"
     },
     {
@@ -1197,7 +1219,7 @@
       "title": "연중 최대 할인제 나선 삼성·LG, 가전 불황 속 실적 방어 총력전",
       "shop": "글로벌이코노믹",
       "price": "",
-      "category": "LG 할인",
+      "category": "삼성 할인",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUF5Nmc3RHMyeUxZa2g0bWxVSlJILWFZYjM2VEJ0eXZBT1pBbXktQnpxTVdoSlE3c3ZYZ0pjRlJGNTI0STBKSklBLXlQd3BxY3FzWlo4bmxNbzViZG4zbkYwTi0wbkhXRzIxdnFkRmtjdFJsckJoUm9iVVB2X0FjVWhONlZvUQ?oc=5",
       "published": "2026-11-25T14:44+09:00"
