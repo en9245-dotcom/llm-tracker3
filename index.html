@@ -148,13 +148,23 @@ function allDeals() {
     for (const it of ITEMS) {
       if (!norm(it.title).includes(norm(kw))) continue;
       list.push({
-        id: it.id + '|' + kw, kw, src: it.source, title: it.title, url: it.link,
+        id: it.id + '|' + kw, itemId: it.id, kw, src: it.source, title: it.title, url: it.link,
         start: mmdd(it.published), end: null, ts: it.published || '', similar: []
       });
     }
   }
   dealsMemo = { key, list };
   return list;
+}
+
+function uniqueDeals() {
+  const byId = new Map();
+  for (const deal of allDeals()) {
+    const existing = byId.get(deal.itemId);
+    if (existing) existing.keywords.push(deal.kw);
+    else byId.set(deal.itemId, { ...deal, keywords: [deal.kw] });
+  }
+  return [...byId.values()];
 }
 
 async function loadConfig() {
@@ -189,12 +199,14 @@ async function loadData() {
   }
   loading = false;
   updateLast();
+  updateAiDiagnostic();
   render();
 }
 
 /* Prompt API(ai.js)와 Translator API(translator-ko.js)가 둘 다 있어야 판단할 수 있어요. */
 const LLM_SUPPORTED = AI.isSupported() && KoTranslate.isSupported();
 const STORE_KEY = 'update-tracker:v1';
+let storageError = null;
 
 /* ────────────────────────── 상태 ────────────────────────── */
 const saved = (() => { try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch (e) { return {}; } })();
@@ -204,14 +216,23 @@ const state = {
   kwSort: ['asc', 'desc'].includes(saved.kwSort) ? saved.kwSort : 'config',
   dealSort: saved.dealSort || 'start',                         // start(최신순, 기본) | end
   expanded: !!saved.expanded,                                  // 태그 박스 펼침
-  aiCache: saved.aiCache || {},                              // { dealId: { relevant, price, discount } } (예전 형식: true | false)
+  aiCache: Object.fromEntries(Object.entries(saved.aiCache || {}).filter(([, entry]) => (
+    typeof entry?.promptHash === 'string' && typeof entry.result?.relevant === 'boolean'
+  ))),                                                        // { itemId: { result, promptHash } }
   // 저장하지 않는 상태
   // llm: idle | downloading(모델 받는 중) | judging(판단 중) | on(거른 결과 보기)
   llm: 'idle', dl: 0, judged: 0, toJudge: 0, open: {}
 };
 function persist() {
   const { selected, kwSort, dealSort, expanded, aiCache } = state;
-  try { localStorage.setItem(STORE_KEY, JSON.stringify({ selected, kwSort, dealSort, expanded, aiCache })); } catch (e) {}
+  try {
+    localStorage.setItem(STORE_KEY, JSON.stringify({ selected, kwSort, dealSort, expanded, aiCache }));
+    storageError = null;
+  } catch (e) {
+    storageError = e instanceof Error ? e.message : String(e);
+    console.error('localStorage 저장 실패:', e);
+  }
+  updateAiDiagnostic();
 }
 function set(patch) { Object.assign(state, patch); persist(); render(); }
 
@@ -231,8 +252,8 @@ function sortedKeywords() {
   return list;
 }
 function isHiddenByLlm(d) {
-  const v = state.aiCache[d.id];
-  return state.llm !== 'idle' && (v === false || v?.relevant === false);
+  const result = state.aiCache[d.itemId]?.result;
+  return state.llm !== 'idle' && result?.relevant === false;
 }
 function dealsFor(kw) {
   const items = allDeals().filter((d) => d.kw === kw && !isHiddenByLlm(d));
@@ -283,7 +304,7 @@ function renderTagBox() {
   } else if (state.llm === 'on') {
     right += `<button type="button" class="btn btn-sec on-surface" data-act="llm-off">모든 글 보기</button>`;
   } else {
-    const busy = state.llm === 'downloading' || state.llm === 'judging' || loading;
+    const busy = state.llm === 'downloading' || state.llm === 'judging' || loading || configLoading || !promptHash;
     right += `<button type="button" class="btn btn-pri" data-act="llm-on" ${busy ? 'disabled' : ''}>${state.llm === 'downloading' ? 'AI 모델 받는 중이에요' : '관심사에 맞는 글만 보기'}</button>`;
   }
 
@@ -308,9 +329,9 @@ function renderTagBox() {
 
 // AI가 뽑은 가격·할인 (검사를 거친 값). 판단 전이거나 예전 캐시(true/false)면 안 보여줘요
 function renderAiInfo(d) {
-  const v = state.aiCache[d.id];
-  if (state.llm === 'idle' || !v || typeof v !== 'object') return '';
-  return `<span class="label">가격 ${esc(v.price)} · 할인 ${esc(v.discount)}</span>`;
+  const result = state.aiCache[d.itemId]?.result;
+  if (state.llm === 'idle' || !result) return '';
+  return `<span class="label">가격 ${esc(result.price)} · 할인 ${esc(result.discount)}</span>`;
 }
 
 function renderCard(d) {
@@ -395,8 +416,60 @@ function render() {
 
 /* ────────────────────────── LLM 판단 (ai.js + translator-ko.js) ────────────────────────── */
 const aiDiag = document.getElementById('ai-diag');
-const showAiStatus = (msg) => { aiDiag.textContent = msg; };
+const showAiStatus = (msg) => { aiStatusText = msg; updateAiDiagnostic(); };
 let running = false;
+let promptHash = null;
+let promptHashError = null;
+let aiStatusText = '';
+
+async function hashPrompt(text) {
+  if (!self.crypto?.subtle) throw new Error('이 브라우저에서는 SHA-256 해시를 계산할 수 없어요');
+  const digest = await self.crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+  return Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, '0')).join('');
+}
+
+function hasCachedResult(itemId, hash) {
+  const entry = state.aiCache[itemId];
+  return entry?.promptHash === hash && typeof entry.result?.relevant === 'boolean';
+}
+
+function updateAiDiagnostic() {
+  if (!aiDiag) return;
+  const deals = uniqueDeals();
+  const savedCount = promptHash ? deals.filter((d) => hasCachedResult(d.itemId, promptHash)).length : 0;
+  const newCount = deals.length - savedCount;
+  const messages = [
+    aiStatusText,
+    promptHashError && `프롬프트 해시 확인 실패: ${promptHashError}`,
+    `새로 판단 ${newCount}건 / 저장된 결과 ${savedCount}건`,
+    storageError && `localStorage 저장 실패: ${storageError}`
+  ].filter(Boolean);
+  aiDiag.textContent = messages.join(' · ');
+}
+
+async function refreshAiDiagnosis() {
+  try {
+    const d = await AI.diagnose();
+    aiStatusText = `내장 AI 상태: secure=${d.secure} · LM=${d.lm} · 번역=${d.translate}`;
+  } catch (e) {
+    aiStatusText = `내장 AI 상태 확인 실패: ${e instanceof Error ? e.message : String(e)}`;
+  }
+  updateAiDiagnostic();
+}
+
+async function loadPromptHash() {
+  try {
+    const res = await fetch('ai/prompt.md', { cache: 'no-store' });
+    if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
+    promptHash = await hashPrompt(await res.text());
+    promptHashError = null;
+  } catch (e) {
+    promptHashError = e instanceof Error ? e.message : String(e);
+    console.error('prompt.md 해시 계산 실패:', e);
+  }
+  updateAiDiagnostic();
+  render();
+}
 
 /* AI 답을 화면에 붙이기 전 검사: price·discount의 숫자가 원래(한국어) 제목에 없으면 '정보 없음'
  * 예) 제목 "… 549,000원 …", AI "549,000 won" → 통과 / AI "499,000 won" → 정보 없음
@@ -418,8 +491,9 @@ function checkAiResult(out, title) {
 }
 
 function runLlm() {
-  if (running || loading) return;
-  const pending = allDeals().filter((d) => typeof state.aiCache[d.id] !== 'object');   // 예전 캐시(true/false)는 다시 판단
+  if (running || loading || !promptHash) return;
+  const pending = uniqueDeals().filter((d) => !hasCachedResult(d.itemId, promptHash));
+  updateAiDiagnostic();
   if (!pending.length) { set({ llm: 'on' }); return; }   // 이미 판단한 글은 캐시 사용
   running = true;
   // 모델 다운로드는 클릭 직후(사용자 활성화가 살아 있을 때)에만 시작돼요 → 어떤 await보다 먼저 호출
@@ -431,31 +505,33 @@ function runLlm() {
   };
   const ready = Promise.all([AI.prepare(onProgress), KoTranslate.prepare(onProgress)]);
   set({ llm: 'downloading', dl: 0, judged: 0, toJudge: pending.length });
-  judge(pending, ready);
+  judge(pending, ready, promptHash);
 }
 
-async function judge(pending, ready) {
+async function judge(pending, ready, judgmentPromptHash) {
   try {
     await ready;
     set({ llm: 'judging' });
-    showAiStatus('');
     const interests = await KoTranslate.toEnglish(state.keywords.slice());   // 관심사(키워드)도 영어로
     const session = await AI.createSession(await AI.loadPrompt('ai/prompt.md', { interests }));   // 판단 기준
     const schema = await AI.loadSchema('ai/schema.json');                                              // 답 형식
     for (const d of pending) {
       try {
-        const [kw, title] = await KoTranslate.toEnglish([d.kw, d.title]);
-        const out = await AI.ask(session, `Keyword: ${kw}\nItem (${d.src === '뉴스' ? 'news headline' : 'deal post'}): ${title}`, schema);
-        state.aiCache[d.id] = checkAiResult(out, d.title);   // 원래 제목과 대조한 뒤에 저장·표시
+        const [keywords, title] = await KoTranslate.toEnglish([d.keywords.join(', '), d.title]);
+        const out = await AI.ask(session, `Keywords: ${keywords}\nItem (${d.src === '뉴스' ? 'news headline' : 'deal post'}): ${title}`, schema);
+        state.aiCache[d.itemId] = { result: checkAiResult(out, d.title), promptHash: judgmentPromptHash };
       } catch (e) {
         console.warn('판단 실패 (숨기지 않고 보여줘요):', d.title, e);
-        state.aiCache[d.id] = { relevant: true, price: NO_INFO, discount: NO_INFO };
+        state.aiCache[d.itemId] = {
+          result: { relevant: true, price: NO_INFO, discount: NO_INFO },
+          promptHash: judgmentPromptHash
+        };
       }
       set({ judged: state.judged + 1 });
     }
     session.destroy();
     set({ llm: 'on' });
-    AI.showDiagnosis(aiDiag);
+    await refreshAiDiagnosis();
   } catch (e) {
     console.error(e);
     set({ llm: 'idle' });
@@ -495,7 +571,8 @@ document.fonts && document.fonts.ready.then(() => { updateArrows(); updateMore()
 render();
 loadConfig();
 loadData();
-AI.showDiagnosis(aiDiag);
+refreshAiDiagnosis();
+loadPromptHash();
 </script>
 </body>
 </html>
