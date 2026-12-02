@@ -1,8 +1,173 @@
 {
-  "updated": "2026-12-02T20:16+09:00",
+  "updated": "2026-12-02T22:23+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-74d4ccc28b",
+      "source": "뽐뿌",
+      "title": "[롯데온] 국내산 동해안 반건조 손질 물가자미 5미 (19,900원/무배)",
+      "shop": "롯데온",
+      "price": "19,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753600",
+      "published": "2026-12-02T22:17+09:00"
+    },
+    {
+      "id": "pp-ebc935ab9d",
+      "source": "뽐뿌",
+      "title": "[네이버] 포항 구룡포 과메기 세트 (29,600/3,000)",
+      "shop": "네이버",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753599",
+      "published": "2026-12-02T22:13+09:00"
+    },
+    {
+      "id": "pp-c8bbdebde1",
+      "source": "뽐뿌",
+      "title": "[G마켓] 건국 오리지널 멸균우유 200ml 48팩 (23,940원/무료)",
+      "shop": "G마켓",
+      "price": "23,940원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753598",
+      "published": "2026-12-02T22:10+09:00"
+    },
+    {
+      "id": "pp-c74e1752e2",
+      "source": "뽐뿌",
+      "title": "[G마켓] 일리윤 세라마이드 아토로션 564ml 2개+50ml 2개 (29,330/무료)",
+      "shop": "G마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753597",
+      "published": "2026-12-02T21:59+09:00"
+    },
+    {
+      "id": "pp-6be43259fe",
+      "source": "뽐뿌",
+      "title": "[은하수월드] 인천 와일드벅스 곤충탐험대 입장권 외 (대인 6,900원)",
+      "shop": "은하수월드",
+      "price": "대인 6,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753596",
+      "published": "2026-12-02T21:53+09:00"
+    },
+    {
+      "id": "pp-396974a90c",
+      "source": "뽐뿌",
+      "title": "[G마켓] 하남쭈꾸미쭈꾸미볶음 500g 5팩 (47,540원/무배)",
+      "shop": "G마켓",
+      "price": "47,540원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753595",
+      "published": "2026-12-02T21:50+09:00"
+    },
+    {
+      "id": "pp-059f76c78d",
+      "source": "뽐뿌",
+      "title": "[G마켓] 올반 얇은피인생왕교자 455gx6팩 (16,940원/무배)",
+      "shop": "G마켓",
+      "price": "16,940원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753594",
+      "published": "2026-12-02T21:46+09:00"
+    },
+    {
+      "id": "pp-1820745852",
+      "source": "뽐뿌",
+      "title": "[롯데온] 살로몬 트레일블레이저 10 블랙 (63,800원/무료)",
+      "shop": "롯데온",
+      "price": "63,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753593",
+      "published": "2026-12-02T21:45+09:00"
+    },
+    {
+      "id": "pp-2510847c3a",
+      "source": "뽐뿌",
+      "title": "[옥션] 언더아머 트레이닝 맨투맨 후드 긴바지 겨울용 이너웨어 균일가 47종택1 (40,480원/무료)",
+      "shop": "옥션",
+      "price": "40,480원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753592",
+      "published": "2026-12-02T21:41+09:00"
+    },
+    {
+      "id": "pp-d802ae84b8",
+      "source": "뽐뿌",
+      "title": "[무신사] 나이키 ACG 에어리즈 UV 프로텍션 재킷 블랙 (97,800원/무료배송)",
+      "shop": "무신사",
+      "price": "97,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753591",
+      "published": "2026-12-02T21:39+09:00"
+    },
+    {
+      "id": "pp-0a29e9a96c",
+      "source": "뽐뿌",
+      "title": "[11번가] 국내산 1/1+ 돼지 옛날양념갈비 1kg 2팩 (16,900원/무료)",
+      "shop": "11번가",
+      "price": "16,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753590",
+      "published": "2026-12-02T21:35+09:00"
+    },
+    {
+      "id": "pp-7f15f249e5",
+      "source": "뽐뿌",
+      "title": "[SK스토아] 58주년에디션한정패키지 동국제약 마데카크림 타이트리프팅 50ml 9개 + 50mlx2 + 1ml 1개 + 종이팩 2개 (카드할인 85,415원/무료)",
+      "shop": "SK스토아",
+      "price": "카드할인 85,415원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753589",
+      "published": "2026-12-02T21:31+09:00"
+    },
+    {
+      "id": "pp-a46b8be9a3",
+      "source": "뽐뿌",
+      "title": "[롯데온] 홍천 비발디파크 스노위랜드 주중 이용권 (25,270원~/무료)",
+      "shop": "롯데온",
+      "price": "25,270원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753588",
+      "published": "2026-12-02T21:24+09:00"
+    },
+    {
+      "id": "pp-71adfd1e90",
+      "source": "뽐뿌",
+      "title": "[PURSE] 퓨어스 애사비 1+1 (47,900원/무료)",
+      "shop": "PURSE",
+      "price": "47,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753587",
+      "published": "2026-12-02T21:15+09:00"
+    },
+    {
+      "id": "pp-bb20b2dea6",
+      "source": "뽐뿌",
+      "title": "[네이버] 갈비탕600g 2팩+설렁탕600g2팩+육개장600g (17,500원/무료)",
+      "shop": "네이버",
+      "price": "17,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753586",
+      "published": "2026-12-02T21:12+09:00"
+    },
     {
       "id": "pp-240ad3b7b9",
       "source": "뽐뿌",
@@ -332,6 +497,17 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753500",
       "published": "2026-12-02T17:28+09:00"
+    },
+    {
+      "id": "gn-ac77a60ce2",
+      "source": "뉴스",
+      "title": "\"리전 탭 40% 할인\"...레노버, 'AGF 2026'서 게이밍 부스 연다",
+      "shop": "trend-korea.co.kr",
+      "price": "",
+      "category": "레노버 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5adGtHTlJ4emd5dzh4LWg5NEpPRE9uSG0xVERrcEpPMDVBN0RWdHBGZ1VyZ3VzT2oxazdxV2FHTlBUT3hXNllRZDdMd3NMYXd6RTYxWTcxRlp4ZlVCTzB4ZjdXeERSNGtGc2h2bU5OUQ?oc=5",
+      "published": "2026-12-02T17:06+09:00"
     },
     {
       "id": "pp-ffa64cac07",
@@ -697,14 +873,14 @@
       "published": "2026-12-02T11:14+09:00"
     },
     {
-      "id": "gn-df5ee82d1c",
+      "id": "gn-c2f686909d",
       "source": "뉴스",
       "title": "한국레노버, ‘AGF 2026’ 첫 참가… 게이밍 노트북·태블릿 체험 부스 운영",
       "shop": "Chosunbiz",
       "price": "",
       "category": "레노버 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2tTYU41OWR6NFJ0Q1MwbkZxeVhTbU0yQWZRaE1ZWS00ejJBdzJtR1I0eVhRZXBCaE5NRzBTZ3dJcHpyX3R6MW5xVUpvRFlSZlRJMk9sTGtxVUN1djBKVGw1RFJrcVBHLTRuWGE1OHFNTFJnMGI2My12N0o3R1VRS0V30gGWAUFVX3lxTE5SUjg0MTVranlqM3RPX3NmTTIzUDRwRkhwSlR4ckFWZDRVNkhwMk81WTBFWVNzVmlnaXBZTEdmV2RTd2VaR3BpczlNbEVZcXhvWlA2MkdfelVCQUNlNjh0MzlpcUVmTGZlR0pnUW82cnEySVpGdTB1S0ZDVXJ4MF9meXd2eXNYZUhnbmFFN0dCaC1XVHpsUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUlI4NDE1a2p5ajN0T19zZk0yM1A0cEZIcEpUeHJBVmQ0VTZIcDJPNVkwRVlTc1ZpZ2lwWUxHZldkU3dlWkdwaXM5TWxFWXF4b1pQNjJHX3pVQkFDZTY4dDM5aXFFZkxmZUdKZ1FvNnJxMklaRnUwdUtGQ1VyeDBfZnl3dnlzWGVIZ25hRTdHQmgtV1R6bFHSAZYBQVVfeXFMTlJSODQxNWtqeWozdE9fc2ZNMjNQNHBGSHBKVHhyQVZkNFU2SHAyTzVZMEVZU3NWaWdpcFlMR2ZXZFN3ZVpHcGlzOU1sRVlxeG9aUDYyR196VUJBQ2U2OHQzOWlxRWZMZmVHSmdRbzZycTJJWkZ1MHVLRkNVcngwX2Z5d3Z5c1hlSGduYUU3R0JoLVdUemxR?oc=5",
       "published": "2026-12-02T10:53+09:00"
     },
     {
