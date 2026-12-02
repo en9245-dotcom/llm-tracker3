@@ -1,8 +1,214 @@
 {
-  "updated": "2026-12-02T13:17+09:00",
+  "updated": "2026-12-02T15:27+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: 데스크탑 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "뉴스: 삼성 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: ASUS 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: LG 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: MSI 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: HP 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: DELL 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: 레노버 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: 에이서 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: 기가바이트 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-ffa64cac07",
+      "source": "뽐뿌",
+      "title": "[무신사] 맥스 오토 슬라이드 벨트 (6,930원/무료)",
+      "shop": "무신사",
+      "price": "6,930원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753449",
+      "published": "2026-12-02T15:24+09:00"
+    },
+    {
+      "id": "pp-b8af1c1e6d",
+      "source": "뽐뿌",
+      "title": "[네이버]라라스윗 파인트2개+끌레도르및 기타 미니컵 4개+증정(21,900원/무료)",
+      "shop": "네이버",
+      "price": "21,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753448",
+      "published": "2026-12-02T15:23+09:00"
+    },
+    {
+      "id": "pp-7ab0fb15b6",
+      "source": "뽐뿌",
+      "title": "[G마켓] (옵션선택)몬스터에너지 355ml x 24캔 (27,560원/무료)",
+      "shop": "G마켓",
+      "price": "27,560원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753447",
+      "published": "2026-12-02T15:20+09:00"
+    },
+    {
+      "id": "pp-59a53c6283",
+      "source": "뽐뿌",
+      "title": "[종근당건강몰] 락토핏코어 360포 기획세트 (56,279원/무료)",
+      "shop": "종근당건강몰",
+      "price": "56,279원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753446",
+      "published": "2026-12-02T15:20+09:00"
+    },
+    {
+      "id": "pp-361c43adf0",
+      "source": "뽐뿌",
+      "title": "[11번가] 제주 노지 조생감귤 중대과 5kg (6,840원/무료)",
+      "shop": "11번가",
+      "price": "6,840원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753445",
+      "published": "2026-12-02T15:20+09:00"
+    },
+    {
+      "id": "pp-bac686b376",
+      "source": "뽐뿌",
+      "title": "[롯데온] 아워홈 치킨 가라아게 1kg 3팩 (19,900원/무료)",
+      "shop": "롯데온",
+      "price": "19,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753444",
+      "published": "2026-12-02T15:18+09:00"
+    },
+    {
+      "id": "pp-8c12c148b8",
+      "source": "뽐뿌",
+      "title": "[무신사] 베리클로젯 로우키 상하 세트 (41,920원/무배)",
+      "shop": "무신사",
+      "price": "41,920원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753443",
+      "published": "2026-12-02T15:17+09:00"
+    },
+    {
+      "id": "pp-d35ed4c9ce",
+      "source": "뽐뿌",
+      "title": "[뷰리티]톰 글로우 레이어링 앰플 미스트 73.8ml (7,900원/15,000원 이상 무배)",
+      "shop": "뷰리티",
+      "price": "7,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753442",
+      "published": "2026-12-02T15:12+09:00"
+    },
+    {
+      "id": "pp-c9695e3d78",
+      "source": "뽐뿌",
+      "title": "[네이버] 분리수거함 쓰레기통 비닐봉투 특대형 100L 100매 (10,900원/네멤무배)",
+      "shop": "네이버",
+      "price": "10,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753441",
+      "published": "2026-12-02T15:09+09:00"
+    },
+    {
+      "id": "pp-1f5708951c",
+      "source": "뽐뿌",
+      "title": "지마켓)오리온 오징어땅콩 98g x 16개(박스)(14,900원,무배)",
+      "shop": "",
+      "price": "14,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753440",
+      "published": "2026-12-02T15:04+09:00"
+    },
+    {
+      "id": "pp-c556013839",
+      "source": "뽐뿌",
+      "title": "[11번가타임딜] 남해안 활 새꼬막 3kg 소 (9,270원/무배)",
+      "shop": "11번가타임딜",
+      "price": "9,270원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753439",
+      "published": "2026-12-02T15:02+09:00"
+    },
+    {
+      "id": "pp-dd39d4f8c4",
+      "source": "뽐뿌",
+      "title": "[G마켓] 청정해역 부드러운 염장 미역3kg(13,330원/무료)",
+      "shop": "G마켓",
+      "price": "13,330원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753438",
+      "published": "2026-12-02T15:02+09:00"
+    },
+    {
+      "id": "pp-874bd5fdeb",
+      "source": "뽐뿌",
+      "title": "[쿠팡] 폴라도레 1+1 인체공학 경추베개 (19,900원/무료)",
+      "shop": "쿠팡",
+      "price": "19,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753437",
+      "published": "2026-12-02T15:00+09:00"
+    },
+    {
+      "id": "pp-daf08db678",
+      "source": "뽐뿌",
+      "title": "[네이버] 통영 제철 비단 홍 가리비 4kg (9,000원/네멤무료)",
+      "shop": "네이버",
+      "price": "9,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753436",
+      "published": "2026-12-02T14:51+09:00"
+    },
+    {
+      "id": "pp-1b7c755af2",
+      "source": "뽐뿌",
+      "title": "[11번가] 삼성전자 삼성 마이크로SD PRO PLUS 128GB 카드리더기 구성( 42,230원무배)",
+      "shop": "11번가",
+      "price": "42,230원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753435",
+      "published": "2026-12-02T14:45+09:00"
+    },
     {
       "id": "pp-b8f2dda891",
       "source": "뽐뿌",
@@ -1740,50 +1946,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSVVpMWVlQNmF1QjNMR3NWd3cwaVpJMWp1dllvX1FfVFd2MTA4QXlXU29tWTU2amVEX0h2cHpOREtzX3hOanRERGlpcjBPbmxpUE00UTBqcllxZV9Pbk0zZ2xZNEU?oc=5",
       "published": "2026-11-25T15:27+09:00"
-    },
-    {
-      "id": "gn-8aa8eacacf",
-      "source": "뉴스",
-      "title": "LG유플러스, 유튜브 프리미엄 구독료 50% 할인이벤트",
-      "shop": "뉴스락",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Pb1dMRlNzeS1ndHkweTAxWWlILXVyNTZRaS1MWHp5a3pRSVloQVhwOG8wVGZsZHFIX3Rqanl2NmRYOVdjUUVBYkpOQnVER1lxNUlhX3pxV1RmTExTa1F1RG1YRTNvSEFWQWpORw?oc=5",
-      "published": "2026-11-25T15:19+09:00"
-    },
-    {
-      "id": "gn-7c9c2512e4",
-      "source": "뉴스",
-      "title": "연중 최대 할인제 나선 삼성·LG, 가전 불황 속 실적 방어 총력전",
-      "shop": "글로벌이코노믹",
-      "price": "",
-      "category": "삼성 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUF5Nmc3RHMyeUxZa2g0bWxVSlJILWFZYjM2VEJ0eXZBT1pBbXktQnpxTVdoSlE3c3ZYZ0pjRlJGNTI0STBKSklBLXlQd3BxY3FzWlo4bmxNbzViZG4zbkYwTi0wbkhXRzIxdnFkRmtjdFJsckJoUm9iVVB2X0FjVWhONlZvUQ?oc=5",
-      "published": "2026-11-25T14:44+09:00"
-    },
-    {
-      "id": "gn-e1c9238277",
-      "source": "뉴스",
-      "title": "LG유플러스 '유독', 블랙프라이데이 맞아 유튜브 구독료 2개월간 50% 할인",
-      "shop": "비욘드포스트",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81cDRnRDFCOE1NUUp6QzFpNXVJbFZGbFZ5RTczTkVWYlUtZDFSc3YzZ3JBVkZmLWw4b0M0NWNSMjEybTd5LUhlWkREVndsWVljX296cTBwUS02U0RSNUdidDlWTmM3cW93b19MaVVnS0NaaU5wV1dlUzZmT2Q?oc=5",
-      "published": "2026-11-25T14:37+09:00"
-    },
-    {
-      "id": "gn-07f6e29f2c",
-      "source": "뉴스",
-      "title": "LG유플러스 '유독', 블랙프라이데이 맞이 유튜브 반값 할인",
-      "shop": "연합뉴스",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wMmZJS3d1LXphNEdDY2hJU1otOThPa3ExVnVBZ2EtcGZlWWRPR2EzdTk1Q2lLbDZqWnJsd2hfendObUdXSFZrdzdwMnNqRlpCejkzTVRhRE1GRTQ?oc=5",
-      "published": "2026-11-25T13:39+09:00"
     }
   ]
 }
