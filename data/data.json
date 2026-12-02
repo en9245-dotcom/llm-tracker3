@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-03T02:39+09:00",
+  "updated": "2026-12-03T04:37+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-38c228b67f",
+      "source": "뽐뿌",
+      "title": "[토스] 리벤스 로얄플러스 물티슈, 캡형, 70매, 10팩(8800/무료배송)",
+      "shop": "토스",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753648",
+      "published": "2026-12-03T03:53+09:00"
+    },
+    {
+      "id": "pp-767e096c0c",
+      "source": "뽐뿌",
+      "title": "[G마켓] 레고 아이디어 21356 미시시피강 증기선 (293,930원/무료) 외 5종 (11373, 11383, 75639, 31168, 31387)",
+      "shop": "G마켓",
+      "price": "293,930원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753647",
+      "published": "2026-12-03T03:29+09:00"
+    },
     {
       "id": "pp-e2acf4cf36",
       "source": "뽐뿌",
@@ -2587,61 +2609,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HT29GLW9oZURDWnJhNlczQUpYUTAzay0xQXViWGJkNG5va2w4TVJaSTFERk5CVmttblZ3LXVuemJJaGJCUkcwQ3o4a1c1QkR0SW1DTmxOTkNRUHRJOHNqVGdwbk1HUQ?oc=5",
       "published": "2026-11-26T08:40+09:00"
-    },
-    {
-      "id": "gn-d09eab6023",
-      "source": "뉴스",
-      "title": "Asus TUF A16, 월마트서 700달러 대폭 할인 혜택으로 1,099달러 판매 중",
-      "shop": "games.gg",
-      "price": "",
-      "category": "ASUS 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWF9GRUJONzcyVWlWR1dXTndVSGlmYmNzUEdLN0tjTDdMNWdjNjYwYlRpZ25Ja0QzcWF3X0E0TC1sWDc1ZFVnYm1reXF0OW9SZVh2LVJTUVhsVmRsTlR3U0hFNW4wOTJrSll5TU9mZ1R5dzZYNzRyVHo3MGp5TDFfYUVycHJlQnFRM25qbXZkWm9Mc2NkUkQyOVdqeXo2Y1pybkdiT0tCRllkNktvd21veHhnLWFLS21UZlp5dnpCNW80Tnkzajd1SjMzeEhpc3drZFFvNVkzOA?oc=5",
-      "published": "2026-11-26T04:31+09:00"
-    },
-    {
-      "id": "gn-89d0c41805",
-      "source": "뉴스",
-      "title": "에이서 니트로 V 블랙 프라이데이 특가, RTX 5050 모델 255달러 할인 판매 정보",
-      "shop": "games.gg",
-      "price": "",
-      "category": "에이서 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOZUhydWdaX1Zrb1BxNzVvM2lvNXRTc0JXQWRZWG9YcGNodng3TnJpMDl1eVhXWmpBVnBlc1lULXdOWXhPMWhlN2Z6ZWExX09hMTJGaGNCR19qWlhrSk9yVHlJTy1hc2ZUX295cWMzMjlwZndSRTBqZC00WlFfbFAzaVlJc0FEQnB1OUlsSi1aN3B5Z1duWS1mclRXblRhM3dwVHlQRDB0OV8tUGw0SGlxVjB4WEtmTkJGQy1qRndYSGNUUmtsai1yUFJMMjlaQUdpcG1nVG43ZXpkdXhTNW4ycm5GZGZHQU9Xa1JLSk1JdjJ6N3E3VFVldFJHNDZPdExSSkhWaVB0dHhBMURzR1RVVmhYV1pPN1lYMVM4UHFRX0Y1eUt6SDlmUVZyYXY5MGtTZF92T25vVEYzbHN3eGJtcmZkblpHb0xRaWs0VDU0bHZOMzNyajkyanF3SUF1QTczaUZsUW5VUXlzMVZGb3hQbw?oc=5",
-      "published": "2026-11-26T04:31+09:00"
-    },
-    {
-      "id": "gn-b04aefb9fa",
-      "source": "뉴스",
-      "title": "LG 울트라기어 27GX700A-B 게이밍 모니터 블랙 프라이데이 $200 할인",
-      "shop": "games.gg",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQbUFXdEJLRVItM0Q2T1k5X0pLQUpsSUc0bDBWU2Y4TWIxME5hd21yZlR4TVRoU0N0UDdCbi10bGRiWjNNT2xrMTZoQURJN3c0eHBCNnNpUmZKYlBBUlg2VFJYZGc1RzBQR0xvOFE2bjRRNFZJb2xLQVNBcDg0NUw1SmpOYjA0dzdnUlJfSG9IRjhUb1JDSlF3Q1VhODdMeTQ2ZUJuNDdrVEQzUUU5N09CRlhfeGpBN1A2WnU5bmVFM1N1LWNOamhqclRtZ3pGT2lEY09RNUowaXY1U2JScWRKZnptTU9YME5fdFZ6dHZiemxNd29zNGUyeDUyZEVNbTZLQ1J0ME1oenRHbjVpN1JpdHJKSnNNbG13TWdfcw?oc=5",
-      "published": "2026-11-26T04:31+09:00"
-    },
-    {
-      "id": "gn-0c2615cd05",
-      "source": "뉴스",
-      "title": "LG 가전 구독 월 최대 3만5000원 할인",
-      "shop": "동아일보",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xRnFPWi0wTVYwbXBPbDNKbzJWb3NCWVNEbVh6R1BLWFJzR1dBNHhfNU53WnV4NnZmY0doZkZ0NDFqMmFsS3BTelNTcHpYd2I0ZjFuWktZTmhqSmRHcFo2bTFsVGJjRmkxMHFGeUtWQ2V2bHJTOHfSAWZBVV95cUxNOWZRdHhLelg0Z2RsSnlDQnloalBBYTlKUnZxRXNLc2tfQ1FPQlpIQmEzMHF6bEFuRUgyR1FCcU1mRkt2NzRDdzZ0Smw2bzk3MXFCUVZPZGp5cEUxUGpsTEtaTzZUQWc?oc=5",
-      "published": "2026-11-26T04:30+09:00"
-    },
-    {
-      "id": "gn-a78559388a",
-      "source": "뉴스",
-      "title": "조건 없이 해외 이용 금액 3.5% 할인",
-      "shop": "동아일보",
-      "price": "",
-      "category": "삼성 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16UHRIZkFSd1hCWTVFN3JZQlI2YTF5Y3J4UmJtVU5GaWhfVmNGRHRWR0U5R05JQlYtOU82RmttcjFaR0tUa0MtOENvNWgyZlNNcUhzZkJiMmZpUGpfZE5SZ1RMcjB0LUt4Si1TRmxsX1k0NWthTEHSAWZBVV95cUxOV0pyVmlVTzlPNXU4YWpWTi10NzhUaTlqRUkyRTlxYU1RUDIxQnpWX0x0VF9JT2I4Y3pUcDgxb2dxU0lxYy1QNUE3ZWZWNE1KalRYR195cmdZZnlNaGI2a1N5em9fR0E?oc=5",
-      "published": "2026-11-26T04:30+09:00"
     }
   ]
 }
