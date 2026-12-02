@@ -1,8 +1,195 @@
 {
-  "updated": "2026-12-02T08:58+09:00",
+  "updated": "2026-12-02T10:58+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-5af6c3033c",
+      "source": "뽐뿌",
+      "title": "[11번가] 피코크 진한 양지육수 500g x 6팩 기한임박 (13,900원/무료)",
+      "shop": "11번가",
+      "price": "13,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753358",
+      "published": "2026-12-02T10:53+09:00"
+    },
+    {
+      "id": "pp-26afb6e2e3",
+      "source": "뽐뿌",
+      "title": "[지마켓] 필립스 2200 전자동 커피머신 EP2220/13 + 원두 (287,370원/무료)",
+      "shop": "지마켓",
+      "price": "287,370원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753357",
+      "published": "2026-12-02T10:51+09:00"
+    },
+    {
+      "id": "pp-7adeb9f9ea",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 뚜껑포함 히든 분리수거함 3단 트롤리 60L (43,920원/무료)",
+      "shop": "오늘의집",
+      "price": "43,920원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753356",
+      "published": "2026-12-02T10:51+09:00"
+    },
+    {
+      "id": "pp-4a9131a9f5",
+      "source": "뽐뿌",
+      "title": "[네이버] 대구식 빨간어묵 30꼬치+매운소스 포함 (10,900원/네멤무료)",
+      "shop": "네이버",
+      "price": "10,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753355",
+      "published": "2026-12-02T10:44+09:00"
+    },
+    {
+      "id": "gn-2738cd92b7",
+      "source": "뉴스",
+      "title": "한국레노버, AGF 2026 참가…게이밍 태블릿 40% 할인 판매",
+      "shop": "머니투데이",
+      "price": "",
+      "category": "레노버 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qUW1PcXNMS09kTTlPQTRYc2JYdnpzWWM4bldjaEl6NkhfV2xDS3hfUmVjakRkLVBIaXJqYTlRRms2UzFOaklPRVhXazNGY3NuR1ZCNktwZXdfOFFITjZ0ZldlQ2ZFN1HSAWxBVV95cUxPdDluM3prcVZ0ME4yMHk3UTZqRG5JXzBlM05BZFhLejgyUERjYjJmTEdTTWdCdVFEWjhjUTgzWWtXMEhMU2ZIbmtCRV95T2dJenp0NzJKczRPa1prbHlneTJxQmMzYjdCeFdQT3I?oc=5",
+      "published": "2026-12-02T10:44+09:00"
+    },
+    {
+      "id": "pp-3d96ce1858",
+      "source": "뽐뿌",
+      "title": "[지마켓] 국내산 깍두기 3kg (8,930원/무료)",
+      "shop": "지마켓",
+      "price": "8,930원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753354",
+      "published": "2026-12-02T10:43+09:00"
+    },
+    {
+      "id": "pp-132d209f14",
+      "source": "뽐뿌",
+      "title": "[롯데온] 스페인 이베리코 목살 300g 1팩 (11,940원/무료)",
+      "shop": "롯데온",
+      "price": "11,940원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753353",
+      "published": "2026-12-02T10:41+09:00"
+    },
+    {
+      "id": "pp-ee4a3992b2",
+      "source": "뽐뿌",
+      "title": "[토스] 아이엠듀 차량용 퍼퓸 디퓨저 160ml (80ml 1+1) (7,300원/무배)",
+      "shop": "토스",
+      "price": "7,300원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753352",
+      "published": "2026-12-02T10:34+09:00"
+    },
+    {
+      "id": "pp-d4ac075ae4",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 26년산 임실농협 행복드림 새청무 특등급 10kg (29,970원/무료)",
+      "shop": "오늘의집",
+      "price": "29,970원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753351",
+      "published": "2026-12-02T10:33+09:00"
+    },
+    {
+      "id": "pp-8a6a972d5d",
+      "source": "뽐뿌",
+      "title": "[G마켓] 마니커 케이준치킨텐더 1kg 2봉 (15,560원/무료) 카드할인가 14,480원",
+      "shop": "G마켓",
+      "price": "15,560원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753350",
+      "published": "2026-12-02T10:32+09:00"
+    },
+    {
+      "id": "gn-0062cdfbb6",
+      "source": "뉴스",
+      "title": "인도 스마트폰 1위 되찾은 삼성…온라인 할인에 뿔난 점주들 [유통노믹스]",
+      "shop": "조세금융신문",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLY0VpZ3BRS044TjJDVU5acWhEdUJjSVRlMVJEYXFUeHowNkppU2drZk9EZ2RfUWJaaVJIaGZ5czBmSHFKckU2UDVsZEVQc29lb1JGaG94aHhtS05tdDl2ZXd0NA?oc=5",
+      "published": "2026-12-02T10:32+09:00"
+    },
+    {
+      "id": "pp-5fb032718e",
+      "source": "뽐뿌",
+      "title": "[지마켓] 에잇세컨즈 겨울 할인전 (15,730원/무료)",
+      "shop": "지마켓",
+      "price": "15,730원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753349",
+      "published": "2026-12-02T10:28+09:00"
+    },
+    {
+      "id": "pp-2a17bc4eff",
+      "source": "뽐뿌",
+      "title": "[11번가]쉐이크쉑 쉑버거+쉑마이스터버거+프라이+소다S 2잔 e쿠폰 (18,600원/무료)",
+      "shop": "11번가",
+      "price": "18,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753348",
+      "published": "2026-12-02T10:27+09:00"
+    },
+    {
+      "id": "pp-27317ff3ac",
+      "source": "뽐뿌",
+      "title": "[지마켓] 꿀고구마 (베니하루카) 특상 5kg (100-300g 내외) (11,380원) (무료)",
+      "shop": "지마켓",
+      "price": "11,380원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753347",
+      "published": "2026-12-02T10:25+09:00"
+    },
+    {
+      "id": "pp-91662fc8fb",
+      "source": "뽐뿌",
+      "title": "[지마켓] 폰타나 파스타소스 600g 4병+면 500g 증정 (15,370원/무배)",
+      "shop": "지마켓",
+      "price": "15,370원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753346",
+      "published": "2026-12-02T10:24+09:00"
+    },
+    {
+      "id": "pp-01baf3b45d",
+      "source": "뽐뿌",
+      "title": "[농협몰] 하동군농협 별천지 하동쌀 (영호진미) 10kg (28,900원/무료)",
+      "shop": "농협몰",
+      "price": "28,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753345",
+      "published": "2026-12-02T10:24+09:00"
+    },
+    {
+      "id": "pp-fbc7d122cc",
+      "source": "뽐뿌",
+      "title": "[11번가] 돈팡 한돈 냉장 삼겹살 600g+뒷다리 대패 600g (티멤15,960원/무료)",
+      "shop": "11번가",
+      "price": "티멤15,960원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753344",
+      "published": "2026-12-02T10:23+09:00"
+    },
     {
       "id": "pp-e24d5080f0",
       "source": "뽐뿌",
@@ -13,6 +200,17 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753318",
       "published": "2026-12-02T08:55+09:00"
+    },
+    {
+      "id": "gn-c8c358c1ba",
+      "source": "뉴스",
+      "title": "MSI 게이밍 PC 연말 특가… RTX 5060부터 RTX 5070 Ti까지 할인 혜택",
+      "shop": "뉴스탭",
+      "price": "",
+      "category": "데스크탑 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92NWpzN3JTend4ZzRMTTRzdzMxTDFUUW8ydUZRTVFLN2FrU3FhVTF6Tm1LNU1UT1VUb2c3eEVEWkZfcEgtSTFKR3BpZlhocTJnWUtnNXZVY0MtU3JfYVRqcjRxX1ZGUVE3V1ljdQ?oc=5",
+      "published": "2026-12-02T08:52+09:00"
     },
     {
       "id": "pp-3cea15affd",
@@ -1373,7 +1571,7 @@
       "title": "연중 최대 할인제 나선 삼성·LG, 가전 불황 속 실적 방어 총력전",
       "shop": "글로벌이코노믹",
       "price": "",
-      "category": "삼성 할인",
+      "category": "LG 할인",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUF5Nmc3RHMyeUxZa2g0bWxVSlJILWFZYjM2VEJ0eXZBT1pBbXktQnpxTVdoSlE3c3ZYZ0pjRlJGNTI0STBKSklBLXlQd3BxY3FzWlo4bmxNbzViZG4zbkYwTi0wbkhXRzIxdnFkRmtjdFJsckJoUm9iVVB2X0FjVWhONlZvUQ?oc=5",
       "published": "2026-11-25T14:44+09:00"
@@ -1421,61 +1619,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0NVpiZEFHMEJpclhmZ2dxVFY1R1BDTVVnMTRRdWxmSTlUb0c2YzhyRHAzMjdlRk5BVGF3aE1yTEZWNVNtMWs5Ykt0RkNHUTVMcm9sT0UwQXNhQ2MyYW43RUh1Umdja1NDOUVz?oc=5",
       "published": "2026-11-25T11:03+09:00"
-    },
-    {
-      "id": "gn-d9357bc756",
-      "source": "뉴스",
-      "title": "“유튜브 구독료 2개월 반값”…LG유플러스, 유독 할인 프로모션",
-      "shop": "서울경제TV",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nZXI3OVNqY2FnOHMwcl81OHFYRlhyMlFSa1BjMGt4bzNEYkNXMXBTQ29hRkQxUE1tbXVPTTJYVVJBV015NHRvb2o5Zm91UzhKQVk1VmZOMGlXTk9OYkQyMDJmZTM?oc=5",
-      "published": "2026-11-25T09:27+09:00"
-    },
-    {
-      "id": "gn-8ff1047774",
-      "source": "뉴스",
-      "title": "LG유플러스, 유독서 유튜브 결합상품 두 달 50% 할인",
-      "shop": "싱글리스트",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40SHQzT3RTdUdFQlFfOHpYMWtoNGdOdmM3aU1BbU16b1JJZXZJaGx6VEd2bXNzazhjVkx0Nl9BU1RyY1J4T0VpT2NNQ1JPbUtsLVRrZjJQMmtUdHUtWllmLXdkRU0zUQ?oc=5",
-      "published": "2026-11-25T09:19+09:00"
-    },
-    {
-      "id": "gn-7dd8328ea4",
-      "source": "뉴스",
-      "title": "LG유플러스, 블랙프라이데이 맞아 유튜브 프리미엄 50% 할인",
-      "shop": "뉴스핌",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qY04xeGJLX1MyOS1maUJacE1QZTVDMWVVN0lkWDJZNk9fUG8tS2xjLTNBWXhBTW9fZTA4UHIyMlM2aXNtdHJaeXVqSGJwTnNQWGFmRW1nNnNKMElO?oc=5",
-      "published": "2026-11-25T09:00+09:00"
-    },
-    {
-      "id": "gn-a369be2c52",
-      "source": "뉴스",
-      "title": "LG유플러스, '유독' 유튜브 결합 상품 '50% 할인' 프로모션",
-      "shop": "뉴스드림",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxR0EzWTN4czVOT29faHZoMlZsS29TSEhKck8wUnBTSFhvNnFSX1FaVmtwX2NBOU52ajdiaHBwX1ZqVUZUbEszUGxsWHJ5SlJqWk5WTTFSWEpGZkJqRkxuVmMxWDBlUWh4eXfSAW5BVV95cUxOT2lCYVVncWhQNlBxT3RWRHJNV1I0RGRrbEJLQjUxc0pKOW8zbjg2dVlZVno1dlRrRlVTdjlkM0xCLUczUDdtU0xua1g5RU80Mk5WeWlndVhsV2RvcE12S19VU3FoX2tra0d3TW5hdw?oc=5",
-      "published": "2026-11-25T09:00+09:00"
-    },
-    {
-      "id": "gn-458832b368",
-      "source": "뉴스",
-      "title": "LG유플, ‘유독’ 플랫폼에서 유튜브 반값 프로모션",
-      "shop": "이투데이",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ta3c3SFlJUGtJLWY4OC1QTUxPNUphRkxIMFJvam5uVFJTVFY4UmZMNEk0UUtrVjBnWU5uNmU3WDl3bjVpR0NLVTZOVzFxZkhFODZZRQ?oc=5",
-      "published": "2026-11-25T09:00+09:00"
     }
   ]
 }
