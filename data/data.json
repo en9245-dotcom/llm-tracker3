@@ -1,8 +1,74 @@
 {
-  "updated": "2026-12-03T06:44+09:00",
+  "updated": "2026-12-03T08:39+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-316df7275a",
+      "source": "뽐뿌",
+      "title": "[G마켓] 연평도 양념게장 1kg (18,130/무배)",
+      "shop": "G마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753655",
+      "published": "2026-12-03T08:15+09:00"
+    },
+    {
+      "id": "pp-0038794364",
+      "source": "뽐뿌",
+      "title": "[옥션] 한식된장 시골집 보리된장 1kg+1kg  (11,700원/무료)",
+      "shop": "옥션",
+      "price": "11,700원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753654",
+      "published": "2026-12-03T08:13+09:00"
+    },
+    {
+      "id": "pp-e182241e43",
+      "source": "뽐뿌",
+      "title": "[지마켓]토니모리 퍼펙트립스 쇼킹립+립세럼증정(9,950원/무료)",
+      "shop": "지마켓",
+      "price": "9,950원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753653",
+      "published": "2026-12-03T07:57+09:00"
+    },
+    {
+      "id": "pp-d88729721d",
+      "source": "뽐뿌",
+      "title": "[두타온] 락앤락 김치냉장고 50L (369,000원/무료배송)",
+      "shop": "두타온",
+      "price": "369,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753652",
+      "published": "2026-12-03T07:40+09:00"
+    },
+    {
+      "id": "pp-b133d19f45",
+      "source": "뽐뿌",
+      "title": "[토스] 할리스 바닐라 딜라이트 로우슈거, 450ml, 12개 + 시그니처 아메리카노, 550ml, 12개(22010 / 무료배송)",
+      "shop": "토스",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753651",
+      "published": "2026-12-03T07:16+09:00"
+    },
+    {
+      "id": "pp-4666c30a7d",
+      "source": "뽐뿌",
+      "title": "[지마켓] 콘칩44g1개+신짱73g1개+카라멜콘땅콩46g1개+죠리퐁 50g 1개x 4. 10050원 무배",
+      "shop": "지마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753650",
+      "published": "2026-12-03T07:12+09:00"
+    },
     {
       "id": "pp-d81e71d372",
       "source": "뽐뿌",
@@ -2303,14 +2369,14 @@
       "published": "2026-11-30T15:07+09:00"
     },
     {
-      "id": "gn-e7d98da300",
+      "id": "gn-8cdecfdded",
       "source": "뉴스",
       "title": "LF·LG유플러스, 방한객에 22개 패션 브랜드 최대 10% 할인 제휴",
-      "shop": "연합뉴스",
+      "shop": "매일경제 마켓",
       "price": "",
       "category": "LG 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uZHJjbWlOaDRGb1U1elR1djZWenFWVjFCaDI4NHpFMjZwZTQ2em1lc3hHMjdoY1dUMzdsWTZVWF9zb2taQkRfQzQ0Mk1YOXJFdDRVdVhOREdnblHSAWBBVV95cUxONEpsbDlvTTlMY1MwX0QxZzBfdlJzQTEtMXJRRnN6dzlyVDBZUlpPUWZyYm5JbGtZaHhlZzN0Szc3MlRLZWRHeThPb0JaRlFGcXJpWC16aGh2QlA0MHNEOXk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xM1VvemFZQjVXRWpTNDBqZktJTDFJSXE4REVITnJCWUd5RTBLODhJY1l1cHI3ZjgtckUyejdBazNwR05Temp6UFJXU2s5clRTNHc?oc=5",
       "published": "2026-11-30T10:44+09:00"
     },
     {
@@ -2374,7 +2440,7 @@
       "title": "삼성·LG, 프리미엄 가전 할인 승부…美 연말 시장 공략",
       "shop": "스페셜경제",
       "price": "",
-      "category": "삼성 할인",
+      "category": "LG 할인",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94YlROc2xWU0RnSEE0V1Uxdm5MLTgxNWFzbUIwWjdfdl85QTQzSkhHRXZnMnVHeWpCa19zYU9GRjc4bDYwelBONlZoME5QRU1fd1FlM18wOTJDdEtTSmUwUnpSS3JKU0otei0tUg?oc=5",
       "published": "2026-11-28T11:12+09:00"
