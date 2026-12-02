@@ -1,49 +1,173 @@
 {
-  "updated": "2026-12-02T15:27+09:00",
+  "updated": "2026-12-02T18:05+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: 데스크탑 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "뉴스: 삼성 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: ASUS 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: LG 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: MSI 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: HP 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: DELL 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 레노버 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 에이서 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 기가바이트 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-de1d83d508",
+      "source": "뽐뿌",
+      "title": "[G마켓] 미라클 하이브리드 자동차 와이퍼 2+2 총 4개 (9,600원/무배)",
+      "shop": "G마켓",
+      "price": "9,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753514",
+      "published": "2026-12-02T17:59+09:00"
+    },
+    {
+      "id": "pp-7a2a4e89cc",
+      "source": "뽐뿌",
+      "title": "[쿠팡] 오키지 다용도 자석 밀폐 보관클립 크림화이트 6개 (7,900원/와우무료)",
+      "shop": "쿠팡",
+      "price": "7,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753513",
+      "published": "2026-12-02T17:56+09:00"
+    },
+    {
+      "id": "pp-386b38158f",
+      "source": "뽐뿌",
+      "title": "[G마켓] 허먼밀러 뉴에어론 풀체어 헤드레스트 포함 (837,000원/착불)",
+      "shop": "G마켓",
+      "price": "837,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753512",
+      "published": "2026-12-02T17:52+09:00"
+    },
+    {
+      "id": "pp-2a041f50a8",
+      "source": "뽐뿌",
+      "title": "[카카오] 차오차이 짜장, 마파, 짬뽕, 마라탕 3+3+3 골라담기 + 2개 (15,900원/무료)",
+      "shop": "카카오",
+      "price": "15,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753511",
+      "published": "2026-12-02T17:51+09:00"
+    },
+    {
+      "id": "pp-484003b19f",
+      "source": "뽐뿌",
+      "title": "[푸드폴리스] 고향노을 늘편푸드 순살 장어탕 1kg (8,330원/무료)",
+      "shop": "푸드폴리스",
+      "price": "8,330원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753510",
+      "published": "2026-12-02T17:51+09:00"
+    },
+    {
+      "id": "pp-439a154383",
+      "source": "뽐뿌",
+      "title": "[남도장터] 영광법성포 특품굴비세트 20마리 진공포장 (21,900원/무배)",
+      "shop": "남도장터",
+      "price": "21,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753509",
+      "published": "2026-12-02T17:47+09:00"
+    },
+    {
+      "id": "pp-0460875ba6",
+      "source": "뽐뿌",
+      "title": "[11번가] 스파클 2L 30통(카카오페이 머니가 12,690원/무료배송)",
+      "shop": "11번가",
+      "price": "카카오페이 머니가 12,690원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753508",
+      "published": "2026-12-02T17:46+09:00"
+    },
+    {
+      "id": "pp-5731df2292",
+      "source": "뽐뿌",
+      "title": "[네이버] 제주 타이벡 감귤 5kg (7,500원/네멤무료)",
+      "shop": "네이버",
+      "price": "7,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753507",
+      "published": "2026-12-02T17:45+09:00"
+    },
+    {
+      "id": "pp-b8b13f8373",
+      "source": "뽐뿌",
+      "title": "[지마켓] 고당도 제주 감귤 타이벡 중과 5kg (9,140원/무료)",
+      "shop": "지마켓",
+      "price": "9,140원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753506",
+      "published": "2026-12-02T17:37+09:00"
+    },
+    {
+      "id": "pp-ef8ecf1ff8",
+      "source": "뽐뿌",
+      "title": "[하이마트몰] 앤커 파워뱅크 20000mAh 87W C타입 케이블 일체형 A1118 (47,610원/무료)",
+      "shop": "하이마트몰",
+      "price": "47,610원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753505",
+      "published": "2026-12-02T17:37+09:00"
+    },
+    {
+      "id": "pp-ac7aaf849c",
+      "source": "뽐뿌",
+      "title": "[카카오] 로보락 S10 MaxV Slim 로봇청소기 일반형(1,339,110/무료)",
+      "shop": "카카오",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753504",
+      "published": "2026-12-02T17:37+09:00"
+    },
+    {
+      "id": "pp-e6beecd1ad",
+      "source": "뽐뿌",
+      "title": "[무신사] MA-1 후디드 패딩 자켓 (87,100원/무료)",
+      "shop": "무신사",
+      "price": "87,100원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753503",
+      "published": "2026-12-02T17:33+09:00"
+    },
+    {
+      "id": "pp-e4488b3680",
+      "source": "뽐뿌",
+      "title": "[무신사] 보더라인 세미 와이드 원턱 팬츠 5colors 택 1(18,670원/무료)",
+      "shop": "무신사",
+      "price": "18,670원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753502",
+      "published": "2026-12-02T17:30+09:00"
+    },
+    {
+      "id": "pp-3fbefec51a",
+      "source": "뽐뿌",
+      "title": "[카카오] 아동/성인 극세사 수면잠옷 상하세트 (14,800원/무료)",
+      "shop": "카카오",
+      "price": "14,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753501",
+      "published": "2026-12-02T17:30+09:00"
+    },
+    {
+      "id": "pp-0b2cf8c12c",
+      "source": "뽐뿌",
+      "title": "[지마켓] 무가당 식물성 고단백 병아리콩 간식 20g 20개입 (8,470원/무배)",
+      "shop": "지마켓",
+      "price": "8,470원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753500",
+      "published": "2026-12-02T17:28+09:00"
+    },
     {
       "id": "pp-ffa64cac07",
       "source": "뽐뿌",
@@ -120,6 +244,17 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753443",
       "published": "2026-12-02T15:17+09:00"
+    },
+    {
+      "id": "gn-e1044184b3",
+      "source": "뉴스",
+      "title": "한국레노버, 'AGF 2026'서 '리전' 부스 운영… 게이밍 노트북·태블릿 체험 기회 제공",
+      "shop": "테크수다",
+      "price": "",
+      "category": "레노버 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ySG91Tmh0RU9LcEJvRlY1TVY4YzU2Ty1ZWUlndUFVcVpLNVpoeVlCdlhCTnNLMGdBS0FVWnhmYzhCTVZxM042Y19lUWZCbFZERlN5S3BTbWhjTzZjZlEwalNPX1PSAWpBVV95cUxOeWVsMmpnT1ZuNU9IOXozbVN1RkIxZHI0Q3l0ZzZoYUJwRnRTM0x1NEEtcWZVY1dGOEVTVmJLdUtsNG5ZRzZ5Tm5VWVVXQ1hfRGNVVF9VTXhuTlVWMGNUMF9jN3g4RTRWaWRn?oc=5",
+      "published": "2026-12-02T15:15+09:00"
     },
     {
       "id": "pp-d35ed4c9ce",
@@ -208,6 +343,17 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753435",
       "published": "2026-12-02T14:45+09:00"
+    },
+    {
+      "id": "gn-30d79af7cf",
+      "source": "뉴스",
+      "title": "[AGF 26] 한국레노버, 고성능 기기 체험 가능한 부스 운영",
+      "shop": "게임메카",
+      "price": "",
+      "category": "레노버 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sb0hCUXE1VXZOOFhZaDFBZTZLSExHeVVjY3dlNWl2bnl1TGpFekNIUFpWSW9FZVlDREQ4dlFadHl5eUk3LVl3aXJPa2lILUtrd19vYVl3NGjSAVtBVV95cUxQT3lUQ2NfbDY4eWFvZmpPbUdpT2NpUDBxdTFMQTQ3dF9abHdpdFktWkNSUHdjVXpERU5CR3paZlJQb3dmUGh4XzBiRkRnVTRZNlE0MmF1UUtHUF9Z?oc=5",
+      "published": "2026-12-02T14:27+09:00"
     },
     {
       "id": "pp-b8f2dda891",
@@ -1563,14 +1709,14 @@
       "published": "2026-11-30T15:07+09:00"
     },
     {
-      "id": "gn-8cdecfdded",
+      "id": "gn-e7d98da300",
       "source": "뉴스",
       "title": "LF·LG유플러스, 방한객에 22개 패션 브랜드 최대 10% 할인 제휴",
-      "shop": "매일경제 마켓",
+      "shop": "연합뉴스",
       "price": "",
       "category": "LG 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xM1VvemFZQjVXRWpTNDBqZktJTDFJSXE4REVITnJCWUd5RTBLODhJY1l1cHI3ZjgtckUyejdBazNwR05Temp6UFJXU2s5clRTNHc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uZHJjbWlOaDRGb1U1elR1djZWenFWVjFCaDI4NHpFMjZwZTQ2em1lc3hHMjdoY1dUMzdsWTZVWF9zb2taQkRfQzQ0Mk1YOXJFdDRVdVhOREdnblHSAWBBVV95cUxONEpsbDlvTTlMY1MwX0QxZzBfdlJzQTEtMXJRRnN6dzlyVDBZUlpPUWZyYm5JbGtZaHhlZzN0Szc3MlRLZWRHeThPb0JaRlFGcXJpWC16aGh2QlA0MHNEOXk?oc=5",
       "published": "2026-11-30T10:44+09:00"
     },
     {
@@ -1935,17 +2081,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NTG5lZm54QVBzaDFsNURtbEhsNlBxaE0wakxZTGFnZTNPM05iNEJqWFBONkpUbkh3TkhjWGJabmFTXzhDc0Y3OGNGYWVGSkwtUkU1Zk1IQUxTZ9IBX0FVX3lxTE8tWnQxVnJMX2dLTEJUZnVCWUJkN0FkdVJNem52UUR5UUMwbTlVRU1iZ1p5Y0pMc2ZqUzdKSFVqbE8yZzdISGpyZC1WSHNfcklMUGJmZnZ6dDR6dXhtOENR?oc=5",
       "published": "2026-11-25T20:04+09:00"
-    },
-    {
-      "id": "gn-49e6dcd64a",
-      "source": "뉴스",
-      "title": "LG유플러스 ‘유독’, 블프 맞이 유튜브 상품 반값 할인",
-      "shop": "매일일보",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSVVpMWVlQNmF1QjNMR3NWd3cwaVpJMWp1dllvX1FfVFd2MTA4QXlXU29tWTU2amVEX0h2cHpOREtzX3hOanRERGlpcjBPbmxpUE00UTBqcllxZV9Pbk0zZ2xZNEU?oc=5",
-      "published": "2026-11-25T15:27+09:00"
     }
   ]
 }
