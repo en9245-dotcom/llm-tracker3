@@ -1,8 +1,63 @@
 {
-  "updated": "2026-12-03T00:46+09:00",
+  "updated": "2026-12-03T02:39+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-e2acf4cf36",
+      "source": "뽐뿌",
+      "title": "[네이버] 네이버멤버십_ 비비고 한섬만두, 비비고 미역국, 농심 안성탕면10+짜파게티10, 냉장 닭다리 북채, 봉, 윙, 유정란 등 (다양/무료)",
+      "shop": "네이버",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753645",
+      "published": "2026-12-03T01:57+09:00"
+    },
+    {
+      "id": "pp-0170dea1cb",
+      "source": "뽐뿌",
+      "title": "[네이버] 햇반 잡곡 작은공기 130g x24개 (네멤 15,900원/무료)",
+      "shop": "네이버",
+      "price": "네멤 15,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753644",
+      "published": "2026-12-03T01:53+09:00"
+    },
+    {
+      "id": "pp-d9059dbfb4",
+      "source": "뽐뿌",
+      "title": "[모빙] 통화 200분, 데이터 5GB(월 10원/24개월간)",
+      "shop": "모빙",
+      "price": "월 10원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753643",
+      "published": "2026-12-03T01:11+09:00"
+    },
+    {
+      "id": "pp-b95a344c53",
+      "source": "뽐뿌",
+      "title": "[우체국쇼핑]우리밀 호두과자 32개(7,630/무료)유러피안 샐러드상추 4종 1kg(5,110)로메인상추1k(4,920)",
+      "shop": "우체국쇼핑",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753642",
+      "published": "2026-12-03T01:09+09:00"
+    },
+    {
+      "id": "pp-e5deb5e4b2",
+      "source": "뽐뿌",
+      "title": "[옥션] 리츠 크래커 12개 골라담기 (10,240원/무료)",
+      "shop": "옥션",
+      "price": "10,240원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753641",
+      "published": "2026-12-03T00:49+09:00"
+    },
     {
       "id": "pp-5bab7956c9",
       "source": "뽐뿌",
@@ -2215,14 +2270,14 @@
       "published": "2026-11-30T15:07+09:00"
     },
     {
-      "id": "gn-8cdecfdded",
+      "id": "gn-e7d98da300",
       "source": "뉴스",
       "title": "LF·LG유플러스, 방한객에 22개 패션 브랜드 최대 10% 할인 제휴",
-      "shop": "매일경제 마켓",
+      "shop": "연합뉴스",
       "price": "",
       "category": "LG 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xM1VvemFZQjVXRWpTNDBqZktJTDFJSXE4REVITnJCWUd5RTBLODhJY1l1cHI3ZjgtckUyejdBazNwR05Temp6UFJXU2s5clRTNHc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uZHJjbWlOaDRGb1U1elR1djZWenFWVjFCaDI4NHpFMjZwZTQ2em1lc3hHMjdoY1dUMzdsWTZVWF9zb2taQkRfQzQ0Mk1YOXJFdDRVdVhOREdnblHSAWBBVV95cUxONEpsbDlvTTlMY1MwX0QxZzBfdlJzQTEtMXJRRnN6dzlyVDBZUlpPUWZyYm5JbGtZaHhlZzN0Szc3MlRLZWRHeThPb0JaRlFGcXJpWC16aGh2QlA0MHNEOXk?oc=5",
       "published": "2026-11-30T10:44+09:00"
     },
     {
@@ -2567,17 +2622,6 @@
       "published": "2026-11-26T04:31+09:00"
     },
     {
-      "id": "gn-a78559388a",
-      "source": "뉴스",
-      "title": "조건 없이 해외 이용 금액 3.5% 할인",
-      "shop": "동아일보",
-      "price": "",
-      "category": "삼성 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16UHRIZkFSd1hCWTVFN3JZQlI2YTF5Y3J4UmJtVU5GaWhfVmNGRHRWR0U5R05JQlYtOU82RmttcjFaR0tUa0MtOENvNWgyZlNNcUhzZkJiMmZpUGpfZE5SZ1RMcjB0LUt4Si1TRmxsX1k0NWthTEHSAWZBVV95cUxOV0pyVmlVTzlPNXU4YWpWTi10NzhUaTlqRUkyRTlxYU1RUDIxQnpWX0x0VF9JT2I4Y3pUcDgxb2dxU0lxYy1QNUE3ZWZWNE1KalRYR195cmdZZnlNaGI2a1N5em9fR0E?oc=5",
-      "published": "2026-11-26T04:30+09:00"
-    },
-    {
       "id": "gn-0c2615cd05",
       "source": "뉴스",
       "title": "LG 가전 구독 월 최대 3만5000원 할인",
@@ -2586,6 +2630,17 @@
       "category": "LG 할인",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xRnFPWi0wTVYwbXBPbDNKbzJWb3NCWVNEbVh6R1BLWFJzR1dBNHhfNU53WnV4NnZmY0doZkZ0NDFqMmFsS3BTelNTcHpYd2I0ZjFuWktZTmhqSmRHcFo2bTFsVGJjRmkxMHFGeUtWQ2V2bHJTOHfSAWZBVV95cUxNOWZRdHhLelg0Z2RsSnlDQnloalBBYTlKUnZxRXNLc2tfQ1FPQlpIQmEzMHF6bEFuRUgyR1FCcU1mRkt2NzRDdzZ0Smw2bzk3MXFCUVZPZGp5cEUxUGpsTEtaTzZUQWc?oc=5",
+      "published": "2026-11-26T04:30+09:00"
+    },
+    {
+      "id": "gn-a78559388a",
+      "source": "뉴스",
+      "title": "조건 없이 해외 이용 금액 3.5% 할인",
+      "shop": "동아일보",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16UHRIZkFSd1hCWTVFN3JZQlI2YTF5Y3J4UmJtVU5GaWhfVmNGRHRWR0U5R05JQlYtOU82RmttcjFaR0tUa0MtOENvNWgyZlNNcUhzZkJiMmZpUGpfZE5SZ1RMcjB0LUt4Si1TRmxsX1k0NWthTEHSAWZBVV95cUxOV0pyVmlVTzlPNXU4YWpWTi10NzhUaTlqRUkyRTlxYU1RUDIxQnpWX0x0VF9JT2I4Y3pUcDgxb2dxU0lxYy1QNUE3ZWZWNE1KalRYR195cmdZZnlNaGI2a1N5em9fR0E?oc=5",
       "published": "2026-11-26T04:30+09:00"
     }
   ]
