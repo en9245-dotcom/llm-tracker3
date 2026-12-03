@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-04T05:50+09:00",
+  "updated": "2026-12-04T07:26+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "gn-f818bf361c",
+      "source": "뉴스",
+      "title": "롯데하이마트, 10년만에 '모바일 대전'…갤럭시 등 400억원치 할인",
+      "shop": "뉴스1",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCQXVjVk4yQm1fRTZZeVBmWE04RTROVlJJTDZETWdXa25oVTd0NFFBdVBCN0Z6dlBoZTFfSEFDZVZ4dS03OHRodkI3eHRtZ2RjUGRiZG05alFzRlFucDE0?oc=5",
+      "published": "2026-12-04T06:00+09:00"
+    },
     {
       "id": "pp-1f91decd84",
       "source": "뽐뿌",
@@ -3291,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753233",
       "published": "2026-12-01T20:11+09:00"
-    },
-    {
-      "id": "pp-baaa070e7b",
-      "source": "뽐뿌",
-      "title": "[네이버] 올스텐 7종 호스 배수구 트랩 (5,790원/3,000원)",
-      "shop": "네이버",
-      "price": "5,790원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753232",
-      "published": "2026-12-01T20:09+09:00"
     }
   ]
 }
