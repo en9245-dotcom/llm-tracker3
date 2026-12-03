@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-04T01:39+09:00",
+  "updated": "2026-12-04T03:42+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-13f9eaab7c",
+      "source": "뽐뿌",
+      "title": "[알닷] 에스원 5G 180g+10m (2,900 / 7개월)",
+      "shop": "알닷",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753923",
+      "published": "2026-12-04T02:34+09:00"
+    },
     {
       "id": "pp-f6f6caed1c",
       "source": "뽐뿌",
@@ -3291,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753231",
       "published": "2026-12-01T20:08+09:00"
-    },
-    {
-      "id": "pp-7712f2bdfe",
-      "source": "뽐뿌",
-      "title": "[지마켓] 스타벅스 캡슐커피 5+4박스 담기 (50,460원/무료)",
-      "shop": "지마켓",
-      "price": "50,460원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753230",
-      "published": "2026-12-01T20:07+09:00"
     }
   ]
 }
