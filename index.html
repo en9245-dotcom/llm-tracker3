@@ -153,12 +153,15 @@
  * ────────────────────────────────────────────────────────── */
 const CONFIG_URL = 'config.json';
 const DATA_URL = 'data/data.json';
+const DATA_REFRESH_MS = 5 * 60 * 1000;
 let ITEMS = [];            // data.json의 items 그대로
 let DATA_UPDATED = null;   // data.json의 updated (마지막 수집 시각)
 let dataError = null;
 let configError = null;
 let configLoading = true;
 let loading = true;        // data.json을 읽는 동안에만 스켈레톤 카드를 보여줘요
+let dataRefreshing = false;
+let dataSignature = null;
 
 const norm = (s) => String(s).toLowerCase().replace(/\s+/g, '');
 const mmdd = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : `${d.getMonth() + 1}.${String(d.getDate()).padStart(2, '0')}`; };
@@ -241,20 +244,35 @@ async function loadConfig() {
 }
 
 async function loadData() {
+  if (dataRefreshing || running || state.agent.running || state.agent.proposal) return;
+  dataRefreshing = true;
   try {
     const res = await fetch(DATA_URL, { cache: 'no-store' });
     if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
     const data = await res.json();
-    ITEMS = Array.isArray(data.items) ? data.items : [];
+    const items = Array.isArray(data.items) ? data.items : [];
+    const signature = JSON.stringify(items.map((item) => [item.id, item.source, item.title, item.link, item.published]));
+    const changed = signature !== dataSignature;
+    ITEMS = items;
     DATA_UPDATED = data.updated || null;
     dataError = null;
+    if (changed) {
+      dataSignature = signature;
+      dealsMemo.key = null;
+      if (state.llm !== 'idle') {
+        state.llm = 'idle';
+        showAiStatus('새 게시글을 불러왔어요. AI로 거르기를 다시 실행해 주세요.');
+      }
+    }
   } catch (e) {
-    dataError = e.message;
+    dataError = e instanceof Error ? e.message : String(e);
+  } finally {
+    dataRefreshing = false;
+    loading = false;
+    updateLast();
+    updateAiDiagnostic();
+    render();
   }
-  loading = false;
-  updateLast();
-  updateAiDiagnostic();
-  render();
 }
 
 /* Prompt API(ai.js)와 Translator API(translator-ko.js)가 둘 다 있어야 판단할 수 있어요. */
@@ -473,7 +491,7 @@ function renderCard(d) {
     ${d.end ? `<span class="label">${esc(d.start)} – ${esc(d.end)}</span>` : ''}
     ${renderAiInfo(d)}
     <div class="card-foot">
-      <span class="orig">원문 보기</span>
+      <a class="orig above" href="${esc(d.url)}" target="_blank" rel="noopener noreferrer">원문 보기</a>
       ${d.similar.length ? `<button type="button" class="sim-btn above" data-act="similar" data-id="${d.id}" aria-expanded="${open}">비슷한 기사 ${d.similar.length}개${icon.chev(open)}</button>` : ''}
     </div>
     <div class="answer-actions above" aria-label="정답지 표시">
@@ -557,12 +575,13 @@ function render() {
 
 /* ────────────────────────── LLM 판단 (ai.js + translator-ko.js) ────────────────────────── */
 const aiDiag = document.getElementById('ai-diag');
-const showAiStatus = (msg) => { aiStatusText = msg; updateAiDiagnostic(); };
+const showAiStatus = (msg) => { aiMessageText = msg; updateAiDiagnostic(); };
 let running = false;
 let judgmentPromise = null;
 let promptHash = null;
 let promptHashError = null;
 let aiStatusText = '';
+let aiMessageText = '';
 
 async function hashPrompt(text) {
   if (!self.crypto?.subtle) throw new Error('이 브라우저에서는 SHA-256 해시를 계산할 수 없어요');
@@ -582,6 +601,7 @@ function updateAiDiagnostic() {
   const newCount = deals.length - savedCount;
   const messages = [
     aiStatusText,
+    aiMessageText,
     promptHashError && `프롬프트 해시 확인 실패: ${promptHashError}`,
     `새로 판단 ${newCount}건 / 저장된 결과 ${savedCount}건`,
     storageError && `localStorage 저장 실패: ${storageError}`
@@ -635,6 +655,7 @@ function checkAiResult(out, title) {
 function runLlm() {
   if (running) return judgmentPromise ? judgmentPromise.then(() => state.llm === 'on') : Promise.resolve(false);
   if (loading || !promptHash) return Promise.resolve(false);
+  aiMessageText = '';
   const pending = uniqueDeals().filter((d) => !hasCachedResult(d.itemId, promptHash));
   updateAiDiagnostic();
   if (!pending.length) { set({ llm: 'on' }); return Promise.resolve(true); }   // 이미 판단한 글은 캐시 사용
@@ -667,23 +688,26 @@ async function judge(pending, ready, judgmentPromptHash) {
     const interests = await KoTranslate.toEnglish(state.keywords.slice());   // 관심사(키워드)도 영어로
     const session = await AI.createSession(await AI.loadPrompt('ai/prompt.md', { interests }));   // 판단 기준
     const schema = await AI.loadSchema('ai/schema.json');                                              // 답 형식
+    const failures = [];
     for (const d of pending) {
       try {
         const [keywords, title] = await KoTranslate.toEnglish([d.keywords.join(', '), d.title]);
         const out = await AI.ask(session, `Keywords: ${keywords}\nItem (${d.src === '뉴스' ? 'news headline' : 'deal post'}): ${title}`, schema);
         state.aiCache[d.itemId] = { result: checkAiResult(out, d.title), promptHash: judgmentPromptHash };
       } catch (e) {
-        console.warn('판단 실패 (숨기지 않고 보여줘요):', d.title, e);
-        state.aiCache[d.itemId] = {
-          result: { relevant: true, price: NO_INFO, discount: NO_INFO },
-          promptHash: judgmentPromptHash
-        };
+        console.warn('판단 실패, 결과를 저장하지 않아요:', d.title, e);
+        failures.push(e instanceof Error ? e.message : String(e));
       }
       set({ judged: state.judged + 1 });
     }
     session.destroy();
-    set({ llm: 'on' });
-    refreshAiDiagnosis();
+    if (failures.length) {
+      set({ llm: 'idle' });
+      showAiStatus(`AI 판단 ${failures.length}건 실패: ${failures[0]} · 다시 누르면 실패한 글을 재시도해요`);
+    } else {
+      set({ llm: 'on' });
+      refreshAiDiagnosis();
+    }
   } catch (e) {
     console.error(e);
     set({ llm: 'idle' });
@@ -919,6 +943,7 @@ document.fonts && document.fonts.ready.then(() => { updateArrows(); updateMore()
 render();
 loadConfig();
 loadData();
+window.setInterval(loadData, DATA_REFRESH_MS);
 refreshAiDiagnosis();
 loadPromptHash();
 </script>
