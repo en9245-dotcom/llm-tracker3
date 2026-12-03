@@ -57,6 +57,17 @@
   const norm = (s) => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
   const has = (title, word) => norm(title).includes(norm(word));
 
+  async function withStage(label, task) {
+    try {
+      return await task();
+    } catch (cause) {
+      const message = cause instanceof Error ? cause.message : String(cause);
+      const error = new Error(`${label}: ${message}`);
+      error.cause = cause;
+      throw error;
+    }
+  }
+
   let schemaPromise = null;
   function loadSchema() {
     if (!schemaPromise) {
@@ -86,12 +97,12 @@
     }
 
     // 1) 관찰: 지금 상태를 영어로 정리 (내장 모델은 한국어를 직접 받지 못함)
-    const [kwEn, exEn, wrongEn, keepEn] = await Promise.all([
+    const [kwEn, exEn, wrongEn, keepEn] = await withStage('게시글 정보 번역 실패', () => Promise.all([
       KoTranslate.toEnglish(keywords),
       excludes.length ? KoTranslate.toEnglish(excludes) : [],
       KoTranslate.toEnglish(wrong),
       keep.length ? KoTranslate.toEnglish(keep) : [],
-    ]);
+    ]));
     const lines = [
       `User's keywords: ${kwEn.join(', ')}`,
       `Current exclude words: ${exEn.length ? exEn.join(', ') : 'none'}`,
@@ -102,10 +113,17 @@
     lines.push('', 'Must keep:', ...(keepEn.length ? keepEn.map((t) => `- ${t}`) : ['- (none)']));
 
     // 2) 판단: LLM이 행동 하나를 고른다
-    const session = await AI.createSession(SYSTEM_PROMPT);
-    const out = await AI.ask(session, lines.join('\n'), await loadSchema());
-    session.destroy();
-    const reason = out.reason ? await KoTranslate.toKorean(out.reason) : '';
+    const out = await withStage('LLM 제안 생성 실패', async () => {
+      const session = await AI.createSession(SYSTEM_PROMPT);
+      try {
+        return await AI.ask(session, lines.join('\n'), await loadSchema());
+      } finally {
+        session.destroy();
+      }
+    });
+    const reason = out.reason
+      ? await withStage('제안 이유 번역 실패', () => KoTranslate.toKorean(out.reason))
+      : '';
 
     if (out.action !== 'add_exclude') {
       return { action: 'stop', value: '', reason, rejected: false };
@@ -113,7 +131,9 @@
 
     // 3) 검사: 제안 단어를 한국어로 바꿔서 실제 제목에 있는지 확인 (영어 단어 그대로도 확인)
     const raw = String(out.value || '').trim();
-    const ko = HANGUL.test(raw) ? raw : String(await KoTranslate.toKorean(raw)).trim();
+    const ko = HANGUL.test(raw) ? raw : String(
+      await withStage('제외어 제안 번역 실패', () => KoTranslate.toKorean(raw))
+    ).trim();
     const state = { keywords, excludes, wrong, keep };
     for (const cand of [...new Set([ko, raw])]) {
       if (!check(cand, state)) return { action: 'add_exclude', value: cand, reason, rejected: false };

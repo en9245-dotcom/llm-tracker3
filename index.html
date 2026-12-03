@@ -752,6 +752,15 @@ async function requestAgentProposal() {
   }
 }
 
+function withAgentErrorContext(promise, context) {
+  return promise.catch((cause) => {
+    const message = cause instanceof Error ? cause.message : String(cause);
+    const error = new Error(`${context}: ${message}`);
+    error.cause = cause;
+    throw error;
+  });
+}
+
 async function startAgentLoop() {
   if (state.agent.running || state.agent.proposal || running) return;
   if (!answerScore().total) {
@@ -765,18 +774,22 @@ async function startAgentLoop() {
 
   state.agent = { running: true, status: 'preparing', message: 'AI 모델과 번역기를 준비하고 있어요.', proposal: null, history: [], rounds: 0 };
   render();
+  let stage = 'AI 모델 및 번역기 준비';
   try {
-    const ready = Promise.all([AI.prepare(), KoTranslate.prepare()]);
-    await ready;
+    const modelReady = withAgentErrorContext(AI.prepare(), '내장 LLM 모델 준비 실패');
+    const translatorReady = withAgentErrorContext(KoTranslate.prepare(), '번역 모델 준비 실패');
+    await Promise.all([modelReady, translatorReady]);
     if (state.llm !== 'on') {
+      stage = '게시글 AI 필터링';
       updateAgent({ status: 'filtering', message: '키워드 필터를 통과한 글을 AI로 판단하고 있어요.' });
       const succeeded = await runLlm();
       if (!succeeded) throw new Error('AI 판단을 완료하지 못했어요');
     }
+    stage = '제안 생성';
     await requestAgentProposal();
   } catch (e) {
     console.error('에이전트 실행 실패:', e);
-    finishAgent('에이전트 실행 실패: ' + (e instanceof Error ? e.message : String(e)));
+    finishAgent(`에이전트 ${stage} 실패: ${e instanceof Error ? e.message : String(e)}`);
   }
 }
 
