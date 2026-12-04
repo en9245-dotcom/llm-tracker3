@@ -1,49 +1,162 @@
 {
-  "updated": "2026-12-04T21:25+09:00",
+  "updated": "2026-12-04T22:50+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: 데스크탑 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 삼성 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: ASUS 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: LG 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: MSI 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: HP 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: DELL 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 레노버 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 에이서 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 기가바이트 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-5d1b32f089",
+      "source": "뽐뿌",
+      "title": "[롯데온] 푸마 기모 타이즈 3장세트 (18,670원/무료)",
+      "shop": "롯데온",
+      "price": "18,670원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754177",
+      "published": "2026-12-04T22:15+09:00"
+    },
+    {
+      "id": "pp-47c2a3549c",
+      "source": "뽐뿌",
+      "title": "[지마켓] 국내산 제철 홍가리비 중대형 5kg (16,930원/무료)",
+      "shop": "지마켓",
+      "price": "16,930원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754176",
+      "published": "2026-12-04T22:14+09:00"
+    },
+    {
+      "id": "pp-ca11076b87",
+      "source": "뽐뿌",
+      "title": "[네이버]필립스 커피머신 1200시리즈 EP1220/19+먼스커피원두(289,520원/무료)",
+      "shop": "네이버",
+      "price": "289,520원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754175",
+      "published": "2026-12-04T22:10+09:00"
+    },
+    {
+      "id": "pp-b03e338ece",
+      "source": "뽐뿌",
+      "title": "[네이버] 애플 피치 엔부 사과 3kg (15,900원/무료)",
+      "shop": "네이버",
+      "price": "15,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754174",
+      "published": "2026-12-04T22:05+09:00"
+    },
+    {
+      "id": "pp-95e296f8c7",
+      "source": "뽐뿌",
+      "title": "[롯데온] 남여공용 루즈핏 숏푸퍼 패딩 (37,510 / 무배)",
+      "shop": "롯데온",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754173",
+      "published": "2026-12-04T22:03+09:00"
+    },
+    {
+      "id": "pp-cff2b5c591",
+      "source": "뽐뿌",
+      "title": "[CJ온스타일] 초콜릿 미니 녹차(7개입) X 5봉 총35개 (16,500원/무배)",
+      "shop": "CJ온스타일",
+      "price": "16,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754172",
+      "published": "2026-12-04T22:02+09:00"
+    },
+    {
+      "id": "pp-15f6ef3292",
+      "source": "뽐뿌",
+      "title": "[토스] 쉐프엠 파스타 4종, 230g, 12개 (35760/무료)",
+      "shop": "토스",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754171",
+      "published": "2026-12-04T21:45+09:00"
+    },
+    {
+      "id": "pp-2eb60c6dc2",
+      "source": "뽐뿌",
+      "title": "[롯데온] 경남제약 프라임 대마종자유 30캡슐 2박스 2개월 (9,900원/무료)",
+      "shop": "롯데온",
+      "price": "9,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754170",
+      "published": "2026-12-04T21:45+09:00"
+    },
+    {
+      "id": "pp-e7a40bec10",
+      "source": "뽐뿌",
+      "title": "[카카오] 야채 다지기 900ml 이유식 마늘 대용량 쵸퍼(9,900원/무료배송)",
+      "shop": "카카오",
+      "price": "9,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754169",
+      "published": "2026-12-04T21:43+09:00"
+    },
+    {
+      "id": "pp-ca783dd8ea",
+      "source": "뽐뿌",
+      "title": "[카카오톡딜] 동원참치 라이트 85g 16캔+마일드 90g 4캔(22,860원/무배)",
+      "shop": "카카오톡딜",
+      "price": "22,860원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754168",
+      "published": "2026-12-04T21:40+09:00"
+    },
+    {
+      "id": "pp-fd6acd67c3",
+      "source": "뽐뿌",
+      "title": "[톡딜] 올인원 멀티비타민팩30포+알부민30포 (23,900원/무료)",
+      "shop": "톡딜",
+      "price": "23,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754167",
+      "published": "2026-12-04T21:40+09:00"
+    },
+    {
+      "id": "pp-d4b7875734",
+      "source": "뽐뿌",
+      "title": "[지마켓] 프로젝트엠 후드 기모 집업(20,410원/3만원 무료)",
+      "shop": "지마켓",
+      "price": "20,410원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754166",
+      "published": "2026-12-04T21:36+09:00"
+    },
+    {
+      "id": "pp-8e4b6eee6b",
+      "source": "뽐뿌",
+      "title": "[11번가] 홈런볼4번들 41g*4개 x3 총 12개 (10,900원/무료)",
+      "shop": "11번가",
+      "price": "10,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754165",
+      "published": "2026-12-04T21:33+09:00"
+    },
+    {
+      "id": "pp-fdb050f1e9",
+      "source": "뽐뿌",
+      "title": "[롯데온] 김해 롯데워터파크 로우2시즌 종일권 (16,000원/무료)",
+      "shop": "롯데온",
+      "price": "16,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754164",
+      "published": "2026-12-04T21:32+09:00"
+    },
     {
       "id": "pp-199d772948",
       "source": "뽐뿌",
@@ -3189,160 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753627",
       "published": "2026-12-03T00:13+09:00"
-    },
-    {
-      "id": "pp-f39f8bf0cb",
-      "source": "뽐뿌",
-      "title": "[GS샵] 사이오스 올레오 염색약 4개+퍼실 300ml 2개 (21,660원/무배)",
-      "shop": "GS샵",
-      "price": "21,660원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753626",
-      "published": "2026-12-03T00:11+09:00"
-    },
-    {
-      "id": "pp-74d4ccc28b",
-      "source": "뽐뿌",
-      "title": "[롯데온] 국내산 동해안 반건조 손질 물가자미 5미 (19,900원/무배)",
-      "shop": "롯데온",
-      "price": "19,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753600",
-      "published": "2026-12-02T22:17+09:00"
-    },
-    {
-      "id": "pp-ebc935ab9d",
-      "source": "뽐뿌",
-      "title": "[네이버] 포항 구룡포 과메기 세트 (29,600/3,000)",
-      "shop": "네이버",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753599",
-      "published": "2026-12-02T22:13+09:00"
-    },
-    {
-      "id": "pp-c8bbdebde1",
-      "source": "뽐뿌",
-      "title": "[G마켓] 건국 오리지널 멸균우유 200ml 48팩 (23,940원/무료)",
-      "shop": "G마켓",
-      "price": "23,940원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753598",
-      "published": "2026-12-02T22:10+09:00"
-    },
-    {
-      "id": "pp-c74e1752e2",
-      "source": "뽐뿌",
-      "title": "[G마켓] 일리윤 세라마이드 아토로션 564ml 2개+50ml 2개 (29,330/무료)",
-      "shop": "G마켓",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753597",
-      "published": "2026-12-02T21:59+09:00"
-    },
-    {
-      "id": "pp-6be43259fe",
-      "source": "뽐뿌",
-      "title": "[은하수월드] 인천 와일드벅스 곤충탐험대 입장권 외 (대인 6,900원)",
-      "shop": "은하수월드",
-      "price": "대인 6,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753596",
-      "published": "2026-12-02T21:53+09:00"
-    },
-    {
-      "id": "pp-396974a90c",
-      "source": "뽐뿌",
-      "title": "[G마켓] 하남쭈꾸미쭈꾸미볶음 500g 5팩 (47,540원/무배)",
-      "shop": "G마켓",
-      "price": "47,540원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753595",
-      "published": "2026-12-02T21:50+09:00"
-    },
-    {
-      "id": "pp-059f76c78d",
-      "source": "뽐뿌",
-      "title": "[G마켓] 올반 얇은피인생왕교자 455gx6팩 (16,940원/무배)",
-      "shop": "G마켓",
-      "price": "16,940원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753594",
-      "published": "2026-12-02T21:46+09:00"
-    },
-    {
-      "id": "pp-1820745852",
-      "source": "뽐뿌",
-      "title": "[롯데온] 살로몬 트레일블레이저 10 블랙 (63,800원/무료)",
-      "shop": "롯데온",
-      "price": "63,800원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753593",
-      "published": "2026-12-02T21:45+09:00"
-    },
-    {
-      "id": "pp-2510847c3a",
-      "source": "뽐뿌",
-      "title": "[옥션] 언더아머 트레이닝 맨투맨 후드 긴바지 겨울용 이너웨어 균일가 47종택1 (40,480원/무료)",
-      "shop": "옥션",
-      "price": "40,480원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753592",
-      "published": "2026-12-02T21:41+09:00"
-    },
-    {
-      "id": "pp-d802ae84b8",
-      "source": "뽐뿌",
-      "title": "[무신사] 나이키 ACG 에어리즈 UV 프로텍션 재킷 블랙 (97,800원/무료배송)",
-      "shop": "무신사",
-      "price": "97,800원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753591",
-      "published": "2026-12-02T21:39+09:00"
-    },
-    {
-      "id": "pp-0a29e9a96c",
-      "source": "뽐뿌",
-      "title": "[11번가] 국내산 1/1+ 돼지 옛날양념갈비 1kg 2팩 (16,900원/무료)",
-      "shop": "11번가",
-      "price": "16,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753590",
-      "published": "2026-12-02T21:35+09:00"
-    },
-    {
-      "id": "pp-7f15f249e5",
-      "source": "뽐뿌",
-      "title": "[SK스토아] 58주년에디션한정패키지 동국제약 마데카크림 타이트리프팅 50ml 9개 + 50mlx2 + 1ml 1개 + 종이팩 2개 (카드할인 85,415원/무료)",
-      "shop": "SK스토아",
-      "price": "카드할인 85,415원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753589",
-      "published": "2026-12-02T21:31+09:00"
-    },
-    {
-      "id": "pp-a46b8be9a3",
-      "source": "뽐뿌",
-      "title": "[롯데온] 홍천 비발디파크 스노위랜드 주중 이용권 (25,270원~/무료)",
-      "shop": "롯데온",
-      "price": "25,270원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753588",
-      "published": "2026-12-02T21:24+09:00"
     }
   ]
 }
