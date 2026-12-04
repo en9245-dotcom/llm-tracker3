@@ -1,8 +1,112 @@
 {
-  "updated": "2026-12-04T07:26+09:00",
+  "updated": "2026-12-04T09:19+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: ASUS 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-bd507a1b10",
+      "source": "뽐뿌",
+      "title": "[굿웨어몰] 폴햄키즈 공용 무브 라이트 후드 경량점퍼 (19,465원/무배)",
+      "shop": "굿웨어몰",
+      "price": "19,465원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753932",
+      "published": "2026-12-04T09:13+09:00"
+    },
+    {
+      "id": "pp-62642b6d68",
+      "source": "뽐뿌",
+      "title": "[지마켓] 해피콜 올 뉴 컴포트 라이트 IH 후라이팬 2종세트 (26,900원/무료)",
+      "shop": "지마켓",
+      "price": "26,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753931",
+      "published": "2026-12-04T09:05+09:00"
+    },
+    {
+      "id": "pp-62ea36b292",
+      "source": "뽐뿌",
+      "title": "[롯데온] 매일 소화가잘되는우유 오리지널/저지방 190ml 48팩 (34,900원/무료)",
+      "shop": "롯데온",
+      "price": "34,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753930",
+      "published": "2026-12-04T08:46+09:00"
+    },
+    {
+      "id": "pp-88a2a36c7a",
+      "source": "뽐뿌",
+      "title": "[옥션] 춘향골 소문난 왕구이 1kg 2팩 (15,970원/무료)",
+      "shop": "옥션",
+      "price": "15,970원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753929",
+      "published": "2026-12-04T08:45+09:00"
+    },
+    {
+      "id": "gn-a7f204a05b",
+      "source": "뉴스",
+      "title": "롯데하이마트, 10년 만에 스마트폰 할인 행사 재개",
+      "shop": "뉴스핌",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LTTVBdEZEMGVUcnIxWUhxUm5QOUNYQWg3Wk50aTlJZWs1MmFHVXBVQzJrN19la256NkpNbmlIZ3VobFExUXFWWUhIQWhkbjNmYUo3NVNjeV9UbDVY?oc=5",
+      "published": "2026-12-04T08:26+09:00"
+    },
+    {
+      "id": "pp-3425257bb0",
+      "source": "뽐뿌",
+      "title": "[오늘의집] QCY HT12 멜로버즈 N50 블루투스이어폰 ANC노이즈캔슬링 (21,900원/무료)",
+      "shop": "오늘의집",
+      "price": "21,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753928",
+      "published": "2026-12-04T08:14+09:00"
+    },
+    {
+      "id": "pp-3973a88a77",
+      "source": "뽐뿌",
+      "title": "[이마트몰] 탄탄포크 삼겹살,목살 100g (980원/3,000원)",
+      "shop": "이마트몰",
+      "price": "980원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753927",
+      "published": "2026-12-04T08:02+09:00"
+    },
+    {
+      "id": "pp-e7282bae68",
+      "source": "뽐뿌",
+      "title": "[네이버] 스파오 남성 모달 드로즈 6PACK (25,840/무료)",
+      "shop": "네이버",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753926",
+      "published": "2026-12-04T07:33+09:00"
+    },
+    {
+      "id": "pp-39117bedd8",
+      "source": "뽐뿌",
+      "title": "[남도장터]해남 절임배추20kg(21,480/무료)국산 고춧가루(다양/무료)",
+      "shop": "남도장터",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753925",
+      "published": "2026-12-04T07:26+09:00"
+    },
     {
       "id": "gn-f818bf361c",
       "source": "뉴스",
@@ -3203,105 +3307,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753242",
       "published": "2026-12-01T20:36+09:00"
-    },
-    {
-      "id": "pp-6ed4c97646",
-      "source": "뽐뿌",
-      "title": "[롯데온] HACCP인증 해남절임배추 20KG (28,430원/무료)",
-      "shop": "롯데온",
-      "price": "28,430원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753241",
-      "published": "2026-12-01T20:29+09:00"
-    },
-    {
-      "id": "pp-2a915e18f9",
-      "source": "뽐뿌",
-      "title": "[하츠몰] 하츠 가스레인지, 후드 등 패밀리세일 (5,000원~/무료)",
-      "shop": "하츠몰",
-      "price": "5,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753240",
-      "published": "2026-12-01T20:29+09:00"
-    },
-    {
-      "id": "pp-2b5dde439b",
-      "source": "뽐뿌",
-      "title": "[롯데온] 블랙야크 26년신상 여성 퀼팅 미 다운(153,430원/무배)",
-      "shop": "롯데온",
-      "price": "153,430원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753239",
-      "published": "2026-12-01T20:29+09:00"
-    },
-    {
-      "id": "pp-e3f452a01e",
-      "source": "뽐뿌",
-      "title": "[옥션] NBA 남성/여성 간절기 바지 13종 택1 (16,190원/3,000원)",
-      "shop": "옥션",
-      "price": "16,190원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753238",
-      "published": "2026-12-01T20:22+09:00"
-    },
-    {
-      "id": "pp-7c31543346",
-      "source": "뽐뿌",
-      "title": "[11번가] 앙블랑 80초고평량 물티슈 20팩 (22,870원/무료)",
-      "shop": "11번가",
-      "price": "22,870원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753237",
-      "published": "2026-12-01T20:21+09:00"
-    },
-    {
-      "id": "pp-6cc69fe3d3",
-      "source": "뽐뿌",
-      "title": "[네이버] 나이키키즈 저학년 책가방 조던레전드 스쿨백팩세트 (79,200원/무료)",
-      "shop": "네이버",
-      "price": "79,200원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753236",
-      "published": "2026-12-01T20:20+09:00"
-    },
-    {
-      "id": "pp-76145ae36f",
-      "source": "뽐뿌",
-      "title": "[w컨셉] 네스프레소 버츄오 팝 플러스 스탠다드 캡슐커피머신 (63,000원/무료배송)",
-      "shop": "w컨셉",
-      "price": "63,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753235",
-      "published": "2026-12-01T20:16+09:00"
-    },
-    {
-      "id": "pp-f0df511943",
-      "source": "뽐뿌",
-      "title": "[11번가] 한돈 1등급 수육용 앞다리살 1kg (11,380원/무배)",
-      "shop": "11번가",
-      "price": "11,380원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753234",
-      "published": "2026-12-01T20:12+09:00"
-    },
-    {
-      "id": "pp-e1670a8c84",
-      "source": "뽐뿌",
-      "title": "[옥션] 지오지아 시그니처 구스다운패팅코트 (99,080원/무료)",
-      "shop": "옥션",
-      "price": "99,080원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753233",
-      "published": "2026-12-01T20:11+09:00"
     }
   ]
 }
