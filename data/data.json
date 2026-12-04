@@ -1,21 +1,41 @@
 {
-  "updated": "2026-12-05T01:02+09:00",
+  "updated": "2026-12-05T02:00+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: 삼성 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "뉴스: LG 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "뉴스: MSI 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-ae9aae8fcc",
+      "source": "뽐뿌",
+      "title": "[네이버] 베지밀 A&B 48팩 외 모음 (20,900원~ / 무료배송)",
+      "shop": "네이버",
+      "price": "20,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754195",
+      "published": "2026-12-05T01:59+09:00"
+    },
+    {
+      "id": "pp-1e6821fff4",
+      "source": "뽐뿌",
+      "title": "[플랜파트너] 125GB+5Mbps (7개월 4,900원) / 7GB+1Mbps (7개월 0원) 유심 행사 7일까지 개통분 인정",
+      "shop": "플랜파트너",
+      "price": "7개월 4,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754194",
+      "published": "2026-12-05T01:21+09:00"
+    },
+    {
+      "id": "gn-92698e59d5",
+      "source": "뉴스",
+      "title": "Dell Technologies Inc (DELL) 주식 움직였습니다 하락 4.55%에 12월4일: 전체 분석",
+      "shop": "TradingKey",
+      "price": "",
+      "category": "DELL 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRjlkNnFLb0l6T1Via3pqWHJpcGRCQW9RTzRDUFdHNHFZV2l3TzVEdndwUTVOWUJLU2U2TWYxbGV3WlA3UFFybWRVOUdYdnFOVFlTNHNFdl9QaWFEN0xLbXlZank4TmNWWmdNbHl6QzRUM005SmdQdm5iSldRcXBNU3FWRml6Yzl5TVRMYVBzMA?oc=5",
+      "published": "2026-12-05T01:17+09:00"
+    },
     {
       "id": "pp-6611019625",
       "source": "뽐뿌",
@@ -3282,39 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753647",
       "published": "2026-12-03T03:29+09:00"
-    },
-    {
-      "id": "pp-e2acf4cf36",
-      "source": "뽐뿌",
-      "title": "[네이버] 네이버멤버십_ 비비고 한섬만두, 비비고 미역국, 농심 안성탕면10+짜파게티10, 냉장 닭다리 북채, 봉, 윙, 유정란 등 (다양/무료)",
-      "shop": "네이버",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753645",
-      "published": "2026-12-03T01:57+09:00"
-    },
-    {
-      "id": "pp-0170dea1cb",
-      "source": "뽐뿌",
-      "title": "[네이버] 햇반 잡곡 작은공기 130g x24개 (네멤 15,900원/무료)",
-      "shop": "네이버",
-      "price": "네멤 15,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753644",
-      "published": "2026-12-03T01:53+09:00"
-    },
-    {
-      "id": "pp-d9059dbfb4",
-      "source": "뽐뿌",
-      "title": "[모빙] 통화 200분, 데이터 5GB(월 10원/24개월간)",
-      "shop": "모빙",
-      "price": "월 10원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753643",
-      "published": "2026-12-03T01:11+09:00"
     }
   ]
 }
