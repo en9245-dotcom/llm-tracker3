@@ -1,53 +1,12 @@
 {
-  "updated": "2026-12-05T02:59+09:00",
+  "updated": "2026-12-05T04:04+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: 데스크탑 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 삼성 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: ASUS 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: LG 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: MSI 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: HP 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: DELL 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 레노버 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 에이서 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 기가바이트 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    }
-  ],
+  "errors": [],
   "items": [
     {
       "id": "pp-4f1235d258",
       "source": "뽐뿌",
-      "title": "[CJ더마켓] 발아현미밥+잡곡밥+찰잡곡밥+흑미밥(210g 64개)(토스45925원/무배) 체감가 43583원",
+      "title": "[CJ더마켓] 햇반 발아현미밥+잡곡밥+찰잡곡밥+흑미밥(210g 64개)(토스45925원/무배) 체감가 43583원",
       "shop": "CJ더마켓",
       "price": "토스45925원",
       "category": "",
@@ -1915,6 +1874,17 @@
       "published": "2026-12-04T10:52+09:00"
     },
     {
+      "id": "gn-4d8bd4338e",
+      "source": "뉴스",
+      "title": "제이씨현, 3200G·A520M K V2 ‘AM4 베스트 듀오 패키지’ 결합할인 이벤트",
+      "shop": "아이러브PC방",
+      "price": "",
+      "category": "기가바이트 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VVVd1d3JoT0dLUzJXOW1hTVhtdWp1c2ZpRnZmRmdPOGt2d19SMGU4Q0xuZXp2V3RUeFpaSW1uc2hjTjhhNDY2Y3NOc1VfODl6WlJENHVtaW92cFdnU1FlamhfQkw0LUgxWDRIS2Qybw?oc=5",
+      "published": "2026-12-04T10:15+09:00"
+    },
+    {
       "id": "gn-972302151b",
       "source": "뉴스",
       "title": "ASUS ProArt GR1X와 ProArt 모니터 번들 전자랜드 용산 본점 DCS에서 오프라인 최초 판매 개시",
@@ -3332,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753649",
       "published": "2026-12-03T06:30+09:00"
-    },
-    {
-      "id": "pp-38c228b67f",
-      "source": "뽐뿌",
-      "title": "[토스] 리벤스 로얄플러스 물티슈, 캡형, 70매, 10팩(8800/무료배송)",
-      "shop": "토스",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753648",
-      "published": "2026-12-03T03:53+09:00"
     }
   ]
 }
