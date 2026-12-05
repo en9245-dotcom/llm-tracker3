@@ -1,8 +1,68 @@
 {
-  "updated": "2026-12-05T17:00+09:00",
+  "updated": "2026-12-05T17:51+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: HP 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-e6b762c1b0",
+      "source": "뽐뿌",
+      "title": "[롯데온] 투뿔 1++등급 국내산 한우 갈비본살(살치) 200g (26,540원/무료)",
+      "shop": "롯데온",
+      "price": "26,540원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754286",
+      "published": "2026-12-05T17:44+09:00"
+    },
+    {
+      "id": "pp-c01d23a785",
+      "source": "뽐뿌",
+      "title": "[롯데온] 아공간 보딩젤 블랙라벨 바디 마사지젤 스트링 젤 로션 160ml (12,510원/무료)",
+      "shop": "롯데온",
+      "price": "12,510원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754285",
+      "published": "2026-12-05T17:35+09:00"
+    },
+    {
+      "id": "pp-8a65bd5c80",
+      "source": "뽐뿌",
+      "title": "[지마켓] Qi2 3in1 맥세이프 고속 무선 충전기 (24,900원/무료)",
+      "shop": "지마켓",
+      "price": "24,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754284",
+      "published": "2026-12-05T17:19+09:00"
+    },
+    {
+      "id": "pp-aaa0c58e92",
+      "source": "뽐뿌",
+      "title": "[카카오] 나이키 가방 모음 데일리 여행 스포츠 각종 가방 (13,900원~/무료)",
+      "shop": "카카오",
+      "price": "13,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754283",
+      "published": "2026-12-05T17:07+09:00"
+    },
+    {
+      "id": "pp-ed075bcdbd",
+      "source": "뽐뿌",
+      "title": "[카카오] 브리츠 액티브 노이즈캔슬링 5.4 블루투스 무선충전 이어폰 (29,900원/무료)",
+      "shop": "카카오",
+      "price": "29,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754282",
+      "published": "2026-12-05T17:03+09:00"
+    },
     {
       "id": "pp-a53859727f",
       "source": "뽐뿌",
@@ -2699,6 +2759,17 @@
       "published": "2026-12-04T10:15+09:00"
     },
     {
+      "id": "gn-1a4523df26",
+      "source": "뉴스",
+      "title": "롯데하이마트, 10년 만의 대규모 스마트폰 할인 ‘모바일 대전’ 진행",
+      "shop": "한국아이닷컴",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WcTlhckVReWxlMEpCd3lUY1RVclNnbXVYM1JvSlAwSjBTMndPaFNWWlJzU3RrdC1pUGMtdXh0Wk5QZks4M0RvVHJhTnh3c1RJWnlpLXJzVEtRNWtpSXZUVzdZUm9oWUlhZ3dF0gFvQVVfeXFMT2RXR3Q3d0xtMEdhT3M2LWx5a0lPSkhvY3AyRC1jejIwSkZsbjI4ajhtY0h1V2x0Znc0WUwyZVRUc1V1R0VIRjRPUFE0UzhZUXUyTXhlbnAwcFJ1OFEtX1hEVTZqbllQajVXMmdMNENF?oc=5",
+      "published": "2026-12-04T10:05+09:00"
+    },
+    {
       "id": "gn-972302151b",
       "source": "뉴스",
       "title": "ASUS ProArt GR1X와 ProArt 모니터 번들 전자랜드 용산 본점 DCS에서 오프라인 최초 판매 개시",
@@ -3236,72 +3307,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753874",
       "published": "2026-12-03T20:49+09:00"
-    },
-    {
-      "id": "pp-6b91437257",
-      "source": "뽐뿌",
-      "title": "[토스] 제주 감귤 10kg 중대과 (8,900원/무료)",
-      "shop": "토스",
-      "price": "8,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753873",
-      "published": "2026-12-03T20:46+09:00"
-    },
-    {
-      "id": "pp-5f7b781c97",
-      "source": "뽐뿌",
-      "title": "[11번가] 송병장 대용량 핫팩 150g 30개 (12,900원/무료)",
-      "shop": "11번가",
-      "price": "12,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753872",
-      "published": "2026-12-03T20:37+09:00"
-    },
-    {
-      "id": "pp-059e2b2906",
-      "source": "뽐뿌",
-      "title": "[온누리마켓] 국내산 1등급 소고기 구이600g (24,375원/무료)",
-      "shop": "온누리마켓",
-      "price": "24,375원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753871",
-      "published": "2026-12-03T20:24+09:00"
-    },
-    {
-      "id": "pp-e834ae643f",
-      "source": "뽐뿌",
-      "title": "[롯데온] 소형 무선 청소기 텀블러 (26,530원/무료)",
-      "shop": "롯데온",
-      "price": "26,530원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753870",
-      "published": "2026-12-03T20:24+09:00"
-    },
-    {
-      "id": "pp-b8d7cc32e7",
-      "source": "뽐뿌",
-      "title": "[G마켓] 국내산 전라도 총각김치 5kg 타임특가 (15,940원/무료)",
-      "shop": "G마켓",
-      "price": "15,940원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753869",
-      "published": "2026-12-03T20:22+09:00"
-    },
-    {
-      "id": "pp-a94208b90c",
-      "source": "뽐뿌",
-      "title": "[G마켓] 에디션 프리미엄 캐시미어 카라 니트 스웨터 (19,400원/무료)",
-      "shop": "G마켓",
-      "price": "19,400원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753868",
-      "published": "2026-12-03T20:20+09:00"
     }
   ]
 }
