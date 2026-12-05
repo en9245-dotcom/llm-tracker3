@@ -1,8 +1,41 @@
 {
-  "updated": "2026-12-05T22:54+09:00",
+  "updated": "2026-12-05T23:49+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-6f2be836ef",
+      "source": "뽐뿌",
+      "title": "[지마켓] 크라운산도 딸기 2개 + 크라운산도 스윗밀크 2개 (10,720원/유클무료)",
+      "shop": "지마켓",
+      "price": "10,720원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754325",
+      "published": "2026-12-05T23:40+09:00"
+    },
+    {
+      "id": "pp-91ea47d8ec",
+      "source": "뽐뿌",
+      "title": "[네이버] 오밀당 밑반찬 5종 10팩 실속세트 (19,900원/무료)",
+      "shop": "네이버",
+      "price": "19,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754324",
+      "published": "2026-12-05T23:01+09:00"
+    },
+    {
+      "id": "pp-b8dc0daf06",
+      "source": "뽐뿌",
+      "title": "[지마켓] 좋은느낌 순면 프레쉬 라이너 40매 3팩 (10,880원/무료)",
+      "shop": "지마켓",
+      "price": "10,880원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754323",
+      "published": "2026-12-05T22:51+09:00"
+    },
     {
       "id": "pp-0cf6160de0",
       "source": "뽐뿌",
@@ -94,7 +127,7 @@
     {
       "id": "pp-16b219d229",
       "source": "뽐뿌",
-      "title": "[카카오] 남여공용, 아동 가을 겨울 방한 슈즈, 슬리퍼 스니커즈 모음전 (57,500원~/무료배송)",
+      "title": "[카카오] 테바 가을 겨울 방한 슈즈, 슬리퍼 스니커즈 모음전 (57,500원~/무료배송)",
       "shop": "카카오",
       "price": "57,500원",
       "category": "",
@@ -3269,39 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753927",
       "published": "2026-12-04T08:02+09:00"
-    },
-    {
-      "id": "pp-e7282bae68",
-      "source": "뽐뿌",
-      "title": "[네이버] 스파오 남성 모달 드로즈 6PACK (25,840/무료)",
-      "shop": "네이버",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753926",
-      "published": "2026-12-04T07:33+09:00"
-    },
-    {
-      "id": "pp-39117bedd8",
-      "source": "뽐뿌",
-      "title": "[남도장터]해남 절임배추20kg(21,480/무료)국산 고춧가루(다양/무료)",
-      "shop": "남도장터",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753925",
-      "published": "2026-12-04T07:26+09:00"
-    },
-    {
-      "id": "gn-c739247ee5",
-      "source": "뉴스",
-      "title": "롯데하이마트, 10년 만에 '모바일 대전' 연다…갤럭시 S26 최대 26만원 혜택",
-      "shop": "전자신문",
-      "price": "",
-      "category": "삼성 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42SVFYNkRkUFRLd0hZVXJ0TTVzcERSVE82OWl2NWlQbUoxdDNGbGhvcHFkc3pGdlg2Vl94cU5CSEw3cElCT2pQRlhDcjA4QQ?oc=5",
-      "published": "2026-12-04T06:00+09:00"
     }
   ]
 }
