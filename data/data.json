@@ -1,13 +1,173 @@
 {
-  "updated": "2026-12-05T09:11+09:00",
+  "updated": "2026-12-05T10:47+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: 기가바이트 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-5a74276443",
+      "source": "뽐뿌",
+      "title": "[G마켓] 갤럭시탭 S10라이트 WiFi 128GB (479,000원/무료)",
+      "shop": "G마켓",
+      "price": "479,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754228",
+      "published": "2026-12-05T10:35+09:00"
+    },
+    {
+      "id": "pp-50b25054fe",
+      "source": "뽐뿌",
+      "title": "[네이버] 듀록 꽃삼겹살 1kg (9,980원/네멤무료)",
+      "shop": "네이버",
+      "price": "9,980원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754227",
+      "published": "2026-12-05T10:33+09:00"
+    },
+    {
+      "id": "pp-eef938f5ca",
+      "source": "뽐뿌",
+      "title": "[지마켓]시그니앙물티슈70매 20팩 평량75(15900윈/무료)",
+      "shop": "지마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754226",
+      "published": "2026-12-05T10:33+09:00"
+    },
+    {
+      "id": "pp-8d4cd76640",
+      "source": "뽐뿌",
+      "title": "[지마켓] 소마셈 / 소마도형 단계별 선택구매 (42,560원/무료)",
+      "shop": "지마켓",
+      "price": "42,560원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754225",
+      "published": "2026-12-05T10:32+09:00"
+    },
+    {
+      "id": "pp-9352f2d8bf",
+      "source": "뽐뿌",
+      "title": "[지마켓] 소고기 된장찌개 450g 5팩 (13,900원/무료)",
+      "shop": "지마켓",
+      "price": "13,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754224",
+      "published": "2026-12-05T10:31+09:00"
+    },
+    {
+      "id": "pp-4d6da8754d",
+      "source": "뽐뿌",
+      "title": "[11번가] 국내산 배 5kg 7-15과  (7,570원/무료)",
+      "shop": "11번가",
+      "price": "7,570원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754223",
+      "published": "2026-12-05T10:29+09:00"
+    },
+    {
+      "id": "pp-830b053596",
+      "source": "뽐뿌",
+      "title": "[롯데온] 생크림 스콘 10개+포션쨈 10개 증정 (13,460원/무료)",
+      "shop": "롯데온",
+      "price": "13,460원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754222",
+      "published": "2026-12-05T10:27+09:00"
+    },
+    {
+      "id": "pp-34310fd64a",
+      "source": "뽐뿌",
+      "title": "[농심몰]신라면 120g 40개 1박스(25,328원/무료)",
+      "shop": "농심몰",
+      "price": "25,328원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754221",
+      "published": "2026-12-05T10:14+09:00"
+    },
+    {
+      "id": "pp-11dc7fdf1f",
+      "source": "뽐뿌",
+      "title": "[자사몰] 위타드 위크 최대 60% 할인(티/핫초코 등) (10,400원~/2만이상)",
+      "shop": "자사몰",
+      "price": "10,400원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754220",
+      "published": "2026-12-05T10:13+09:00"
+    },
+    {
+      "id": "pp-cf85b576d6",
+      "source": "뽐뿌",
+      "title": "[네이버] 스파오 리사이클 베이직 퍼플리스 집업 SPFZG4TC01 (26,910/2500)",
+      "shop": "네이버",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754218",
+      "published": "2026-12-05T10:11+09:00"
+    },
+    {
+      "id": "pp-a16d83cc75",
+      "source": "뽐뿌",
+      "title": "[팔도감] 노르웨이 딥스킨 생연어 1kg (29,873원/무배)",
+      "shop": "팔도감",
+      "price": "29,873원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754217",
+      "published": "2026-12-05T10:09+09:00"
+    },
+    {
+      "id": "pp-acd5bf1550",
+      "source": "뽐뿌",
+      "title": "[토스]천연사이다 제로, 250ml, 30개/(9600원/무배)",
+      "shop": "토스",
+      "price": "9600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754216",
+      "published": "2026-12-05T10:07+09:00"
+    },
+    {
+      "id": "pp-7ea23ec13e",
+      "source": "뽐뿌",
+      "title": "[올리브영] 메디힐 마데카소사이드 더마세럼(50ml+50ml+미니10ml추가증정) (22,900원/무료)",
+      "shop": "올리브영",
+      "price": "22,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754215",
+      "published": "2026-12-05T10:04+09:00"
+    },
+    {
+      "id": "pp-5ceca0ba26",
+      "source": "뽐뿌",
+      "title": "[굿웨어몰] 여성 무브 카고 와이드 팬츠 (16,915원/무료)",
+      "shop": "굿웨어몰",
+      "price": "16,915원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754214",
+      "published": "2026-12-05T10:01+09:00"
+    },
+    {
+      "id": "pp-25384904d7",
+      "source": "뽐뿌",
+      "title": "[G마켓] K2 무브에잇 미들 구스다운 KMW25543 (153,050원/무료)",
+      "shop": "G마켓",
+      "price": "153,050원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754213",
+      "published": "2026-12-05T09:59+09:00"
+    },
     {
       "id": "pp-c4c196cbc1",
       "source": "뽐뿌",
@@ -3142,171 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753693",
       "published": "2026-12-03T10:37+09:00"
-    },
-    {
-      "id": "pp-d4da16c6a1",
-      "source": "뽐뿌",
-      "title": "[하프클럽] STCO 이너/팬츠 등 다양 (17,520원/조건부무료)",
-      "shop": "하프클럽",
-      "price": "17,520원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753692",
-      "published": "2026-12-03T10:35+09:00"
-    },
-    {
-      "id": "pp-627d0c3403",
-      "source": "뽐뿌",
-      "title": "[11번가] 웰빙헬스 명품 고운발 튜브 50g 3개 세트(9,900원/무배)",
-      "shop": "11번가",
-      "price": "9,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753691",
-      "published": "2026-12-03T10:35+09:00"
-    },
-    {
-      "id": "pp-61bfa3257f",
-      "source": "뽐뿌",
-      "title": "[네이버] 삼양라면 20입 외 다양 (9,850원/무료)",
-      "shop": "네이버",
-      "price": "9,850원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753690",
-      "published": "2026-12-03T10:34+09:00"
-    },
-    {
-      "id": "pp-a021cb90e5",
-      "source": "뽐뿌",
-      "title": "[네이버] 한강으로 온 장어 장어탕 700g 3팩 (20,000원/4만원이상무료)",
-      "shop": "네이버",
-      "price": "20,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753689",
-      "published": "2026-12-03T10:31+09:00"
-    },
-    {
-      "id": "pp-24aedc7575",
-      "source": "뽐뿌",
-      "title": "[지마켓] 군인핫팩 160g 대용량 대형 50매 (18,480원/무배)",
-      "shop": "지마켓",
-      "price": "18,480원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753688",
-      "published": "2026-12-03T10:25+09:00"
-    },
-    {
-      "id": "pp-998991ec05",
-      "source": "뽐뿌",
-      "title": "[우체국쇼핑] 타임딜 강원인삼농협 6년근 흙수삼 삼계 300g (6~7뿌리) [25,900원, 무배]",
-      "shop": "우체국쇼핑",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753687",
-      "published": "2026-12-03T10:23+09:00"
-    },
-    {
-      "id": "pp-b2c0b3ff6f",
-      "source": "뽐뿌",
-      "title": "[네이버] 침대시트 밀림방지 패드 고정밴드 4개 (7,900원/무배)",
-      "shop": "네이버",
-      "price": "7,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753686",
-      "published": "2026-12-03T10:21+09:00"
-    },
-    {
-      "id": "pp-399a226bca",
-      "source": "뽐뿌",
-      "title": "[롯데온] 올반키친 얇은피 인생 왕교자 210g 10봉 (13,500원/무료)",
-      "shop": "롯데온",
-      "price": "13,500원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753685",
-      "published": "2026-12-03T10:20+09:00"
-    },
-    {
-      "id": "pp-20692f1ea7",
-      "source": "뽐뿌",
-      "title": "[옥션] 대추방울토마토 5kg 소과 (13,200원/무료)",
-      "shop": "옥션",
-      "price": "13,200원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753684",
-      "published": "2026-12-03T10:19+09:00"
-    },
-    {
-      "id": "pp-8edca566a6",
-      "source": "뽐뿌",
-      "title": "[지마켓] 헤지스/닥스 월첫세일전 로고자수 긴팔카라티 (73,420원/무료)",
-      "shop": "지마켓",
-      "price": "73,420원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753683",
-      "published": "2026-12-03T10:14+09:00"
-    },
-    {
-      "id": "pp-715009585a",
-      "source": "뽐뿌",
-      "title": "[인더마켓] 호풍미 호박고구마 특상 5kg (9,940원) (무료)",
-      "shop": "인더마켓",
-      "price": "9,940원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753682",
-      "published": "2026-12-03T10:14+09:00"
-    },
-    {
-      "id": "pp-fd41b48329",
-      "source": "뽐뿌",
-      "title": "[sk스토아] 텐제로 기모 코듀로이 와이드팬츠 1+1세트 (13,140원/무료)",
-      "shop": "sk스토아",
-      "price": "13,140원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753681",
-      "published": "2026-12-03T10:12+09:00"
-    },
-    {
-      "id": "pp-165b7d860a",
-      "source": "뽐뿌",
-      "title": "[오늘의집] 알배기 배추 2kg (4통~10통) (5,940원/무료)",
-      "shop": "오늘의집",
-      "price": "5,940원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753680",
-      "published": "2026-12-03T10:10+09:00"
-    },
-    {
-      "id": "pp-dcec4480ae",
-      "source": "뽐뿌",
-      "title": "[오늘의집] 삼성 비스포크 AI 김치냉장고 4도어 490L RK70F49M2D (1,599,000원/무료)",
-      "shop": "오늘의집",
-      "price": "1,599,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753678",
-      "published": "2026-12-03T10:08+09:00"
-    },
-    {
-      "id": "pp-316df7275a",
-      "source": "뽐뿌",
-      "title": "[G마켓] 연평도 양념게장 1kg (18,130/무배)",
-      "shop": "G마켓",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753655",
-      "published": "2026-12-03T08:15+09:00"
     }
   ]
 }
