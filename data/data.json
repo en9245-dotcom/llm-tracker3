@@ -1,8 +1,148 @@
 {
-  "updated": "2026-12-05T12:44+09:00",
+  "updated": "2026-12-05T13:45+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: 데스크탑 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: 삼성 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: ASUS 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: LG 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: MSI 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: HP 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: DELL 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: 레노버 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: 에이서 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "뉴스: 기가바이트 할인",
+      "message": "HTTP Error 503: Service Unavailable"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-54e28e71d6",
+      "source": "뽐뿌",
+      "title": "[네이버] 삼호유황오리 국내산 1등급 오리훈제 슬라이스 2kg (23,800원/무료배송)",
+      "shop": "네이버",
+      "price": "23,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754257",
+      "published": "2026-12-05T13:35+09:00"
+    },
+    {
+      "id": "pp-2ab903ff8e",
+      "source": "뽐뿌",
+      "title": "[11번가] 매직캔 정품 리필봉투 250 10개입 (12,990원/무료배송)",
+      "shop": "11번가",
+      "price": "12,990원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754256",
+      "published": "2026-12-05T13:31+09:00"
+    },
+    {
+      "id": "pp-d7600a89b4",
+      "source": "뽐뿌",
+      "title": "[롯데온] 액츠 실내건조 세탁세제 프리미엄젤 2.7L 용기 2개 (19,900원/무료)",
+      "shop": "롯데온",
+      "price": "19,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754255",
+      "published": "2026-12-05T13:18+09:00"
+    },
+    {
+      "id": "pp-9e61fff525",
+      "source": "뽐뿌",
+      "title": "[네이버] 탁상용 가습기 (5,900원/무료)",
+      "shop": "네이버",
+      "price": "5,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754254",
+      "published": "2026-12-05T13:13+09:00"
+    },
+    {
+      "id": "pp-87c3a6e9dc",
+      "source": "뽐뿌",
+      "title": "[지마켓] 설향 딸기 총 800g 이상 특품 24~35입 (25,990원/무료)",
+      "shop": "지마켓",
+      "price": "25,990원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754253",
+      "published": "2026-12-05T12:59+09:00"
+    },
+    {
+      "id": "pp-d8dbde604a",
+      "source": "뽐뿌",
+      "title": "[지마켓] 도가니탕 500g 4팩 (9,510원/무료)",
+      "shop": "지마켓",
+      "price": "9,510원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754252",
+      "published": "2026-12-05T12:56+09:00"
+    },
+    {
+      "id": "pp-2dd81d77b9",
+      "source": "뽐뿌",
+      "title": "[인더마켓] 1++ 한우 채끝/안심 400g (45,000원~/무료)",
+      "shop": "인더마켓",
+      "price": "45,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754251",
+      "published": "2026-12-05T12:51+09:00"
+    },
+    {
+      "id": "pp-85f6cca43f",
+      "source": "뽐뿌",
+      "title": "[지마켓] 남녀공용 털슬리퍼 (12,950원/무료)",
+      "shop": "지마켓",
+      "price": "12,950원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754250",
+      "published": "2026-12-05T12:48+09:00"
+    },
+    {
+      "id": "pp-ff5b966578",
+      "source": "뽐뿌",
+      "title": "[롯데온] 잠실 롯데월드 아쿠아리움&서울스카이 입장권 (21,660원/무료)",
+      "shop": "롯데온",
+      "price": "21,660원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754249",
+      "published": "2026-12-05T12:42+09:00"
+    },
     {
       "id": "pp-23185cabce",
       "source": "뽐뿌",
@@ -3203,105 +3343,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753774",
       "published": "2026-12-03T15:44+09:00"
-    },
-    {
-      "id": "pp-a42220ed12",
-      "source": "뽐뿌",
-      "title": "[네이버] 부사사과 2kg (5,300원/무료)",
-      "shop": "네이버",
-      "price": "5,300원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753773",
-      "published": "2026-12-03T15:41+09:00"
-    },
-    {
-      "id": "pp-9eb5441162",
-      "source": "뽐뿌",
-      "title": "[SSG] 벨리시마 크루즈 특가 7일 대만+사세보 (~50만원 할인/~40만원 적립)",
-      "shop": "SSG",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753772",
-      "published": "2026-12-03T15:40+09:00"
-    },
-    {
-      "id": "pp-39080b83d6",
-      "source": "뽐뿌",
-      "title": "[T딜] 테팔 2kg 초경량 무선청소기 엑스퍼트 7.60라이트 (129,110원/무료)",
-      "shop": "T딜",
-      "price": "129,110원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753771",
-      "published": "2026-12-03T15:36+09:00"
-    },
-    {
-      "id": "pp-585afc8b08",
-      "source": "뽐뿌",
-      "title": "[sk스토아] 하림 중화요리 4종 4팩(탕수육, 깐풍기, 꿔바로우, 유린기)(27,720원/무료)",
-      "shop": "sk스토아",
-      "price": "27,720원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753770",
-      "published": "2026-12-03T15:34+09:00"
-    },
-    {
-      "id": "pp-71733cedbf",
-      "source": "뽐뿌",
-      "title": "[인더마켓] 국내산 1+등급 한우 설도설깃 보섭살 600g (22,330원/무료)",
-      "shop": "인더마켓",
-      "price": "22,330원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753769",
-      "published": "2026-12-03T15:30+09:00"
-    },
-    {
-      "id": "pp-3fbf9a7681",
-      "source": "뽐뿌",
-      "title": "[롯데온] 콜게이트 캐비티 프로텍션 불소치약 레귤러 6개 (21,070원/무료)",
-      "shop": "롯데온",
-      "price": "21,070원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753768",
-      "published": "2026-12-03T15:20+09:00"
-    },
-    {
-      "id": "pp-234631de21",
-      "source": "뽐뿌",
-      "title": "[이랜드몰] 겨울 니트/스커트/팬츠/아우터  (15,210원~/3만원 이상 무배)",
-      "shop": "이랜드몰",
-      "price": "15,210원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753767",
-      "published": "2026-12-03T15:17+09:00"
-    },
-    {
-      "id": "pp-a8e969d924",
-      "source": "뽐뿌",
-      "title": "[종근당건강몰] 아임비타 칼마디 5박스(300일분) (45,152원/무료)",
-      "shop": "종근당건강몰",
-      "price": "45,152원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753766",
-      "published": "2026-12-03T15:12+09:00"
-    },
-    {
-      "id": "pp-e5f8c89fa8",
-      "source": "뽐뿌",
-      "title": "[네이버] 프리미엄 호텔수건 40수 코마사 170g 10장 (17,900원/네멤무료)",
-      "shop": "네이버",
-      "price": "17,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753765",
-      "published": "2026-12-03T15:11+09:00"
     }
   ]
 }
