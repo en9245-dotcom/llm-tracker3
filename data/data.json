@@ -1,13 +1,30 @@
 {
-  "updated": "2026-12-05T17:51+09:00",
+  "updated": "2026-12-05T18:40+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: HP 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-5696fdc781",
+      "source": "뽐뿌",
+      "title": "[지마켓] 송월우산 13종 장우산/3단우산/2단우산 (8,030원/무료)",
+      "shop": "지마켓",
+      "price": "8,030원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754288",
+      "published": "2026-12-05T18:16+09:00"
+    },
+    {
+      "id": "pp-f4984d0b95",
+      "source": "뽐뿌",
+      "title": "[네이버] 대용량 텀블러 900ml (5900원/무료)",
+      "shop": "네이버",
+      "price": "5900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754287",
+      "published": "2026-12-05T18:15+09:00"
+    },
     {
       "id": "pp-e6b762c1b0",
       "source": "뽐뿌",
@@ -2462,6 +2479,17 @@
       "published": "2026-12-04T12:41+09:00"
     },
     {
+      "id": "gn-51a8a274e9",
+      "source": "뉴스",
+      "title": "롯데하이마트, 10년 만에 모바일 할인전 재개…400억 규모 물량 투입",
+      "shop": "뉴스투데이",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPSTBYbG1sdUVTME5oODZPT3ZmN25EcFBheEM5a1R6cHRFVmVkLS1Wakl1dGQ5ZXloWDdXS09FVHB6NUpoeGNuM254UzMzaG1pemU4LTlodlNCMDJFS2c?oc=5",
+      "published": "2026-12-04T12:29+09:00"
+    },
+    {
       "id": "pp-0ebbc94c98",
       "source": "뽐뿌",
       "title": "[롯데온] 크리넥스 천연 3겹 울트라클린 화이트 프레시 25m 48롤+마이비데 60매 (22,930원/ 무배)",
@@ -3274,39 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753883",
       "published": "2026-12-03T21:43+09:00"
-    },
-    {
-      "id": "gn-2738cd92b7",
-      "source": "뉴스",
-      "title": "한국레노버, AGF 2026 참가…게이밍 태블릿 40% 할인 판매",
-      "shop": "머니투데이",
-      "price": "",
-      "category": "레노버 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qUW1PcXNMS09kTTlPQTRYc2JYdnpzWWM4bldjaEl6NkhfV2xDS3hfUmVjakRkLVBIaXJqYTlRRms2UzFOaklPRVhXazNGY3NuR1ZCNktwZXdfOFFITjZ0ZldlQ2ZFN1HSAWxBVV95cUxPdDluM3prcVZ0ME4yMHk3UTZqRG5JXzBlM05BZFhLejgyUERjYjJmTEdTTWdCdVFEWjhjUTgzWWtXMEhMU2ZIbmtCRV95T2dJenp0NzJKczRPa1prbHlneTJxQmMzYjdCeFdQT3I?oc=5",
-      "published": "2026-12-03T21:12+09:00"
-    },
-    {
-      "id": "pp-01a6133110",
-      "source": "뽐뿌",
-      "title": "[G마켓] 나이키 키즈 조던 다운 8종(96,040원/무료)",
-      "shop": "G마켓",
-      "price": "96,040원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753875",
-      "published": "2026-12-03T20:50+09:00"
-    },
-    {
-      "id": "pp-cb554446dd",
-      "source": "뽐뿌",
-      "title": "[지마켓]제주농협 귤로장생 황금향 4kg 로얄과 벌크(19,000/무배)",
-      "shop": "지마켓",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753874",
-      "published": "2026-12-03T20:49+09:00"
     }
   ]
 }
