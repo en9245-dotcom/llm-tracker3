@@ -1,49 +1,63 @@
 {
-  "updated": "2026-12-05T13:45+09:00",
+  "updated": "2026-12-05T14:43+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: 데스크탑 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 삼성 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: ASUS 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: LG 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: MSI 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: HP 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: DELL 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 레노버 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 에이서 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "뉴스: 기가바이트 할인",
-      "message": "HTTP Error 503: Service Unavailable"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-e4030318b9",
+      "source": "뽐뿌",
+      "title": "[롯데온] 자바나스 212 구스다운 숏 패딩 자켓 3 color (41,900 / 무료배송)",
+      "shop": "롯데온",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754262",
+      "published": "2026-12-05T14:33+09:00"
+    },
+    {
+      "id": "pp-978ce298d9",
+      "source": "뽐뿌",
+      "title": "[지마켓] 지이크 26F/W 구스다운 점퍼패딩 (134,520원/무료)",
+      "shop": "지마켓",
+      "price": "134,520원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754261",
+      "published": "2026-12-05T14:16+09:00"
+    },
+    {
+      "id": "pp-f0e5777704",
+      "source": "뽐뿌",
+      "title": "롯데온] 멀티비타민 바이탈 식물성구미 (60구미) 2통 (15,900원/무료)",
+      "shop": "",
+      "price": "15,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754260",
+      "published": "2026-12-05T14:01+09:00"
+    },
+    {
+      "id": "pp-4ffa0ef2f4",
+      "source": "뽐뿌",
+      "title": "[롯데온] 국내산 냉장 목살 1kg (14,450원/무료)",
+      "shop": "롯데온",
+      "price": "14,450원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754259",
+      "published": "2026-12-05T13:59+09:00"
+    },
+    {
+      "id": "pp-9626afddba",
+      "source": "뽐뿌",
+      "title": "[카카오] 동원 딤섬/개성만두 4봉+2봉 골라담기 (24,900원~/무료)",
+      "shop": "카카오",
+      "price": "24,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754258",
+      "published": "2026-12-05T13:47+09:00"
+    },
     {
       "id": "pp-54e28e71d6",
       "source": "뽐뿌",
@@ -3288,61 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753820",
       "published": "2026-12-03T17:59+09:00"
-    },
-    {
-      "id": "pp-7332834cce",
-      "source": "뽐뿌",
-      "title": "[토스]고기듬뿍 왕감자탕 5kg (17900원/무배)",
-      "shop": "토스",
-      "price": "17900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753819",
-      "published": "2026-12-03T17:54+09:00"
-    },
-    {
-      "id": "pp-3ef3265491",
-      "source": "뽐뿌",
-      "title": "[톡딜] 1++ (NO9) 등심 200g (27,900원/무료)",
-      "shop": "톡딜",
-      "price": "27,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753818",
-      "published": "2026-12-03T17:47+09:00"
-    },
-    {
-      "id": "pp-e2fc129f82",
-      "source": "뽐뿌",
-      "title": "[지마켓] 그래놀라 크랜베리 아몬드 570g+랜덤사은품 (12,540원/무료)",
-      "shop": "지마켓",
-      "price": "12,540원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753817",
-      "published": "2026-12-03T17:44+09:00"
-    },
-    {
-      "id": "gn-9ab3a0a7c7",
-      "source": "뉴스",
-      "title": "제이씨현, 기가바이트 라데온 AI PRO R9700 AI TOP 10만 원 즉시 할인",
-      "shop": "아이러브PC방",
-      "price": "",
-      "category": "기가바이트 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZTm1pa3JoQWxrcGlaQzg3YUV5UXF0QmJNdEpLbmo4RDRTLWxnak5hMWxPd05BaFExRGRHbkZwdEVLUGd0ektzRkNEbkpCOXJwdy11bWlyUnh2eDVtZXoyWnExZmxhcjBUeko4akZkbw?oc=5",
-      "published": "2026-12-03T16:28+09:00"
-    },
-    {
-      "id": "pp-6da958925e",
-      "source": "뽐뿌",
-      "title": "[하이마트몰] 스마텍 PD 20W 10,000mAh 3포트 고속 충전 보조배터리 (9,900원/3,000원)",
-      "shop": "하이마트몰",
-      "price": "9,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753774",
-      "published": "2026-12-03T15:44+09:00"
     }
   ]
 }
