@@ -1,13 +1,19 @@
 {
-  "updated": "2026-12-07T02:06+09:00",
+  "updated": "2026-12-07T02:49+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: HP 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-7e11edb417",
+      "source": "뽐뿌",
+      "title": "[깨끗한나라몰][끌올] 역대가 촉앤감 프리미엄 와이드30m90롤(토스 38400/무배) 체감가 35674원",
+      "shop": "깨끗한나라몰",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754497",
+      "published": "2026-12-07T02:20+09:00"
+    },
     {
       "id": "pp-62b37c3405",
       "source": "뽐뿌",
@@ -3296,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754183",
       "published": "2026-12-05T00:04+09:00"
-    },
-    {
-      "id": "pp-0495b5ced5",
-      "source": "뽐뿌",
-      "title": "[옥션] 로엠 볼레로 가디건 (11,490원/무배)",
-      "shop": "옥션",
-      "price": "11,490원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754182",
-      "published": "2026-12-05T00:03+09:00"
     }
   ]
 }
