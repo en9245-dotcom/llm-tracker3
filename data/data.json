@@ -1,8 +1,35 @@
 {
-  "updated": "2026-12-07T01:07+09:00",
+  "updated": "2026-12-07T02:06+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: HP 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-62b37c3405",
+      "source": "뽐뿌",
+      "title": "[네이버] 베지밀 A&B 48팩 등 모음전 (20,900원~ / 무배)",
+      "shop": "네이버",
+      "price": "20,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754496",
+      "published": "2026-12-07T02:00+09:00"
+    },
+    {
+      "id": "pp-3f7498471c",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 빙그레 엑설런트 오리지널 아이스크림 6개 (28,149원/무배)",
+      "shop": "오늘의집",
+      "price": "28,149원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754495",
+      "published": "2026-12-07T01:20+09:00"
+    },
     {
       "id": "pp-dc856b14c6",
       "source": "뽐뿌",
@@ -3280,28 +3307,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754182",
       "published": "2026-12-05T00:03+09:00"
-    },
-    {
-      "id": "pp-fa48c6085a",
-      "source": "뽐뿌",
-      "title": "[롯데온] 떡볶이 230g x 10팩 (13,820원/무료)",
-      "shop": "롯데온",
-      "price": "13,820원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754181",
-      "published": "2026-12-05T00:02+09:00"
-    },
-    {
-      "id": "pp-6e4a32750b",
-      "source": "뽐뿌",
-      "title": "[롯데온] 펩시 제로슈거 라임 OR 제로카페인 210ml 60캔 (22,870원/무료)",
-      "shop": "롯데온",
-      "price": "22,870원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754180",
-      "published": "2026-12-05T00:02+09:00"
     }
   ]
 }
