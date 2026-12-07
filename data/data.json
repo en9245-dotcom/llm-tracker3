@@ -1,8 +1,46 @@
 {
-  "updated": "2026-12-08T05:00+09:00",
+  "updated": "2026-12-08T08:01+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: HP 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-8336102846",
+      "source": "뽐뿌",
+      "title": "[우체국쇼핑]한돈 삼겹살1kg(14,800/무료)",
+      "shop": "우체국쇼핑",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754765",
+      "published": "2026-12-08T07:45+09:00"
+    },
+    {
+      "id": "pp-dcb0e73151",
+      "source": "뽐뿌",
+      "title": "[CJ온스타일] 스웰데이 건조기시트 드라이 섬유유연제 160매 (18,340원/무배)",
+      "shop": "CJ온스타일",
+      "price": "18,340원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754764",
+      "published": "2026-12-08T07:32+09:00"
+    },
+    {
+      "id": "pp-5eeb02d2c5",
+      "source": "뽐뿌",
+      "title": "[지마켓] 제주삼다수 500ml 40병 /생수전문배송 (유라벨/무라벨 랜덤출고)  15900원 무배",
+      "shop": "지마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754763",
+      "published": "2026-12-08T07:00+09:00"
+    },
     {
       "id": "pp-e0874197bf",
       "source": "뽐뿌",
@@ -3269,39 +3307,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754380",
       "published": "2026-12-06T12:46+09:00"
-    },
-    {
-      "id": "pp-afb339c06f",
-      "source": "뽐뿌",
-      "title": "[지마켓] 모다모다 프로볼륨 새치 샴푸 300g 2개+증정 (45,920원/무료)",
-      "shop": "지마켓",
-      "price": "45,920원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754379",
-      "published": "2026-12-06T12:44+09:00"
-    },
-    {
-      "id": "pp-692b9e5d75",
-      "source": "뽐뿌",
-      "title": "[네이버]벤토나이트 고양이모래 20kg 볼타입 파쇄타입 (11,510원/네멤무배)",
-      "shop": "네이버",
-      "price": "11,510원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754378",
-      "published": "2026-12-06T12:31+09:00"
-    },
-    {
-      "id": "pp-2441827192",
-      "source": "뽐뿌",
-      "title": "네이버[슈퍼적립/8+2개]이클립스 민트/플러스(페퍼민트5개/꿀레몬3개, 배비파 2개)외 7종 총10개",
-      "shop": "",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754377",
-      "published": "2026-12-06T12:28+09:00"
     }
   ]
 }
