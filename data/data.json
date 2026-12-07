@@ -1,13 +1,19 @@
 {
-  "updated": "2026-12-08T01:35+09:00",
+  "updated": "2026-12-08T02:34+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: 레노버 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-522f4feebc",
+      "source": "뽐뿌",
+      "title": "[카카오] 조선호텔 포기김치 8kg 최대혜택 56,014원 (64,900원/무료)",
+      "shop": "카카오",
+      "price": "64,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754760",
+      "published": "2026-12-08T02:30+09:00"
+    },
     {
       "id": "pp-5a20e34cac",
       "source": "뽐뿌",
@@ -3296,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754374",
       "published": "2026-12-06T12:18+09:00"
-    },
-    {
-      "id": "pp-261d54e115",
-      "source": "뽐뿌",
-      "title": "[롯데온] NEPA 남녀 경량 다운자켓 7M72082 7M82082 (69,360원/무료)",
-      "shop": "롯데온",
-      "price": "69,360원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754373",
-      "published": "2026-12-06T12:17+09:00"
     }
   ]
 }
