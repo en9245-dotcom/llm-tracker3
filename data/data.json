@@ -1,21 +1,19 @@
 {
-  "updated": "2026-12-08T03:32+09:00",
+  "updated": "2026-12-08T05:00+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: ASUS 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "뉴스: 레노버 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "뉴스: 기가바이트 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-e0874197bf",
+      "source": "뽐뿌",
+      "title": "[카카오] 한끼통살 단백질 더 빵빵 30팩 최대혜택 34,280원 (38,800원/무료)",
+      "shop": "카카오",
+      "price": "38,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754762",
+      "published": "2026-12-08T03:34+09:00"
+    },
     {
       "id": "pp-56f744234f",
       "source": "뽐뿌",
@@ -345,6 +343,17 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754728",
       "published": "2026-12-07T22:57+09:00"
+    },
+    {
+      "id": "gn-ff7bf6642f",
+      "source": "뉴스",
+      "title": "레노버 리전 9i RTX 5090 탑재 게이밍 노트북, B&H서 $6,199에 할인 판매 중",
+      "shop": "games.gg",
+      "price": "",
+      "category": "레노버 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYVJHc2ZzSzZzRXVRWS0xTV9yc3RiVlhINlhzb3N5MXNkZmF1UVUxT1hZQ244c0l4c0FoWHNURHVpTThncHlnanJaMDB6UWJQNDFUSjFtQ3pISlhDMkcyX19IUUJvajBBeGlsMWpFaUJiNjA5amFtOUYxWl84RWJXa1NBWk0zSG1Ldk93Z21mZnk1V0pwRmpZN3pMYVhzUDF6VWlkM3JGSm1SQmJmRW9mUmtXVFBFaWVtbEE4dFVVV0tXNFZpczlFMkNWaS1UU1lRNDg4MUxUajMtbWJSUjdEVnctSFg4bU5HVmRHcGlvUEJOeE9FQUR2NlI3aw?oc=5",
+      "published": "2026-12-07T22:31+09:00"
     },
     {
       "id": "pp-044e812c9f",
@@ -3293,28 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754377",
       "published": "2026-12-06T12:28+09:00"
-    },
-    {
-      "id": "pp-0485b99062",
-      "source": "뽐뿌",
-      "title": "[G마켓]레인OK 메탈그래핀 하이브리드 와이퍼 차량 1대분(16,290원/무배)",
-      "shop": "G마켓",
-      "price": "16,290원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754376",
-      "published": "2026-12-06T12:25+09:00"
-    },
-    {
-      "id": "pp-391088a04e",
-      "source": "뽐뿌",
-      "title": "[옥션] 스노우피크 2L 티타닉 커뮤터 다운 자켓 (193,900원/무료)",
-      "shop": "옥션",
-      "price": "193,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754375",
-      "published": "2026-12-06T12:22+09:00"
     }
   ]
 }
