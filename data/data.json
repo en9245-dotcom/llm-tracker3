@@ -1,8 +1,41 @@
 {
-  "updated": "2026-12-07T08:19+09:00",
+  "updated": "2026-12-07T09:03+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-f60c613cfb",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 매일두유 고단백+고단백 검은콩 190ml 총 48팩(26,469원/무배)",
+      "shop": "오늘의집",
+      "price": "26,469원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754503",
+      "published": "2026-12-07T08:29+09:00"
+    },
+    {
+      "id": "pp-2db06869fa",
+      "source": "뽐뿌",
+      "title": "[네이버] 꿀설기(기본,쑥,우유,호박,백설기) 낱개 포장 냉동 간식 떡, 10개 (5,400/4,000)",
+      "shop": "네이버",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754502",
+      "published": "2026-12-07T08:27+09:00"
+    },
+    {
+      "id": "pp-886510e811",
+      "source": "뽐뿌",
+      "title": "[네이버] 동원 케바삭 후라이드 치킨 250g 5개 고추마요 순살치킨 (17,910원/무료)",
+      "shop": "네이버",
+      "price": "17,910원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754501",
+      "published": "2026-12-07T08:23+09:00"
+    },
     {
       "id": "pp-0358c4aecd",
       "source": "뽐뿌",
@@ -3269,39 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754189",
       "published": "2026-12-05T00:16+09:00"
-    },
-    {
-      "id": "pp-726bd8de94",
-      "source": "뽐뿌",
-      "title": "[오늘의집] 위칙 소독 섬유유연제 1.5L+리필 1.7L 2개(18,519원/무료)",
-      "shop": "오늘의집",
-      "price": "18,519원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754188",
-      "published": "2026-12-05T00:15+09:00"
-    },
-    {
-      "id": "pp-be44d43cae",
-      "source": "뽐뿌",
-      "title": "[지마켓] 칭따오 논알콜릭 500ml 24캔 (30,780원/무료)",
-      "shop": "지마켓",
-      "price": "30,780원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754187",
-      "published": "2026-12-05T00:13+09:00"
-    },
-    {
-      "id": "pp-79a61f8a0a",
-      "source": "뽐뿌",
-      "title": "[지마켓] 추셰프 남원 추어탕 300g 10팩  (36,900원/무료)",
-      "shop": "지마켓",
-      "price": "36,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754186",
-      "published": "2026-12-05T00:10+09:00"
     }
   ]
 }
