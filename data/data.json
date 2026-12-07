@@ -1,13 +1,30 @@
 {
-  "updated": "2026-12-08T08:01+09:00",
+  "updated": "2026-12-08T08:57+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: HP 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-921ccded6d",
+      "source": "뽐뿌",
+      "title": "[롯데온] 스너글 건조기 드라이시트 40매입 x 2개 + 5매 랜덤향 증정 (9,500원/무료)",
+      "shop": "롯데온",
+      "price": "9,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754767",
+      "published": "2026-12-08T08:25+09:00"
+    },
+    {
+      "id": "pp-47f4ffa905",
+      "source": "뽐뿌",
+      "title": "[G마켓]  양반 들기름김 총 40p (10,900원/무료)",
+      "shop": "G마켓",
+      "price": "10,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754766",
+      "published": "2026-12-08T08:13+09:00"
+    },
     {
       "id": "pp-8336102846",
       "source": "뽐뿌",
@@ -3285,28 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754382",
       "published": "2026-12-06T13:03+09:00"
-    },
-    {
-      "id": "pp-300f4dcca4",
-      "source": "뽐뿌",
-      "title": "[지마켓]꽃삼겹 스페인500g 4팩(17800원/무료)",
-      "shop": "지마켓",
-      "price": "17800원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754381",
-      "published": "2026-12-06T12:56+09:00"
-    },
-    {
-      "id": "pp-993807447b",
-      "source": "뽐뿌",
-      "title": "[롯데온] 사미헌 한끼 갈비탕 700g 5팩 + 육수1팩증정 (36,620원/무료)",
-      "shop": "롯데온",
-      "price": "36,620원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754380",
-      "published": "2026-12-06T12:46+09:00"
     }
   ]
 }
