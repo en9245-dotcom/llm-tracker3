@@ -1,8 +1,112 @@
 {
-  "updated": "2026-12-07T20:43+09:00",
+  "updated": "2026-12-07T21:45+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: HP 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-c71a27e8a0",
+      "source": "뽐뿌",
+      "title": "[지마켓]스파클30병(11710원/무료)",
+      "shop": "지마켓",
+      "price": "11710원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754720",
+      "published": "2026-12-07T21:23+09:00"
+    },
+    {
+      "id": "pp-f6bd3a1128",
+      "source": "뽐뿌",
+      "title": "[네이버] 레티놀 저자극 주름,탄력크림 (12,900원/무료)",
+      "shop": "네이버",
+      "price": "12,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754719",
+      "published": "2026-12-07T21:08+09:00"
+    },
+    {
+      "id": "pp-951b12602a",
+      "source": "뽐뿌",
+      "title": "[11번가]찹쌀 감자빵/고구마빵 4+4 (17,600원/무료)",
+      "shop": "11번가",
+      "price": "17,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754718",
+      "published": "2026-12-07T21:06+09:00"
+    },
+    {
+      "id": "pp-6d20ae712a",
+      "source": "뽐뿌",
+      "title": "[네이버] 비나카페 아메리카노 15T 5박스 75개입 (8,900원/네멤무배)",
+      "shop": "네이버",
+      "price": "8,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754717",
+      "published": "2026-12-07T21:05+09:00"
+    },
+    {
+      "id": "pp-c8655a7e18",
+      "source": "뽐뿌",
+      "title": "[G마켓] 폴햄 사방스판 밴딩 청바지(17,600원/2장구매시무료배송)",
+      "shop": "G마켓",
+      "price": "17,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754716",
+      "published": "2026-12-07T21:02+09:00"
+    },
+    {
+      "id": "pp-f3dd2cb575",
+      "source": "뽐뿌",
+      "title": "[옥션] 프리미엄 멀티케어 비오틴 6개월분 180정  (12,900원/무배)",
+      "shop": "옥션",
+      "price": "12,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754715",
+      "published": "2026-12-07T21:00+09:00"
+    },
+    {
+      "id": "pp-dee67f5ae7",
+      "source": "뽐뿌",
+      "title": "[네이버] 서귀포 타이벡 조생대과 10kg (9,920원/무료)",
+      "shop": "네이버",
+      "price": "9,920원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754714",
+      "published": "2026-12-07T20:59+09:00"
+    },
+    {
+      "id": "pp-2e8e903e67",
+      "source": "뽐뿌",
+      "title": "[지마켓] 선진포크 한돈 뒷다리 불고기용 냉장 1kg (9,890원/무배)",
+      "shop": "지마켓",
+      "price": "9,890원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754713",
+      "published": "2026-12-07T20:55+09:00"
+    },
+    {
+      "id": "pp-a0b7f820d0",
+      "source": "뽐뿌",
+      "title": "[롯데온] 블랙야크 25FW 남여 경량 구스다운 후디 파르밧 다운 자켓 (93,130원/무료)",
+      "shop": "롯데온",
+      "price": "93,130원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754712",
+      "published": "2026-12-07T20:43+09:00"
+    },
     {
       "id": "pp-81f0745beb",
       "source": "뽐뿌",
@@ -3203,105 +3307,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754336",
       "published": "2026-12-06T01:05+09:00"
-    },
-    {
-      "id": "pp-a53f6ecdd5",
-      "source": "뽐뿌",
-      "title": "[토스쇼핑] 서울우유 고칼슘 검은콩 블랙9곡 두유, 190ml, 32개(14,210원/무배)",
-      "shop": "토스쇼핑",
-      "price": "14,210원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754335",
-      "published": "2026-12-06T01:03+09:00"
-    },
-    {
-      "id": "pp-77bf4fe2a1",
-      "source": "뽐뿌",
-      "title": "[옥션] 포스트 콘푸라이트 시리얼 600g 3개 +홀로그램 파우치 1개 (11,090원/무료)",
-      "shop": "옥션",
-      "price": "11,090원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754334",
-      "published": "2026-12-06T00:51+09:00"
-    },
-    {
-      "id": "pp-2841e7f5eb",
-      "source": "뽐뿌",
-      "title": "[토스] 후디스 무가당 플레인 그릭요거트 400g 3개 (9,900원/무배)",
-      "shop": "토스",
-      "price": "9,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754333",
-      "published": "2026-12-06T00:46+09:00"
-    },
-    {
-      "id": "pp-7e1333e3e0",
-      "source": "뽐뿌",
-      "title": "[G마켓] 1+1 오버핏 베어프린팅 라운드넥 맨투맨(15,750원/무료)",
-      "shop": "G마켓",
-      "price": "15,750원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754332",
-      "published": "2026-12-06T00:37+09:00"
-    },
-    {
-      "id": "pp-2a368b513d",
-      "source": "뽐뿌",
-      "title": "[지마켓] 통참깨 100% 참기름 350ml x 2개 (11,900원/무료)",
-      "shop": "지마켓",
-      "price": "11,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754331",
-      "published": "2026-12-06T00:36+09:00"
-    },
-    {
-      "id": "pp-5609d1f171",
-      "source": "뽐뿌",
-      "title": "[지마켓] 원팩 마라탕 보통맛 450g x 2팩 (13,990원/무료)",
-      "shop": "지마켓",
-      "price": "13,990원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754330",
-      "published": "2026-12-06T00:23+09:00"
-    },
-    {
-      "id": "pp-5ba5b42fb8",
-      "source": "뽐뿌",
-      "title": "[옥션] 식물성 멜라토닌 함유 멜라밸런스 4개월분 (18,900원/무료)",
-      "shop": "옥션",
-      "price": "18,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754329",
-      "published": "2026-12-06T00:16+09:00"
-    },
-    {
-      "id": "pp-1314729515",
-      "source": "뽐뿌",
-      "title": "[토스쇼핑]이클립스 과일팩 8입(12,720원/무배)",
-      "shop": "토스쇼핑",
-      "price": "12,720원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754328",
-      "published": "2026-12-06T00:15+09:00"
-    },
-    {
-      "id": "pp-1391df17be",
-      "source": "뽐뿌",
-      "title": "[G마켓] 8-in-1 멀티허브 노트북 거치대(29,900원/무료)",
-      "shop": "G마켓",
-      "price": "29,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754327",
-      "published": "2026-12-06T00:13+09:00"
     }
   ]
 }
