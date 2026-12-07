@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-08T02:34+09:00",
+  "updated": "2026-12-08T03:32+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: ASUS 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "뉴스: 레노버 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "뉴스: 기가바이트 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-56f744234f",
+      "source": "뽐뿌",
+      "title": "[네이버] 샤바스 데일리 거품폭탄 샤워타월 3P (2,760원/무료)",
+      "shop": "네이버",
+      "price": "2,760원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754761",
+      "published": "2026-12-08T02:41+09:00"
+    },
     {
       "id": "pp-522f4feebc",
       "source": "뽐뿌",
@@ -3291,17 +3315,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754375",
       "published": "2026-12-06T12:22+09:00"
-    },
-    {
-      "id": "pp-d7deb404e3",
-      "source": "뽐뿌",
-      "title": "[네이버] 갤럭시탭 S10 라이트 (495,880/새벽배송/무료)",
-      "shop": "네이버",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754374",
-      "published": "2026-12-06T12:18+09:00"
     }
   ]
 }
