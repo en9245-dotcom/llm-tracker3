@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-09T02:12+09:00",
+  "updated": "2026-12-09T03:07+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-176c2f3dda",
+      "source": "뽐뿌",
+      "title": "[헬로모바일] 알뜰요금제 7gb+5gb+1mbps 쌀먹요금제 (18,330원/무료)",
+      "shop": "헬로모바일",
+      "price": "18,330원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755057",
+      "published": "2026-12-09T02:23+09:00"
+    },
+    {
+      "id": "pp-163c564f98",
+      "source": "뽐뿌",
+      "title": "[스팀]Farmer Pug Dash (무료/ 무료)",
+      "shop": "스팀",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755056",
+      "published": "2026-12-09T02:19+09:00"
+    },
     {
       "id": "pp-88ae84dec0",
       "source": "뽐뿌",
@@ -3280,28 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754611",
       "published": "2026-12-07T15:36+09:00"
-    },
-    {
-      "id": "pp-7888bb7c48",
-      "source": "뽐뿌",
-      "title": "[GS샵] 보영만두 쫄면 4인분 + 군만두 1kg (28,900원/무료)",
-      "shop": "GS샵",
-      "price": "28,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754610",
-      "published": "2026-12-07T15:35+09:00"
-    },
-    {
-      "id": "pp-6688d5b3e4",
-      "source": "뽐뿌",
-      "title": "[카카오]로지텍 RS50 페달+휠+PS5슬림 에디션 세트 (1,756,000원/무료)",
-      "shop": "카카오",
-      "price": "1,756,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754606",
-      "published": "2026-12-07T15:08+09:00"
     }
   ]
 }
