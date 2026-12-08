@@ -1,8 +1,74 @@
 {
-  "updated": "2026-12-09T07:29+09:00",
+  "updated": "2026-12-09T08:31+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-7f774e8808",
+      "source": "뽐뿌",
+      "title": "[G마켓] 신라면10입 +안성탕면5입 +너구리5입 (13,570원/무료)",
+      "shop": "G마켓",
+      "price": "13,570원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755064",
+      "published": "2026-12-09T08:26+09:00"
+    },
+    {
+      "id": "pp-3402f7a9cc",
+      "source": "뽐뿌",
+      "title": "[지마켓] 신선하랑 국내산 한돈돼지등뼈 8kg (2kg x 4) (18,480원/무료)",
+      "shop": "지마켓",
+      "price": "18,480원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755063",
+      "published": "2026-12-09T08:11+09:00"
+    },
+    {
+      "id": "pp-ec31745817",
+      "source": "뽐뿌",
+      "title": "[G마켓] 제주 고당도 황금향 가정용 5kg (11,790원/무료)",
+      "shop": "G마켓",
+      "price": "11,790원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755062",
+      "published": "2026-12-09T08:09+09:00"
+    },
+    {
+      "id": "pp-119d106c35",
+      "source": "뽐뿌",
+      "title": "[남도장터] 26년 수확 무안 황토밭 꿀고구마 3kg (13,140원/무료)",
+      "shop": "남도장터",
+      "price": "13,140원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755061",
+      "published": "2026-12-09T08:07+09:00"
+    },
+    {
+      "id": "gn-9e1282cd37",
+      "source": "뉴스",
+      "title": "삼성물산 패션 에잇세컨즈, FW 슈퍼세일…최대 50% 할인",
+      "shop": "핀포인트뉴스",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKVzNPWWRiR2o2MWJFcExzQmpIZmxoeWVIUGsxdVlxNkhxX0x0QVZGS2hJYkE5NkN4YTJyVlNiLUphZzNYRmtGbzduY3NlWXVHOVl0WHVmVGJQdk95RTcyNkd3T0FINGlIMWdNbnI2VC1BQzTSAXdBVV95cUxOeUthYnZUMTc2aEdJNi1JV3Q5YmdkX2twWWNhclliVHB3SllzSllpZVBnTWVXUk5VTkhQQkplc25LQ0JJNGNZSDNWdUFYSVNRVnpGaGtPOXVZelBjdkRIOWo0VWRwZ0VPallzQnVIQ1RELWlWdnFzdw?oc=5",
+      "published": "2026-12-09T07:51+09:00"
+    },
+    {
+      "id": "pp-f9e1bb7ad9",
+      "source": "뽐뿌",
+      "title": "[컴퓨존] 롱코 포세린 세라믹 모션 다이닝 테이블 1400 (801,705원/무배)",
+      "shop": "컴퓨존",
+      "price": "801,705원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755060",
+      "published": "2026-12-09T07:45+09:00"
+    },
     {
       "id": "pp-f36e25bda0",
       "source": "뽐뿌",
@@ -3236,72 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754618",
       "published": "2026-12-07T16:18+09:00"
-    },
-    {
-      "id": "pp-009cf63028",
-      "source": "뽐뿌",
-      "title": "[롯데온] 다우니 실내건조 고농축 섬유유연제 1L x 6개 + 200ml 1개 증정 (30,990원/무료)",
-      "shop": "롯데온",
-      "price": "30,990원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754617",
-      "published": "2026-12-07T16:15+09:00"
-    },
-    {
-      "id": "pp-937842085a",
-      "source": "뽐뿌",
-      "title": "[롯데온] 해남 꿀고구마 베니하루카 3kg/5kg 사이즈별 (7,620원~/무료)",
-      "shop": "롯데온",
-      "price": "7,620원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754616",
-      "published": "2026-12-07T16:04+09:00"
-    },
-    {
-      "id": "pp-26411c7df9",
-      "source": "뽐뿌",
-      "title": "[롯데온] 국내산 반건조오징어 파지 1kg 내외 (15,260원/무료)",
-      "shop": "롯데온",
-      "price": "15,260원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754615",
-      "published": "2026-12-07T15:59+09:00"
-    },
-    {
-      "id": "pp-5bb33b9250",
-      "source": "뽐뿌",
-      "title": "[롯데온] 전국 플레이타임/챔피언/1250/블랙벨트 53개점 (10,440원~/무료)",
-      "shop": "롯데온",
-      "price": "10,440원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754614",
-      "published": "2026-12-07T15:59+09:00"
-    },
-    {
-      "id": "pp-52d81422bd",
-      "source": "뽐뿌",
-      "title": "[자사몰] 스페인산 듀록 삼겹살 500g (4,900원/4,000원)",
-      "shop": "자사몰",
-      "price": "4,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754613",
-      "published": "2026-12-07T15:57+09:00"
-    },
-    {
-      "id": "gn-cc10475e4d",
-      "source": "뉴스",
-      "title": "“이 가격에 4도어 냉장고를 판다고?”…中가전 가격 공세에 삼성·LG도 ‘안간힘’",
-      "shop": "매일경제",
-      "price": "",
-      "category": "삼성 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6N3h2QU93OW0yMWlyMFZSYWRPN0s3bnJ3bmticlhQNjE0TXVNTDRON21VeGZ3Q3ZiWXVKdXY3RUVyT0JTSlY4R09fNmlJMVFlODBUaA?oc=5",
-      "published": "2026-12-07T15:50+09:00"
     }
   ]
 }
