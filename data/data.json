@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-09T04:24+09:00",
+  "updated": "2026-12-09T05:27+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: LG 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
     {
       "id": "pp-dd5387518c",
