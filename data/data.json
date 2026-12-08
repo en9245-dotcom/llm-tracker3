@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-09T03:07+09:00",
+  "updated": "2026-12-09T04:24+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-dd5387518c",
+      "source": "뽐뿌",
+      "title": "[카카오] 순성 카시트 페스타 3종 최대혜택 168,655원 (195,000원~/무료)",
+      "shop": "카카오",
+      "price": "195,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755058",
+      "published": "2026-12-09T03:41+09:00"
+    },
     {
       "id": "pp-176c2f3dda",
       "source": "뽐뿌",
@@ -3291,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754612",
       "published": "2026-12-07T15:38+09:00"
-    },
-    {
-      "id": "pp-c4bef07a14",
-      "source": "뽐뿌",
-      "title": "[롯데온] 레오나르디 화이트 발사믹식초 콘디멘토 비앙코 250ml 2병 (27,690원/무료)",
-      "shop": "롯데온",
-      "price": "27,690원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754611",
-      "published": "2026-12-07T15:36+09:00"
     }
   ]
 }
