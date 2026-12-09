@@ -1,13 +1,46 @@
 {
-  "updated": "2026-12-10T02:16+09:00",
+  "updated": "2026-12-10T03:32+09:00",
   "note": "",
   "errors": [
     {
-      "source": "뉴스: 레노버 할인",
+      "source": "뉴스: 데스크탑 할인",
       "message": "HTTP Error 429: Too Many Requests"
     }
   ],
   "items": [
+    {
+      "id": "pp-43b2cca8a1",
+      "source": "뽐뿌",
+      "title": "[네이버] 메가커피 아메리카노 20%할인 (1,360원/무료)",
+      "shop": "네이버",
+      "price": "1,360원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755375",
+      "published": "2026-12-10T03:24+09:00"
+    },
+    {
+      "id": "pp-8f07f3c995",
+      "source": "뽐뿌",
+      "title": "[스팀] Call of Juarez: Gunslinger 재배포 (무료/무료)",
+      "shop": "스팀",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755374",
+      "published": "2026-12-10T03:00+09:00"
+    },
+    {
+      "id": "pp-496e42e262",
+      "source": "뽐뿌",
+      "title": "[플랜파트너스] U+망 125GB+5Mbps (7개월 4,900원)",
+      "shop": "플랜파트너스",
+      "price": "7개월 4,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755373",
+      "published": "2026-12-10T02:57+09:00"
+    },
     {
       "id": "pp-5b6b6f011f",
       "source": "뽐뿌",
@@ -3274,39 +3307,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754860",
       "published": "2026-12-08T13:43+09:00"
-    },
-    {
-      "id": "pp-e748110f4c",
-      "source": "뽐뿌",
-      "title": "[지마켓] 장모 극세사 리버서블 차렵이불 (24,770원/무료)",
-      "shop": "지마켓",
-      "price": "24,770원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754859",
-      "published": "2026-12-08T13:43+09:00"
-    },
-    {
-      "id": "pp-9af4658dd8",
-      "source": "뽐뿌",
-      "title": "[G마켓] 아디다스 스니커즈 VL 코트 (쿠폰 적용가 34,910원/무료)",
-      "shop": "G마켓",
-      "price": "쿠폰 적용가 34,910원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754858",
-      "published": "2026-12-08T13:38+09:00"
-    },
-    {
-      "id": "pp-b4c5e41755",
-      "source": "뽐뿌",
-      "title": "[롯데온] 스파오 메리노울 라운드넥 니트 (9,290원/무배)",
-      "shop": "롯데온",
-      "price": "9,290원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754857",
-      "published": "2026-12-08T13:30+09:00"
     }
   ]
 }
