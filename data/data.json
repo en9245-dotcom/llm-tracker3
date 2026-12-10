@@ -1,8 +1,41 @@
 {
-  "updated": "2026-12-11T02:32+09:00",
+  "updated": "2026-12-11T06:52+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-7bd3b55881",
+      "source": "뽐뿌",
+      "title": "[남도장터] 삼대 새청무쌀 10kg (쿠폰 적용시 27,840원/무료배송) 외",
+      "shop": "남도장터",
+      "price": "쿠폰 적용시 27,840원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755676",
+      "published": "2026-12-11T06:21+09:00"
+    },
+    {
+      "id": "pp-af3f1733e3",
+      "source": "뽐뿌",
+      "title": "[토스] 깜짝쿠폰 대상자 깨끗한나라 순수 프리미엄 명가, 3겹, 30m, 30롤 (7,980원/무료)",
+      "shop": "토스",
+      "price": "7,980원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755675",
+      "published": "2026-12-11T06:19+09:00"
+    },
+    {
+      "id": "gn-e214d24f7a",
+      "source": "뉴스",
+      "title": "통신비 낮추겠다더니…장기고객 할인 혜택 뒷걸음",
+      "shop": "IT조선",
+      "price": "",
+      "category": "LG 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FMWFtWEJwcjNWejBsOVpVMmUyNlNhbllGeEVDVHBueHkxcUxuZmpBQXBLU18zVWxuZzFQeEhINVBabVFkMEVMblVmZDNfS09YLUhmLUZzSXlTVXhnYmVpMW1BTWtxbGctOWlCMkRhbEfSAXRBVV95cUxOYVRNMmlkMmdmVnVsdW82Q1FCekV5VzdhUTRIejM4MDk4ZkpqOHNPTFd0QndJQWZwYXBXZENTdVhFWkQ3dGQtSXBIaHlialUzcUtpaTlid0owSDJnX25ZdzR0aVJRY0V5aXhtR1daVjRjSXVvYw?oc=5",
+      "published": "2026-12-11T06:00+09:00"
+    },
     {
       "id": "pp-581bee3d7c",
       "source": "뽐뿌",
@@ -3269,39 +3302,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoRGMwWkxJYk1LZERaMGdVR0Z0TW5SNk9pZXVMSDNMOFNnblV5VEIydnUxLUpZQjJGVWNXNVlqOVBNTkZJMlpKWDRZZ2g2S09UelFwdUhfYndoZXo2YVBITXdWYi0tLXhrRU5ZaXJn0gFyQVVfeXFMT0lGSHFqVW1JTDVpbGZzelU3NkpuV2VaMmNLWU5wZlBWM0RGTE13VHM4LVJsSG1ONlpQb1BBNnZJSmlSd0pfZXNacHFtT21PT2lielRPa3ZuekRhMEJMMXBxeWZfQlZFOEFTYWtlNlExNlRB?oc=5",
       "published": "2026-12-09T08:31+09:00"
-    },
-    {
-      "id": "pp-7f774e8808",
-      "source": "뽐뿌",
-      "title": "[G마켓] 신라면10입 +안성탕면5입 +너구리5입 (13,570원/무료)",
-      "shop": "G마켓",
-      "price": "13,570원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755064",
-      "published": "2026-12-09T08:26+09:00"
-    },
-    {
-      "id": "pp-3402f7a9cc",
-      "source": "뽐뿌",
-      "title": "[지마켓] 신선하랑 국내산 한돈돼지등뼈 8kg (2kg x 4) (18,480원/무료)",
-      "shop": "지마켓",
-      "price": "18,480원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755063",
-      "published": "2026-12-09T08:11+09:00"
-    },
-    {
-      "id": "pp-ec31745817",
-      "source": "뽐뿌",
-      "title": "[G마켓] 제주 고당도 황금향 가정용 5kg (11,790원/무료)",
-      "shop": "G마켓",
-      "price": "11,790원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755062",
-      "published": "2026-12-09T08:09+09:00"
     }
   ]
 }
