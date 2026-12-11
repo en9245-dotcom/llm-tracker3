@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-11T21:25+09:00",
+  "updated": "2026-12-11T23:18+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
     {
       "id": "pp-cb30cda4f7",
@@ -167,6 +172,17 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755896",
       "published": "2026-12-11T20:22+09:00"
+    },
+    {
+      "id": "gn-4dc9fe927a",
+      "source": "뉴스",
+      "title": "LG유플러스, 'PLUS WEEK' 운영…제휴 혜택 53개 제공",
+      "shop": "금융계",
+      "price": "",
+      "category": "LG 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92TlBXck1fRThXWl9XSkNsZjZZRzVFRkYwb1Q4SEtvVVlRY3NZdDU2UHk1Vy0tUDc2NTRqbGc2a1dyUGtmX0prbFJraW1HalNSLV9nNjUybTFDd2FYamJRS3ByWVpXY0tIMldN0gFrQVVfeXFMT3ZOUFdyTV9FOFdaX1dKQ2xmNllHNUVGRjBvVDhIS29VWVFjc1l0NTZQeTVXLS1QNzY1NGpsZzZrV3JQa2ZfSmtsUmtpbUdqU1ItX2c2NTJtMUN3YVhqYlFLcHJZWldjS0gyV00?oc=5",
+      "published": "2026-12-11T20:19+09:00"
     },
     {
       "id": "pp-8170ca9b82",
@@ -598,6 +614,17 @@
       "published": "2026-12-11T15:52+09:00"
     },
     {
+      "id": "gn-ec3bca8260",
+      "source": "뉴스",
+      "title": "LG U+, 연말 멤버십 혜택 주 단위로 늘린 ‘PLUS WEEK’ 운영",
+      "shop": "굿데일리",
+      "price": "",
+      "category": "LG 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4Uk13d1VTOU0wV3h6bjBsWGg2TWhrczhzY2s3QTlqcHJjNXJaaTNCOTZERktfOVdlVDJzYXFXazBLMFkyeWFNMGR2V0l5WW8wUXRCUkJwOWZQand1TDgwNFVzT1h3RVBQNnhVbmsxRWlBSnlt?oc=5",
+      "published": "2026-12-11T15:49+09:00"
+    },
+    {
       "id": "pp-d8a5788a07",
       "source": "뽐뿌",
       "title": "[옥션] 네파 약기모 공용 그린마인드 에센셜 맨투맨 (30,690원/무료)",
@@ -939,14 +966,14 @@
       "published": "2026-12-11T11:58+09:00"
     },
     {
-      "id": "gn-19e73f87bc",
+      "id": "gn-64fc64e620",
       "source": "뉴스",
       "title": "LG유플러스, 12월 ‘플러스 위크’ 운영...스타벅스·배민 등 할인",
       "shop": "빅데이터뉴스",
       "price": "",
       "category": "LG 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnBpQlp5b3diMUxDa0F1cUN3ZkdlXzlqX0lkUjEyc3BrcGx1NFk4ZkFiNTBfQkNPeGs0SmJHekZwWk83UElDMjhIMGFna3EtbFF1TzhmRXM1U295c2N1Mk5DcThlNnVRNUdSLUZ5TEE1dG42MUlfdzhSY0duSzBSSVRFZXN0OExq?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yTXh3RVZyLUpsenRVc3pSY1pmOElYYlVMTHY0UlhnWGVCdzJmdVp0cXVjYzdPbFI0aWJRallFb1c2bGVRLXpHYjFkeFgwVUJhMkhJcmpRR214akMweGtxREtjVF9tZFFXRkVFZzRJQkIxWC1IUkIxOTZvNUs?oc=5",
       "published": "2026-12-11T11:53+09:00"
     },
     {
@@ -3280,28 +3307,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755352",
       "published": "2026-12-10T00:10+09:00"
-    },
-    {
-      "id": "pp-f7900c44ad",
-      "source": "뽐뿌",
-      "title": "[네이버] 통영 제철 비단 홍 가리비 1kg 4개 (9,000원/네멤무배)",
-      "shop": "네이버",
-      "price": "9,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755342",
-      "published": "2026-12-09T22:59+09:00"
-    },
-    {
-      "id": "pp-f5fb09f975",
-      "source": "뽐뿌",
-      "title": "[롯데온] 쫀득 삼겹살 1kg(500gx2팩) (11,910/무료)",
-      "shop": "롯데온",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755341",
-      "published": "2026-12-09T22:51+09:00"
     }
   ]
 }
