@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-12T05:10+09:00",
+  "updated": "2026-12-12T06:27+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-1122503b67",
+      "source": "뽐뿌",
+      "title": "[CJ온] 프레쉬 에어 케어 탈취 고체방향제 350g대용량 (3,000원/무배)",
+      "shop": "CJ온",
+      "price": "3,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755944",
+      "published": "2026-12-12T06:20+09:00"
+    },
     {
       "id": "pp-06f99fa1d5",
       "source": "뽐뿌",
@@ -3291,17 +3302,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTW93VzgxQUlVcDQteGhkZEdHZDM3M0pUQlU5Zkt0RUlwbnNKbHdmeHlhUEMwdFJ5dzZYNHJYTzg1QkFXczFyc1BrZXZxLU1MbjRpSHFGU0NNLTRpeWt5WHJzanNsXzlWQlVRcTlXX2l1SnpKYUVfS1NqWFBnU1hRd2ZpQWFMd253Ri1pQWVWVQ?oc=5",
       "published": "2026-12-10T05:17+09:00"
-    },
-    {
-      "id": "pp-43b2cca8a1",
-      "source": "뽐뿌",
-      "title": "[네이버] 메가커피 아메리카노 20%할인 (1,360원/무료)",
-      "shop": "네이버",
-      "price": "1,360원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755375",
-      "published": "2026-12-10T03:24+09:00"
     }
   ]
 }
