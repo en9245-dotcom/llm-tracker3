@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-12T07:39+09:00",
+  "updated": "2026-12-12T08:48+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-2e6191a541",
+      "source": "뽐뿌",
+      "title": "[G마켓] 레고테크닉 42154 2022포드 gt. 110340원 무배",
+      "shop": "G마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755946",
+      "published": "2026-12-12T08:04+09:00"
+    },
+    {
+      "id": "pp-adcedb6c96",
+      "source": "뽐뿌",
+      "title": "[롯데온] 한라봉 4.5kg 랜덤과 (14,960/무료)",
+      "shop": "롯데온",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755945",
+      "published": "2026-12-12T08:01+09:00"
+    },
     {
       "id": "pp-1122503b67",
       "source": "뽐뿌",
@@ -158,17 +180,6 @@
       "published": "2026-12-12T00:12+09:00"
     },
     {
-      "id": "pp-c10d647594",
-      "source": "뽐뿌",
-      "title": "[지마켓] 앤드지 베이직 반폴라 목티 (33,320원/무료)",
-      "shop": "지마켓",
-      "price": "33,320원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755930",
-      "published": "2026-12-12T00:10+09:00"
-    },
-    {
       "id": "pp-30ccf5e2dd",
       "source": "뽐뿌",
       "title": "[G마켓] 한돈 등심 카레용 500g+500g (11,220원/무료배송)",
@@ -177,6 +188,17 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755929",
+      "published": "2026-12-12T00:10+09:00"
+    },
+    {
+      "id": "pp-c10d647594",
+      "source": "뽐뿌",
+      "title": "[지마켓] 앤드지 베이직 반폴라 목티 (33,320원/무료)",
+      "shop": "지마켓",
+      "price": "33,320원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755930",
       "published": "2026-12-12T00:10+09:00"
     },
     {
@@ -1214,14 +1236,14 @@
       "published": "2026-12-11T11:58+09:00"
     },
     {
-      "id": "gn-19e73f87bc",
+      "id": "gn-64fc64e620",
       "source": "뉴스",
       "title": "LG유플러스, 12월 ‘플러스 위크’ 운영...스타벅스·배민 등 할인",
       "shop": "빅데이터뉴스",
       "price": "",
       "category": "LG 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnBpQlp5b3diMUxDa0F1cUN3ZkdlXzlqX0lkUjEyc3BrcGx1NFk4ZkFiNTBfQkNPeGs0SmJHekZwWk83UElDMjhIMGFna3EtbFF1TzhmRXM1U295c2N1Mk5DcThlNnVRNUdSLUZ5TEE1dG42MUlfdzhSY0duSzBSSVRFZXN0OExq?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yTXh3RVZyLUpsenRVc3pSY1pmOElYYlVMTHY0UlhnWGVCdzJmdVp0cXVjYzdPbFI0aWJRallFb1c2bGVRLXpHYjFkeFgwVUJhMkhJcmpRR214akMweGtxREtjVF9tZFFXRkVFZzRJQkIxWC1IUkIxOTZvNUs?oc=5",
       "published": "2026-12-11T11:53+09:00"
     },
     {
@@ -3280,28 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755378",
       "published": "2026-12-10T08:38+09:00"
-    },
-    {
-      "id": "pp-38d86fc8e8",
-      "source": "뽐뿌",
-      "title": "[오늘의집] 기능성 방수매트리스커버/패드/이불 등 침구 모음전 (6,120원~/무료)",
-      "shop": "오늘의집",
-      "price": "6,120원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755377",
-      "published": "2026-12-10T08:20+09:00"
-    },
-    {
-      "id": "pp-e4dbb44b2b",
-      "source": "뽐뿌",
-      "title": "[두타온] 역대급 초특가 26년산 영호진미 햅쌀 10kg 22,680원 (무배)",
-      "shop": "두타온",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755376",
-      "published": "2026-12-10T07:11+09:00"
     }
   ]
 }
