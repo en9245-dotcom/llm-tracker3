@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-13T01:47+09:00",
+  "updated": "2026-12-13T02:45+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-fdbb30e51c",
+      "source": "뽐뿌",
+      "title": "[롯데백화점] 하이드로겐 백패킹 트레킹 하이킹 배낭 엘리먼트35 (60,100원 / 무료)",
+      "shop": "롯데백화점",
+      "price": "60,100원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756084",
+      "published": "2026-12-13T02:32+09:00"
+    },
+    {
+      "id": "pp-6dd95ad85a",
+      "source": "뽐뿌",
+      "title": "[지마켓] 갤럭시 아이폰 2장 슬라이드 카드수납 투명케이스 1+1 (7,400원/무료)",
+      "shop": "지마켓",
+      "price": "7,400원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756083",
+      "published": "2026-12-13T02:27+09:00"
+    },
     {
       "id": "pp-e2af2c758f",
       "source": "뽐뿌",
@@ -3280,28 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755654",
       "published": "2026-12-11T00:14+09:00"
-    },
-    {
-      "id": "pp-e346274c94",
-      "source": "뽐뿌",
-      "title": "[지마켓] 농협안심한우 진한국물 황제보신세트 6kg (23,900원/무료)",
-      "shop": "지마켓",
-      "price": "23,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755653",
-      "published": "2026-12-11T00:13+09:00"
-    },
-    {
-      "id": "pp-185b24c37e",
-      "source": "뽐뿌",
-      "title": "[지마켓] 크리넥스 수프림소프트 와이드 30m 24롤 2팩(31,300원/무료)",
-      "shop": "지마켓",
-      "price": "31,300원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755639",
-      "published": "2026-12-10T22:59+09:00"
     }
   ]
 }
