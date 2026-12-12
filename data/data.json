@@ -1,8 +1,41 @@
 {
-  "updated": "2026-12-13T06:00+09:00",
+  "updated": "2026-12-13T08:18+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-5ae21f2ea6",
+      "source": "뽐뿌",
+      "title": "[오늘의 집] 써지오 개별스위치 3구 멀티탭 1m (6,760원/무료)",
+      "shop": "오늘의 집",
+      "price": "6,760원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756089",
+      "published": "2026-12-13T08:09+09:00"
+    },
+    {
+      "id": "pp-98557c1479",
+      "source": "뽐뿌",
+      "title": "[G마켓] 제주 고당도 효돈감귤 10kg (8,860원/무료배송)",
+      "shop": "G마켓",
+      "price": "8,860원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756088",
+      "published": "2026-12-13T08:06+09:00"
+    },
+    {
+      "id": "pp-8723733d18",
+      "source": "뽐뿌",
+      "title": "(트립닷컴) 부산-하네다 1224-0105 (188,900원/무료)",
+      "shop": "",
+      "price": "188,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756087",
+      "published": "2026-12-13T07:59+09:00"
+    },
     {
       "id": "pp-bad58386cf",
       "source": "뽐뿌",
@@ -3269,39 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755660",
       "published": "2026-12-11T00:26+09:00"
-    },
-    {
-      "id": "pp-0c4ea206ae",
-      "source": "뽐뿌",
-      "title": "[지마켓] 하이랩 3단 접이식 토퍼 6cm 미니싱글 (45,900원/무료)",
-      "shop": "지마켓",
-      "price": "45,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755659",
-      "published": "2026-12-11T00:25+09:00"
-    },
-    {
-      "id": "pp-68a9cb846a",
-      "source": "뽐뿌",
-      "title": "[지마켓] 모나리자 미용티슈 300매 6입 2개 총12개 (17,030원/무료)",
-      "shop": "지마켓",
-      "price": "17,030원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755658",
-      "published": "2026-12-11T00:19+09:00"
-    },
-    {
-      "id": "pp-ee5eea7825",
-      "source": "뽐뿌",
-      "title": "[토스] 우삼겹 500gx2팩 (15,900원/무료)",
-      "shop": "토스",
-      "price": "15,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755657",
-      "published": "2026-12-11T00:18+09:00"
     }
   ]
 }
