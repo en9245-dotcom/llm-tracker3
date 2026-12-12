@@ -1,13 +1,63 @@
 {
-  "updated": "2026-12-12T14:32+09:00",
+  "updated": "2026-12-12T15:55+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: HP 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-449b629fa8",
+      "source": "뽐뿌",
+      "title": "[유심사] 해외여행 이심 (300원/무료)",
+      "shop": "유심사",
+      "price": "300원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756008",
+      "published": "2026-12-12T15:46+09:00"
+    },
+    {
+      "id": "pp-bf0596ba05",
+      "source": "뽐뿌",
+      "title": "[11번가] 리뉴 후레쉬 렌즈세척액 500ml 3개 + 사은품 (14,430원/무료)",
+      "shop": "11번가",
+      "price": "14,430원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756007",
+      "published": "2026-12-12T15:32+09:00"
+    },
+    {
+      "id": "pp-1eb5f7f972",
+      "source": "뽐뿌",
+      "title": "[롯데온] 낫소 패딩 슬리퍼 (11,100원/무배)",
+      "shop": "롯데온",
+      "price": "11,100원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756006",
+      "published": "2026-12-12T15:01+09:00"
+    },
+    {
+      "id": "pp-04f48fabe4",
+      "source": "뽐뿌",
+      "title": "[네이버] 마이티펫 벤토나이트 고양이모래 20kg (10,900원/네멤무배)",
+      "shop": "네이버",
+      "price": "10,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756005",
+      "published": "2026-12-12T14:57+09:00"
+    },
+    {
+      "id": "pp-f265a9c2f5",
+      "source": "뽐뿌",
+      "title": "[11번가] 호풍미 호박고구마 5kg 특상 (11,700원/무료)",
+      "shop": "11번가",
+      "price": "11,700원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756004",
+      "published": "2026-12-12T14:31+09:00"
+    },
     {
       "id": "pp-c9f5c3683d",
       "source": "뽐뿌",
@@ -1703,14 +1753,14 @@
       "published": "2026-12-11T11:58+09:00"
     },
     {
-      "id": "gn-64fc64e620",
+      "id": "gn-19e73f87bc",
       "source": "뉴스",
       "title": "LG유플러스, 12월 ‘플러스 위크’ 운영...스타벅스·배민 등 할인",
       "shop": "빅데이터뉴스",
       "price": "",
       "category": "LG 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yTXh3RVZyLUpsenRVc3pSY1pmOElYYlVMTHY0UlhnWGVCdzJmdVp0cXVjYzdPbFI0aWJRallFb1c2bGVRLXpHYjFkeFgwVUJhMkhJcmpRR214akMweGtxREtjVF9tZFFXRkVFZzRJQkIxWC1IUkIxOTZvNUs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnBpQlp5b3diMUxDa0F1cUN3ZkdlXzlqX0lkUjEyc3BrcGx1NFk4ZkFiNTBfQkNPeGs0SmJHekZwWk83UElDMjhIMGFna3EtbFF1TzhmRXM1U295c2N1Mk5DcThlNnVRNUdSLUZ5TEE1dG42MUlfdzhSY0duSzBSSVRFZXN0OExq?oc=5",
       "published": "2026-12-11T11:53+09:00"
     },
     {
@@ -1934,14 +1984,14 @@
       "published": "2026-12-11T10:23+09:00"
     },
     {
-      "id": "gn-6d9e6fb0e5",
+      "id": "gn-8ab2ceac18",
       "source": "뉴스",
       "title": "연말 모임·쇼핑 부담 덜어준다...LG유플러스, 닷새간 멤버십 할인 혜택",
       "shop": "소비자경제",
       "price": "",
       "category": "LG 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzeTl1cjhhRmNOMmVMSkRnUDNGZkhlOHpZT3MtQml4QzBEcWtYdWZZT0JReEdNV19WOHdjZjRJdGJ2V2tqc24xT1hKdmlGMTM5YXlCSXE1VzFod3l6MjAxRjhZSnVhclgxckE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nMFRNU3JLdjlLdF9pc3FnYjVrVmU0bUI0YkE0aFg0cENibi1YYTQyTHRQNXhWSzQyQ1FBdmJKeUp4VGVmalVmejdaYmZIcjhZQ0RLaWxpQTNDZktWQWZtQ2JwaGk2SjFsUEJB?oc=5",
       "published": "2026-12-11T10:23+09:00"
     },
     {
@@ -3252,61 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755500",
       "published": "2026-12-10T15:04+09:00"
-    },
-    {
-      "id": "pp-6bb5379d06",
-      "source": "뽐뿌",
-      "title": "[G마켓] 항아리반찬 낙지젓 1kg (16,100원/무배)",
-      "shop": "G마켓",
-      "price": "16,100원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755499",
-      "published": "2026-12-10T14:59+09:00"
-    },
-    {
-      "id": "pp-113387fb3c",
-      "source": "뽐뿌",
-      "title": "[네이버] 국내산 호풍미/베니하루카 한입 고구마 10kg (13,900원 / 무료배송)",
-      "shop": "네이버",
-      "price": "13,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755498",
-      "published": "2026-12-10T14:55+09:00"
-    },
-    {
-      "id": "pp-501af2c120",
-      "source": "뽐뿌",
-      "title": "[남도장터] 왕특대 국내산 고등어 1kg 5팩 (팩당 180g이상) (10,140원/무료)",
-      "shop": "남도장터",
-      "price": "10,140원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755497",
-      "published": "2026-12-10T14:51+09:00"
-    },
-    {
-      "id": "pp-0cfbf3fd25",
-      "source": "뽐뿌",
-      "title": "[무신사] PS5 포털 플레이어 미드나이트 블랙 (343,000원/무료)",
-      "shop": "무신사",
-      "price": "343,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755496",
-      "published": "2026-12-10T14:51+09:00"
-    },
-    {
-      "id": "pp-d0c788fae0",
-      "source": "뽐뿌",
-      "title": "안성마춤농협 생산 특등급 경기미 쌀 20% 할인(29,800원~/무료)",
-      "shop": "",
-      "price": "29,800원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755495",
-      "published": "2026-12-10T14:51+09:00"
     }
   ]
 }
