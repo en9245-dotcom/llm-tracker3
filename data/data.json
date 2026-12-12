@@ -1,8 +1,118 @@
 {
-  "updated": "2026-12-12T11:36+09:00",
+  "updated": "2026-12-12T13:06+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-f55c5e9fad",
+      "source": "뽐뿌",
+      "title": "[네이버] 롯데시네마 어벤져스 둠스데이 2D 전용 관람권 (네멤 9,290원/무료)",
+      "shop": "네이버",
+      "price": "네멤 9,290원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755992",
+      "published": "2026-12-12T12:35+09:00"
+    },
+    {
+      "id": "pp-d7495fccca",
+      "source": "뽐뿌",
+      "title": "[네이버] 오토모 슈퍼 소닉붐 스테이션 청소기 AVC-CL25KR (198,000원 / 무료배송)",
+      "shop": "네이버",
+      "price": "198,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755991",
+      "published": "2026-12-12T12:11+09:00"
+    },
+    {
+      "id": "pp-0a9478ba62",
+      "source": "뽐뿌",
+      "title": "[G마켓] 할리스 시그니처 페트 커피 골라담기 1+1 (23,940원/무료)",
+      "shop": "G마켓",
+      "price": "23,940원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755990",
+      "published": "2026-12-12T12:01+09:00"
+    },
+    {
+      "id": "pp-2d016a1010",
+      "source": "뽐뿌",
+      "title": "[지마켓] 하리보 드럼통 젤리 6종 골라담기+증정 (13,790원 / 무료배송)",
+      "shop": "지마켓",
+      "price": "13,790원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755989",
+      "published": "2026-12-12T12:00+09:00"
+    },
+    {
+      "id": "pp-cb42f1fff8",
+      "source": "뽐뿌",
+      "title": "로지텍코리아 공식 G560 LIGHTSYNC 2.1채널 PC스피커(88,000/무배)",
+      "shop": "",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755988",
+      "published": "2026-12-12T11:57+09:00"
+    },
+    {
+      "id": "pp-35163af115",
+      "source": "뽐뿌",
+      "title": "[29CM] 블랙야크 공용 클라이밍 스톤마스터 라이트 다운자켓 (카카오194,000원/무료)",
+      "shop": "29CM",
+      "price": "카카오194,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755987",
+      "published": "2026-12-12T11:56+09:00"
+    },
+    {
+      "id": "pp-f5c614450b",
+      "source": "뽐뿌",
+      "title": "[떠리몰] 밀크아트 대용량 플레인요거트 1 x  2개 (10,620원/무료)",
+      "shop": "떠리몰",
+      "price": "10,620원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755986",
+      "published": "2026-12-12T11:54+09:00"
+    },
+    {
+      "id": "pp-d96b7152e4",
+      "source": "뽐뿌",
+      "title": "[토스] 산파트리지오 유기농 엑스트라버진 올리브오일 500ml 2병 (15,830원/무료)",
+      "shop": "토스",
+      "price": "15,830원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755985",
+      "published": "2026-12-12T11:52+09:00"
+    },
+    {
+      "id": "pp-5263da57eb",
+      "source": "뽐뿌",
+      "title": "[W컨셉] 리드볼트 오딧 플랩 캐리어 20인치 (281,600원/무료배송)",
+      "shop": "W컨셉",
+      "price": "281,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755984",
+      "published": "2026-12-12T11:47+09:00"
+    },
+    {
+      "id": "pp-ec15c9b6ed",
+      "source": "뽐뿌",
+      "title": "[네이버] 스칸디나 세탁바구니 18L (1,280원/무배)",
+      "shop": "네이버",
+      "price": "1,280원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755983",
+      "published": "2026-12-12T11:40+09:00"
+    },
     {
       "id": "pp-7dc28fb9bc",
       "source": "뽐뿌",
@@ -1467,14 +1577,14 @@
       "published": "2026-12-11T11:58+09:00"
     },
     {
-      "id": "gn-19e73f87bc",
+      "id": "gn-64fc64e620",
       "source": "뉴스",
       "title": "LG유플러스, 12월 ‘플러스 위크’ 운영...스타벅스·배민 등 할인",
       "shop": "빅데이터뉴스",
       "price": "",
       "category": "LG 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnBpQlp5b3diMUxDa0F1cUN3ZkdlXzlqX0lkUjEyc3BrcGx1NFk4ZkFiNTBfQkNPeGs0SmJHekZwWk83UElDMjhIMGFna3EtbFF1TzhmRXM1U295c2N1Mk5DcThlNnVRNUdSLUZ5TEE1dG42MUlfdzhSY0duSzBSSVRFZXN0OExq?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yTXh3RVZyLUpsenRVc3pSY1pmOElYYlVMTHY0UlhnWGVCdzJmdVp0cXVjYzdPbFI0aWJRallFb1c2bGVRLXpHYjFkeFgwVUJhMkhJcmpRR214akMweGtxREtjVF9tZFFXRkVFZzRJQkIxWC1IUkIxOTZvNUs?oc=5",
       "published": "2026-12-11T11:53+09:00"
     },
     {
@@ -1698,14 +1808,14 @@
       "published": "2026-12-11T10:23+09:00"
     },
     {
-      "id": "gn-8ab2ceac18",
+      "id": "gn-6d9e6fb0e5",
       "source": "뉴스",
       "title": "연말 모임·쇼핑 부담 덜어준다...LG유플러스, 닷새간 멤버십 할인 혜택",
       "shop": "소비자경제",
       "price": "",
       "category": "LG 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nMFRNU3JLdjlLdF9pc3FnYjVrVmU0bUI0YkE0aFg0cENibi1YYTQyTHRQNXhWSzQyQ1FBdmJKeUp4VGVmalVmejdaYmZIcjhZQ0RLaWxpQTNDZktWQWZtQ2JwaGk2SjFsUEJB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzeTl1cjhhRmNOMmVMSkRnUDNGZkhlOHpZT3MtQml4QzBEcWtYdWZZT0JReEdNV19WOHdjZjRJdGJ2V2tqc24xT1hKdmlGMTM5YXlCSXE1VzFod3l6MjAxRjhZSnVhclgxckE?oc=5",
       "published": "2026-12-11T10:23+09:00"
     },
     {
@@ -3192,116 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755464",
       "published": "2026-12-10T12:58+09:00"
-    },
-    {
-      "id": "pp-0ce850be21",
-      "source": "뽐뿌",
-      "title": "[롯데온] 고당도 프리미엄 산지직송 감귤 3kg/5kg/10kg (9,090원/무배)",
-      "shop": "롯데온",
-      "price": "9,090원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755463",
-      "published": "2026-12-10T12:57+09:00"
-    },
-    {
-      "id": "pp-deb8db8774",
-      "source": "뽐뿌",
-      "title": "[롯데온] 정품 엔비사과 3kg/5kg (32,780원/무배)",
-      "shop": "롯데온",
-      "price": "32,780원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755462",
-      "published": "2026-12-10T12:55+09:00"
-    },
-    {
-      "id": "gn-fc52a8c78d",
-      "source": "뉴스",
-      "title": "MSI, 연말 특집 G라이브 통해 PC 특가 할인",
-      "shop": "아이러브PC방",
-      "price": "",
-      "category": "데스크탑 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VemFubDljSnJWeXkwVEpTUGJuTEw2bmNKVXJqWTVpcEdSVW5YSmRHWjVFeDZJbldLQ2xpZjFKSzQ1T3VJZ0JoTk5FOWQwRWZWTnpBZEpoLVRNVm1qNTM4ODZ4bl9ROWdnSzZYU2xKcw?oc=5",
-      "published": "2026-12-10T12:52+09:00"
-    },
-    {
-      "id": "pp-c2d073a7f3",
-      "source": "뽐뿌",
-      "title": "[롯데온] 풀무원 샘물 생수 2L X 12병 (4,990원/무배)",
-      "shop": "롯데온",
-      "price": "4,990원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755461",
-      "published": "2026-12-10T12:52+09:00"
-    },
-    {
-      "id": "pp-84ea4ca795",
-      "source": "뽐뿌",
-      "title": "[크림] 레노버 Tab Plus 12.1 (Studio) 8/128 with Clear Case (359,000원/무료)",
-      "shop": "크림",
-      "price": "359,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755460",
-      "published": "2026-12-10T12:46+09:00"
-    },
-    {
-      "id": "gn-99b28e051f",
-      "source": "뉴스",
-      "title": "제이씨현, 기가바이트 메인보드·V-COLOR 메모리 ‘시너지 특가’ 이벤트",
-      "shop": "아이러브PC방",
-      "price": "",
-      "category": "기가바이트 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sdUJSeEpYdU1xTTNfTzVIQUZPRl9aQ3o3Q21uTUoyaVA4VUhBcDlVTVpRajhVd1ZZTUYyTUlxbmgzQjAwYUh3VWRudk85MnlKQW44OWNROVQ3bnFuRlN1b2drcURzMTZpOHVrc2Q5WQ?oc=5",
-      "published": "2026-12-10T12:42+09:00"
-    },
-    {
-      "id": "pp-a4ba0b9499",
-      "source": "뽐뿌",
-      "title": "[카카오톡딜] 포포인츠 바이 쉐라톤 조선 서울역_룸온리/조식 패키지 (139,000원/175,000원)",
-      "shop": "카카오톡딜",
-      "price": "139,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755459",
-      "published": "2026-12-10T12:40+09:00"
-    },
-    {
-      "id": "pp-0ceb84a8d4",
-      "source": "뽐뿌",
-      "title": "[네이버] 유한락스 욕실청소용 600ml 4개 + 살균티슈 5매 증정 (네멤14,250원/무료)",
-      "shop": "네이버",
-      "price": "네멤14,250원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755458",
-      "published": "2026-12-10T12:37+09:00"
-    },
-    {
-      "id": "pp-6e3e3a9d79",
-      "source": "뽐뿌",
-      "title": "[G마켓] 국산 여수돌산 갓김치 5kg (21,070원 / 무배)",
-      "shop": "G마켓",
-      "price": "21,070원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755457",
-      "published": "2026-12-10T12:34+09:00"
-    },
-    {
-      "id": "pp-a1abab9881",
-      "source": "뽐뿌",
-      "title": "[톡딜] 일본 국민 유라쿠 미니초코바 80개+10개증정 (21,490원/무배)",
-      "shop": "톡딜",
-      "price": "21,490원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755456",
-      "published": "2026-12-10T12:32+09:00"
     }
   ]
 }
