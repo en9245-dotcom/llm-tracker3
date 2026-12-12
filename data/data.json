@@ -1,8 +1,134 @@
 {
-  "updated": "2026-12-12T20:02+09:00",
+  "updated": "2026-12-12T21:06+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: HP 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-e55bd224d8",
+      "source": "뽐뿌",
+      "title": "[카카오톡] 천연사이다 제로 250ml x 60캔 (21,500원)",
+      "shop": "카카오톡",
+      "price": "21,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756052",
+      "published": "2026-12-12T21:02+09:00"
+    },
+    {
+      "id": "pp-f4b7699b6f",
+      "source": "뽐뿌",
+      "title": "[네이버] 대복 찰순대 400g (3,900원/무료)",
+      "shop": "네이버",
+      "price": "3,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756051",
+      "published": "2026-12-12T21:01+09:00"
+    },
+    {
+      "id": "pp-16e55e9004",
+      "source": "뽐뿌",
+      "title": "[네이버] 칸투칸 핫팩 대형 165g 50개 (19,900원/무배)",
+      "shop": "네이버",
+      "price": "19,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756050",
+      "published": "2026-12-12T20:59+09:00"
+    },
+    {
+      "id": "pp-a1054cbc9d",
+      "source": "뽐뿌",
+      "title": "[네이버] 닥터필 브라이트닝 글루타치온 &글루타치온 필름 선물세트 (3박스입) (35,910원/무료)",
+      "shop": "네이버",
+      "price": "35,910원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756049",
+      "published": "2026-12-12T20:57+09:00"
+    },
+    {
+      "id": "pp-93fd0446bd",
+      "source": "뽐뿌",
+      "title": "[톡딜] 국산 냉장 다진마늘 1kg (7,790원/무료)",
+      "shop": "톡딜",
+      "price": "7,790원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756048",
+      "published": "2026-12-12T20:56+09:00"
+    },
+    {
+      "id": "pp-b8cf295e03",
+      "source": "뽐뿌",
+      "title": "[지마켓] 크리넥스 마이비데 클린케어 카카오 40매 16팩 (17,400원/무료)",
+      "shop": "지마켓",
+      "price": "17,400원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756047",
+      "published": "2026-12-12T20:56+09:00"
+    },
+    {
+      "id": "pp-959c7a1aa6",
+      "source": "뽐뿌",
+      "title": "[지마켓]에디션 센서빌리티 프리미엄 캐시미어 카라넥 니트(20,400원/무료)",
+      "shop": "지마켓",
+      "price": "20,400원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756046",
+      "published": "2026-12-12T20:47+09:00"
+    },
+    {
+      "id": "pp-a4911747b2",
+      "source": "뽐뿌",
+      "title": "[카카오]다이슨 펜슬백 플러피콘 + 배터리 증정(502,749원/무료)",
+      "shop": "카카오",
+      "price": "502,749원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756045",
+      "published": "2026-12-12T20:22+09:00"
+    },
+    {
+      "id": "pp-16d7f08a0b",
+      "source": "뽐뿌",
+      "title": "[지마켓] 신세계푸드 치아바타 3개입 3팩 (총9개입) 골라담기 (22,180원/무료)",
+      "shop": "지마켓",
+      "price": "22,180원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756044",
+      "published": "2026-12-12T20:15+09:00"
+    },
+    {
+      "id": "pp-d19b25011e",
+      "source": "뽐뿌",
+      "title": "[네이버] 광동제약 내가그린 빠른허브 염색약 2개입 (9,870원/네멤무료)",
+      "shop": "네이버",
+      "price": "9,870원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756043",
+      "published": "2026-12-12T20:09+09:00"
+    },
+    {
+      "id": "pp-16bdd85211",
+      "source": "뽐뿌",
+      "title": "[네이버] 동물복지 수비드 닭가슴살 115g 3종 30팩 (52,000원/무료)",
+      "shop": "네이버",
+      "price": "52,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756042",
+      "published": "2026-12-12T20:01+09:00"
+    },
     {
       "id": "pp-fdd7ec02ad",
       "source": "뽐뿌",
@@ -207,7 +333,7 @@
       "title": "삼성·LG, 고급 가전도 할인 경쟁…프리미엄 전략 시험대",
       "shop": "블로터",
       "price": "",
-      "category": "LG 할인",
+      "category": "삼성 할인",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12X1RaSXZUUHNnc3oyb3lrakwwU045OWZrX1U1Ni1oT2RoWGtvMWZJdnUySWdaMFlWZ2tKODNlYXJVY0NpV0RnMnZkQVprSkVuWVlva1RVT1FQS2h4aGJEMTBtYlJZc3Y3V3FhQ9IBbEFVX3lxTE12X1RaSXZUUHNnc3oyb3lrakwwU045OWZrX1U1Ni1oT2RoWGtvMWZJdnUySWdaMFlWZ2tKODNlYXJVY0NpV0RnMnZkQVprSkVuWVlva1RVT1FQS2h4aGJEMTBtYlJZc3Y3V3FhQw?oc=5",
       "published": "2026-12-12T17:23+09:00"
@@ -3181,127 +3307,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755608",
       "published": "2026-12-10T20:13+09:00"
-    },
-    {
-      "id": "pp-ccba3fb33b",
-      "source": "뽐뿌",
-      "title": "[네이버] 라투랑겔 폴리페놀 엑스트라 버진 올리브 오일 750ml 스페인 유기농, 1개 (10,000원/무배)",
-      "shop": "네이버",
-      "price": "10,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755607",
-      "published": "2026-12-10T20:08+09:00"
-    },
-    {
-      "id": "pp-9f82ff2415",
-      "source": "뽐뿌",
-      "title": "[지마켓] 삼성 2026 mini LED AI TV MH80 189cm(75) KU75MH80AFXKR 144Hz 스탠드 (1,832,100원/무료)",
-      "shop": "지마켓",
-      "price": "1,832,100원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755606",
-      "published": "2026-12-10T20:08+09:00"
-    },
-    {
-      "id": "pp-f70d5fa775",
-      "source": "뽐뿌",
-      "title": "[롯데온] 구룡포 햇과메기 10미(20쪽)+야채세트 (19,890원/무료)",
-      "shop": "롯데온",
-      "price": "19,890원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755605",
-      "published": "2026-12-10T20:06+09:00"
-    },
-    {
-      "id": "pp-0f0b10f6d8",
-      "source": "뽐뿌",
-      "title": "[지마켓]삼성전자 KU85MH75 4K 85인치 MINI LED TV (1,599,000원/무료)",
-      "shop": "지마켓",
-      "price": "1,599,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755604",
-      "published": "2026-12-10T20:02+09:00"
-    },
-    {
-      "id": "pp-8b6d016c55",
-      "source": "뽐뿌",
-      "title": "[지마켓] 제철 국내산 진짜 대방어 필렛 500g (23,080원/무료)",
-      "shop": "지마켓",
-      "price": "23,080원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755603",
-      "published": "2026-12-10T20:00+09:00"
-    },
-    {
-      "id": "pp-acb992c08d",
-      "source": "뽐뿌",
-      "title": "[네이버] 호주 마카다미아 오일500ml (11,700원/무료)",
-      "shop": "네이버",
-      "price": "11,700원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755594",
-      "published": "2026-12-10T19:16+09:00"
-    },
-    {
-      "id": "pp-198252865a",
-      "source": "뽐뿌",
-      "title": "[롯데백화점] 만석닭강정 순살 (18,000원 /무배)",
-      "shop": "롯데백화점",
-      "price": "18,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755593",
-      "published": "2026-12-10T19:13+09:00"
-    },
-    {
-      "id": "pp-f2442b6e83",
-      "source": "뽐뿌",
-      "title": "[토스] 야채핫바 400g 1팩+문어핫바 400g 1팩 총 10개입(8,504원/무료)",
-      "shop": "토스",
-      "price": "8,504원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755592",
-      "published": "2026-12-10T19:06+09:00"
-    },
-    {
-      "id": "pp-aa97ef1818",
-      "source": "뽐뿌",
-      "title": "[네이버] 복순네 뼈해장국 700g 2팩 (9,900원/무료)",
-      "shop": "네이버",
-      "price": "9,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755591",
-      "published": "2026-12-10T19:04+09:00"
-    },
-    {
-      "id": "pp-991f766a5c",
-      "source": "뽐뿌",
-      "title": "[하이마트몰] 팬히터 1200 아이보리 SFH-JS1200 (446,340원/무료)",
-      "shop": "하이마트몰",
-      "price": "446,340원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755590",
-      "published": "2026-12-10T19:04+09:00"
-    },
-    {
-      "id": "pp-7d070af571",
-      "source": "뽐뿌",
-      "title": "[G마켓] 인텔 270K PLUS + Asus ROG B860-G (635,630원/무배)",
-      "shop": "G마켓",
-      "price": "635,630원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755589",
-      "published": "2026-12-10T19:01+09:00"
     }
   ]
 }
