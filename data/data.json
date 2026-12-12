@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-12T17:48+09:00",
+  "updated": "2026-12-12T19:02+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
     {
       "id": "pp-8b297a34ff",
@@ -37,6 +42,17 @@
       "published": "2026-12-12T17:25+09:00"
     },
     {
+      "id": "gn-619e644766",
+      "source": "뉴스",
+      "title": "삼성·LG, 고급 가전도 할인 경쟁…프리미엄 전략 시험대",
+      "shop": "블로터",
+      "price": "",
+      "category": "LG 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12X1RaSXZUUHNnc3oyb3lrakwwU045OWZrX1U1Ni1oT2RoWGtvMWZJdnUySWdaMFlWZ2tKODNlYXJVY0NpV0RnMnZkQVprSkVuWVlva1RVT1FQS2h4aGJEMTBtYlJZc3Y3V3FhQ9IBbEFVX3lxTE12X1RaSXZUUHNnc3oyb3lrakwwU045OWZrX1U1Ni1oT2RoWGtvMWZJdnUySWdaMFlWZ2tKODNlYXJVY0NpV0RnMnZkQVprSkVuWVlva1RVT1FQS2h4aGJEMTBtYlJZc3Y3V3FhQw?oc=5",
+      "published": "2026-12-12T17:23+09:00"
+    },
+    {
       "id": "pp-0bb56c7d03",
       "source": "뽐뿌",
       "title": "[카카오] 천하장사 오리지날 15gX66개입X총2팩 (19,850원/무료)",
@@ -68,17 +84,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756020",
       "published": "2026-12-12T17:12+09:00"
-    },
-    {
-      "id": "gn-029461153c",
-      "source": "뉴스",
-      "title": "삼성·LG, 고급 가전도 할인 경쟁…프리미엄 전략 시험대",
-      "shop": "블로터",
-      "price": "",
-      "category": "삼성 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tVmVvUDhBcGg0d04tMnhaWkk3bVlsTldWYzhaTWw2RkNtd3NIMmMzTFFFaHFLM0lxRHFZbWhoRFlseTRYTEQzV3NGR0JlV1dzcG9KTjhkMVVUNmhUN01xUlZ2T2xqWm520gFsQVVfeXFMTXZfVFpJdlRQc2dzejJveWtqTDBTTjk5ZmtfVTU2LWhPZGhYa28xZkl2dTJJZ1owWVZna0o4M2VhclVjQ2lXRGcydmRBWmtKRW5ZWW9rVFVPUVBLaHhoYkQxMG1iUllzdjdXcWFD?oc=5",
-      "published": "2026-12-12T17:10+09:00"
     },
     {
       "id": "pp-af5deed6e9",
