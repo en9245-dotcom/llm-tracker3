@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-13T02:45+09:00",
+  "updated": "2026-12-13T03:40+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "gn-8677bdaa46",
+      "source": "뉴스",
+      "title": "삼성전자, 갤럭시 Z 폴드8 53만 원 할인…바형 폰 상위 모델 정가와 겹쳤다",
+      "shop": "글로벌이코노믹",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdlhCb3QyaDBhYTNXcmMyMGFUNU9pU0ktbkQ2Qi1GTmZZMk9KMXpWY2cwQl9lM3R2b3RwRDJrellZZkJWR0RGbkJGTWo1UlhoVXRVbDY3eGhBZjQ4eUtCdWJDaEpZOXcxWnVnWW1fNGgyX1o2RWd6b1JxNnJPNzlYM3BR?oc=5",
+      "published": "2026-12-13T03:05+09:00"
+    },
     {
       "id": "pp-fdbb30e51c",
       "source": "뽐뿌",
@@ -3291,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755655",
       "published": "2026-12-11T00:15+09:00"
-    },
-    {
-      "id": "pp-66e7efb5c9",
-      "source": "뽐뿌",
-      "title": "[지마켓]생막창2kg(15,540/무료)",
-      "shop": "지마켓",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755654",
-      "published": "2026-12-11T00:14+09:00"
     }
   ]
 }
