@@ -1,13 +1,63 @@
 {
-  "updated": "2026-12-12T21:06+09:00",
+  "updated": "2026-12-12T22:22+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: HP 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-b9b2f40cfa",
+      "source": "뽐뿌",
+      "title": "[11번가] 노르웨이 생연어 1kg (28,850원/무료)",
+      "shop": "11번가",
+      "price": "28,850원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756057",
+      "published": "2026-12-12T22:19+09:00"
+    },
+    {
+      "id": "pp-275b042543",
+      "source": "뽐뿌",
+      "title": "(네이버)거북목 일자목 경추전만수면 1단계 바른경추베개 [드리미안]/29,900원/3500원",
+      "shop": "",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756056",
+      "published": "2026-12-12T22:13+09:00"
+    },
+    {
+      "id": "pp-d6e5fb6aaf",
+      "source": "뽐뿌",
+      "title": "[롯데온] 투 플러스 등급 한우 치마살 300g (40,740원/무료배송)",
+      "shop": "롯데온",
+      "price": "40,740원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756055",
+      "published": "2026-12-12T22:01+09:00"
+    },
+    {
+      "id": "pp-a4679d196e",
+      "source": "뽐뿌",
+      "title": "[카카오] 윙&봉 후라이드 오븐 닭날개 500g 2팩 (7,900원/무배)",
+      "shop": "카카오",
+      "price": "7,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756054",
+      "published": "2026-12-12T22:01+09:00"
+    },
+    {
+      "id": "pp-08cb48a5b0",
+      "source": "뽐뿌",
+      "title": "[지마켓] 한돈 1+ 구이용 삼겹살 1kg (15,800원/무료)",
+      "shop": "지마켓",
+      "price": "15,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756053",
+      "published": "2026-12-12T21:08+09:00"
+    },
     {
       "id": "pp-e55bd224d8",
       "source": "뽐뿌",
@@ -2220,14 +2270,14 @@
       "published": "2026-12-11T11:58+09:00"
     },
     {
-      "id": "gn-19e73f87bc",
+      "id": "gn-64fc64e620",
       "source": "뉴스",
       "title": "LG유플러스, 12월 ‘플러스 위크’ 운영...스타벅스·배민 등 할인",
       "shop": "빅데이터뉴스",
       "price": "",
       "category": "LG 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnBpQlp5b3diMUxDa0F1cUN3ZkdlXzlqX0lkUjEyc3BrcGx1NFk4ZkFiNTBfQkNPeGs0SmJHekZwWk83UElDMjhIMGFna3EtbFF1TzhmRXM1U295c2N1Mk5DcThlNnVRNUdSLUZ5TEE1dG42MUlfdzhSY0duSzBSSVRFZXN0OExq?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yTXh3RVZyLUpsenRVc3pSY1pmOElYYlVMTHY0UlhnWGVCdzJmdVp0cXVjYzdPbFI0aWJRallFb1c2bGVRLXpHYjFkeFgwVUJhMkhJcmpRR214akMweGtxREtjVF9tZFFXRkVFZzRJQkIxWC1IUkIxOTZvNUs?oc=5",
       "published": "2026-12-11T11:53+09:00"
     },
     {
@@ -3252,61 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755613",
       "published": "2026-12-10T20:56+09:00"
-    },
-    {
-      "id": "pp-b58d2c1e26",
-      "source": "뽐뿌",
-      "title": "[톡딜] 널담 고단백 저당 베이글 24개 (19,232원/무배)",
-      "shop": "톡딜",
-      "price": "19,232원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755612",
-      "published": "2026-12-10T20:42+09:00"
-    },
-    {
-      "id": "pp-63d8a5e19f",
-      "source": "뽐뿌",
-      "title": "[11번가] 제로 초코파이 12입 336g 3개 (10,900원/무료)",
-      "shop": "11번가",
-      "price": "10,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755611",
-      "published": "2026-12-10T20:41+09:00"
-    },
-    {
-      "id": "pp-674038dbcf",
-      "source": "뽐뿌",
-      "title": "[네이버] 시골 곱창캔김 조미김 30g 6개 (17,990원/무료)",
-      "shop": "네이버",
-      "price": "17,990원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755610",
-      "published": "2026-12-10T20:40+09:00"
-    },
-    {
-      "id": "pp-1526686d71",
-      "source": "뽐뿌",
-      "title": "[네이버] 한방순살족발(앞300g)+미니족(앞500g)+매콤소스(100g) (10,900원/무료)",
-      "shop": "네이버",
-      "price": "10,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755609",
-      "published": "2026-12-10T20:16+09:00"
-    },
-    {
-      "id": "pp-fb9e1541a1",
-      "source": "뽐뿌",
-      "title": "[네이버] 오울트리 바나나칩 60g 3+3봉 (10,500원/무료배송)",
-      "shop": "네이버",
-      "price": "10,500원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755608",
-      "published": "2026-12-10T20:13+09:00"
     }
   ]
 }
