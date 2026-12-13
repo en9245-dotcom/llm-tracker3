@@ -1,8 +1,52 @@
 {
-  "updated": "2026-12-13T22:22+09:00",
+  "updated": "2026-12-13T23:45+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-ac08e144da",
+      "source": "뽐뿌",
+      "title": "[롯데온] 오리온 고래밥 볶음양념 46g 10개 + 초코송이 50g 10개(15,280원/무료)",
+      "shop": "롯데온",
+      "price": "15,280원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756220",
+      "published": "2026-12-13T23:25+09:00"
+    },
+    {
+      "id": "pp-5c2e36d988",
+      "source": "뽐뿌",
+      "title": "[옥션] 폴햄키즈 팬츠 2종(11,720원/2장무배)",
+      "shop": "옥션",
+      "price": "11,720원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756219",
+      "published": "2026-12-13T22:45+09:00"
+    },
+    {
+      "id": "pp-de70b9fc38",
+      "source": "뽐뿌",
+      "title": "[지마켓] 통영생굴 2kg 50명 한정 (12,720원/4,000원)",
+      "shop": "지마켓",
+      "price": "12,720원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756218",
+      "published": "2026-12-13T22:41+09:00"
+    },
+    {
+      "id": "pp-c93c66087f",
+      "source": "뽐뿌",
+      "title": "[G마켓] LED 차이슨 BLDC 13단계 온도조절 드라이기(31,900원/무료)",
+      "shop": "G마켓",
+      "price": "31,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756217",
+      "published": "2026-12-13T22:40+09:00"
+    },
     {
       "id": "pp-315b82efe4",
       "source": "뽐뿌",
@@ -3258,50 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755850",
       "published": "2026-12-11T18:00+09:00"
-    },
-    {
-      "id": "pp-7a2fea2933",
-      "source": "뽐뿌",
-      "title": "[네이버] 지센 온라인 전용 겨울신상 10% 쿠폰 + N포인트 10% 적립 (18,900원~ / 무료)",
-      "shop": "네이버",
-      "price": "18,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755849",
-      "published": "2026-12-11T17:58+09:00"
-    },
-    {
-      "id": "pp-7d3130408d",
-      "source": "뽐뿌",
-      "title": "[카카오] 블루나 더퍼스트 블루 도톰한 70평량 물티슈 70매 10팩 (9,951원/무배)",
-      "shop": "카카오",
-      "price": "9,951원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755848",
-      "published": "2026-12-11T17:57+09:00"
-    },
-    {
-      "id": "pp-e0c94751b2",
-      "source": "뽐뿌",
-      "title": "[자사몰] 더미식 갈비교자 곱창볶음밀키트 갈비탕 외 (다양/4만이상무료)",
-      "shop": "자사몰",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755847",
-      "published": "2026-12-11T17:55+09:00"
-    },
-    {
-      "id": "pp-aaea9033fc",
-      "source": "뽐뿌",
-      "title": "[네이버] 매일두유 99.9 플레인 저당두유 950ml 10팩 (19,900원/무료)",
-      "shop": "네이버",
-      "price": "19,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755809",
-      "published": "2026-12-11T16:06+09:00"
     }
   ]
 }
