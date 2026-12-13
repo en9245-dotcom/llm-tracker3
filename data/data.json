@@ -1,13 +1,19 @@
 {
-  "updated": "2026-12-14T07:02+09:00",
+  "updated": "2026-12-14T08:04+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뽐뿌",
-      "message": "no element found: line 1, column 0"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-4db93afd40",
+      "source": "뽐뿌",
+      "title": "[CJ온] 나이키 스포츠웨어 클럽 써마 핏 패딩 재킷/ 그레이 (현카127,780원/무배)",
+      "shop": "CJ온",
+      "price": "현카127,780원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756252",
+      "published": "2026-12-14T07:21+09:00"
+    },
     {
       "id": "gn-cb08256f4d",
       "source": "뉴스",
@@ -3296,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755886",
       "published": "2026-12-11T19:22+09:00"
-    },
-    {
-      "id": "pp-33997caa5a",
-      "source": "뽐뿌",
-      "title": "[네이버] 시골내음 생생토마토즙 100ml 30팩 (19,900원/무배)",
-      "shop": "네이버",
-      "price": "19,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755885",
-      "published": "2026-12-11T19:12+09:00"
     }
   ]
 }
