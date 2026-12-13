@@ -1,8 +1,41 @@
 {
-  "updated": "2026-12-13T08:18+09:00",
+  "updated": "2026-12-13T09:24+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-4198f0583a",
+      "source": "뽐뿌",
+      "title": "[옥션] 오븐 초벌 돼지막창 1kg+1kg (22,960원/무료)",
+      "shop": "옥션",
+      "price": "22,960원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756092",
+      "published": "2026-12-13T09:20+09:00"
+    },
+    {
+      "id": "pp-be8a02de19",
+      "source": "뽐뿌",
+      "title": "[GS샵] 지담채 통참깨 저온압착 참기름 350ml x 2병 (12,920원/무료배송)",
+      "shop": "GS샵",
+      "price": "12,920원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756091",
+      "published": "2026-12-13T09:03+09:00"
+    },
+    {
+      "id": "pp-06ac13dfcc",
+      "source": "뽐뿌",
+      "title": "[네이버] 켈로그 프로틴 그래놀라 제로슈거2팩+프링글스6개 (23,400원/무료)",
+      "shop": "네이버",
+      "price": "23,400원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756090",
+      "published": "2026-12-13T08:58+09:00"
+    },
     {
       "id": "pp-5ae21f2ea6",
       "source": "뽐뿌",
@@ -105,7 +138,7 @@
     {
       "id": "pp-886061223e",
       "source": "뽐뿌",
-      "title": "[G마켓] 제주산 보라색무 특품 4.5kg (8,100원/무료배송)",
+      "title": "[G마켓] 제주산 콜라비 보라색무 특품 4.5kg (8,100원/무료배송)",
       "shop": "G마켓",
       "price": "8,100원",
       "category": "",
@@ -3269,39 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755663",
       "published": "2026-12-11T00:28+09:00"
-    },
-    {
-      "id": "pp-a391b53825",
-      "source": "뽐뿌",
-      "title": "[지마켓] 붕어싸만코+ 빵또아 외 8종  혼합 총 40개 (32,070/무료)",
-      "shop": "지마켓",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755662",
-      "published": "2026-12-11T00:27+09:00"
-    },
-    {
-      "id": "pp-deb7c83bcb",
-      "source": "뽐뿌",
-      "title": "[Cj더마켓] 발아현미밥 210gX8개+잡곡밥 210gX8개+찰잡곡밥 210gX8개+흑미밥 210gX8개(총32개)(35,703원/무배)",
-      "shop": "Cj더마켓",
-      "price": "35,703원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755661",
-      "published": "2026-12-11T00:27+09:00"
-    },
-    {
-      "id": "pp-3103d39db0",
-      "source": "뽐뿌",
-      "title": "[네이버] 프레시웰 생수 500ml X 80병 (13,490원/무료)",
-      "shop": "네이버",
-      "price": "13,490원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755660",
-      "published": "2026-12-11T00:26+09:00"
     }
   ]
 }
