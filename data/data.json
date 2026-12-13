@@ -1,8 +1,41 @@
 {
-  "updated": "2026-12-14T00:48+09:00",
+  "updated": "2026-12-14T01:47+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-2460e4f636",
+      "source": "뽐뿌",
+      "title": "[네이버] 에어팟 프로 3세대 (283,130원/무료)",
+      "shop": "네이버",
+      "price": "283,130원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756249",
+      "published": "2026-12-14T01:12+09:00"
+    },
+    {
+      "id": "pp-ed2b56c817",
+      "source": "뽐뿌",
+      "title": "[토스] 더 빅토리아 플레인 500ml 20개 (타겟쿠폰4,950원/무배)",
+      "shop": "토스",
+      "price": "타겟쿠폰4,950원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756248",
+      "published": "2026-12-14T00:56+09:00"
+    },
+    {
+      "id": "pp-071c07088d",
+      "source": "뽐뿌",
+      "title": "[네이버] 네이버멤버십_ 목우촌 로스구이햄, 살코기햄, 뚝심200g, 스파클 생수, 세척사과2kg, 하림 치킨너겟2, 이디야커피 (다양/무료)",
+      "shop": "네이버",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756247",
+      "published": "2026-12-14T00:53+09:00"
+    },
     {
       "id": "pp-d2733ece71",
       "source": "뽐뿌",
@@ -3269,39 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755882",
       "published": "2026-12-11T19:08+09:00"
-    },
-    {
-      "id": "pp-866384e211",
-      "source": "뽐뿌",
-      "title": "[옥션] 락토바이오틱스맥스 프로바이오틱스 유산균 4개월분 (23,900원/무료)",
-      "shop": "옥션",
-      "price": "23,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755881",
-      "published": "2026-12-11T19:08+09:00"
-    },
-    {
-      "id": "pp-31873d5afe",
-      "source": "뽐뿌",
-      "title": "[G마켓] 햇반 흑미/매일잡곡/현미쌀 24개 (26,900/무료스타배송)",
-      "shop": "G마켓",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755880",
-      "published": "2026-12-11T19:04+09:00"
-    },
-    {
-      "id": "pp-127bdf2897",
-      "source": "뽐뿌",
-      "title": "[네이버] 힘찬마루 정읍쌍화차 와우진 원액 10개입 (32,000원/3,000원)",
-      "shop": "네이버",
-      "price": "32,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755879",
-      "published": "2026-12-11T19:03+09:00"
     }
   ]
 }
