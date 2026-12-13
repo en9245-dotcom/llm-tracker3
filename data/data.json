@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-14T02:45+09:00",
+  "updated": "2026-12-14T03:41+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "gn-cb08256f4d",
+      "source": "뉴스",
+      "title": "삼성전자, 美 '집보험 할인' 40개 주 추가…42개 주 영토 확장",
+      "shop": "한국신용신문",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NWEYxY3hkTThaU0IxSjBJS010T1RrU180eGNhNGJhNXhWeXIyRjRXdy1wRVhZX1FBZ3VTc002YnBsejBsYmNYaDFLaHNGUm5CVkx6ZXlrLXRPMXJNVHB4RENnaGJ0dWQ3WGdR?oc=5",
+      "published": "2026-12-14T02:52+09:00"
+    },
+    {
+      "id": "pp-779e11376b",
+      "source": "뽐뿌",
+      "title": "[11번가] 구글플레이 기프트코드 8% (다양/무료)",
+      "shop": "11번가",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756251",
+      "published": "2026-12-14T02:50+09:00"
+    },
     {
       "id": "pp-42704b9490",
       "source": "뽐뿌",
@@ -3280,28 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755885",
       "published": "2026-12-11T19:12+09:00"
-    },
-    {
-      "id": "pp-d01775aad3",
-      "source": "뽐뿌",
-      "title": "[G마켓] 로렌츠 팜레시피 연어 강아지 사료 2kg (40,500원/무배)",
-      "shop": "G마켓",
-      "price": "40,500원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755884",
-      "published": "2026-12-11T19:11+09:00"
-    },
-    {
-      "id": "pp-47bcda1336",
-      "source": "뽐뿌",
-      "title": "[11번가] 국내산 경북 부사사과 4kg 30과내외 (9,950원/무료)",
-      "shop": "11번가",
-      "price": "9,950원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755883",
-      "published": "2026-12-11T19:10+09:00"
     }
   ]
 }
