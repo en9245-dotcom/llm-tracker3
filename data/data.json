@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-14T01:47+09:00",
+  "updated": "2026-12-14T02:45+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-42704b9490",
+      "source": "뽐뿌",
+      "title": "[옥션] 닭다리살 정육 1kg+1kg (15,900원/무료)",
+      "shop": "옥션",
+      "price": "15,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756250",
+      "published": "2026-12-14T01:57+09:00"
+    },
     {
       "id": "pp-2460e4f636",
       "source": "뽐뿌",
@@ -3291,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755883",
       "published": "2026-12-11T19:10+09:00"
-    },
-    {
-      "id": "pp-45a07950e2",
-      "source": "뽐뿌",
-      "title": "[롯데온] 드립백커피 퀸오브하츠 10gx7개입 스페셜티등급 코스타리카 린다 싱글오리진 (14,420원/무배)",
-      "shop": "롯데온",
-      "price": "14,420원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755882",
-      "published": "2026-12-11T19:08+09:00"
     }
   ]
 }
