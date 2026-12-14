@@ -1,8 +1,41 @@
 {
-  "updated": "2026-12-14T08:04+09:00",
+  "updated": "2026-12-14T09:00+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-159167633e",
+      "source": "뽐뿌",
+      "title": "[지마켓] 바베큐/수육용 통삼겹살 1kg + 1kg (16,090원/무배)",
+      "shop": "지마켓",
+      "price": "16,090원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756255",
+      "published": "2026-12-14T08:57+09:00"
+    },
+    {
+      "id": "pp-586204d338",
+      "source": "뽐뿌",
+      "title": "[지마켓]하루견과 스마트플러스 18g 100봉 (26,790원/무료)",
+      "shop": "지마켓",
+      "price": "26,790원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756254",
+      "published": "2026-12-14T08:44+09:00"
+    },
+    {
+      "id": "pp-f536cae583",
+      "source": "뽐뿌",
+      "title": "[지마켓]대패삼겹살2kg(13,960/무료)",
+      "shop": "지마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756253",
+      "published": "2026-12-14T08:07+09:00"
+    },
     {
       "id": "pp-4db93afd40",
       "source": "뽐뿌",
@@ -3269,39 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755889",
       "published": "2026-12-11T19:38+09:00"
-    },
-    {
-      "id": "pp-fe1b6fd3db",
-      "source": "뽐뿌",
-      "title": "[지마켓] 크록스 바야밴드 클로그 (29,910원/무료)",
-      "shop": "지마켓",
-      "price": "29,910원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755888",
-      "published": "2026-12-11T19:36+09:00"
-    },
-    {
-      "id": "pp-c8ef356424",
-      "source": "뽐뿌",
-      "title": "[G마켓] 와이씨리얼 친환경 머그 텀블러 그레놀라 선물세트 (46,800원/무배)",
-      "shop": "G마켓",
-      "price": "46,800원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755887",
-      "published": "2026-12-11T19:26+09:00"
-    },
-    {
-      "id": "pp-dae88bd4cf",
-      "source": "뽐뿌",
-      "title": "[지마켓] 폴햄 코듀로이 팬츠(13,710/2장무배)",
-      "shop": "지마켓",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755886",
-      "published": "2026-12-11T19:22+09:00"
     }
   ]
 }
