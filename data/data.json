@@ -1,13 +1,50 @@
 {
-  "updated": "2026-12-15T03:42+09:00",
+  "updated": "2026-12-15T05:01+09:00",
   "note": "",
   "errors": [
     {
-      "source": "뽐뿌",
-      "message": "no element found: line 1, column 0"
+      "source": "뉴스: 레노버 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "뉴스: 기가바이트 할인",
+      "message": "HTTP Error 429: Too Many Requests"
     }
   ],
   "items": [
+    {
+      "id": "pp-a1d12e70e4",
+      "source": "뽐뿌",
+      "title": "[토스] 목우촌 뚝심 오리지널, 200g, 6개(타켓쿠폰7,750)무배",
+      "shop": "토스",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756528",
+      "published": "2026-12-15T04:13+09:00"
+    },
+    {
+      "id": "pp-212bc6d2cf",
+      "source": "뽐뿌",
+      "title": "[그리팅몰] 26년 햅쌀 한토래 고시히카리, 양평 추청쌀 특등급, 수향미(32,130원 외/무료)",
+      "shop": "그리팅몰",
+      "price": "32,130원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756527",
+      "published": "2026-12-15T02:22+09:00"
+    },
+    {
+      "id": "pp-7c2cb8d6a4",
+      "source": "뽐뿌",
+      "title": "[네이버] 네이버멤버십_ 구구 크러스터, 프링글스, 순수 프리미엄, 울트라클린, 성경김 아보카도김, 치킨너겟2, 오레오 등 (다양/무료)",
+      "shop": "네이버",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756526",
+      "published": "2026-12-15T02:11+09:00"
+    },
     {
       "id": "pp-8adccfdb55",
       "source": "뽐뿌",
@@ -3274,39 +3311,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756038",
       "published": "2026-12-12T19:04+09:00"
-    },
-    {
-      "id": "pp-bb5e199ad0",
-      "source": "뽐뿌",
-      "title": "[네이버] 소미 클라우드 딥 글로우 미스트 100ml 1+1 (11,900원/무배)",
-      "shop": "네이버",
-      "price": "11,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756037",
-      "published": "2026-12-12T19:02+09:00"
-    },
-    {
-      "id": "pp-b6366bd015",
-      "source": "뽐뿌",
-      "title": "[G마켓]스케쳐스 슬립인스 럭스폼 방한화 89.180원/무료",
-      "shop": "G마켓",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756036",
-      "published": "2026-12-12T19:01+09:00"
-    },
-    {
-      "id": "pp-f820759f14",
-      "source": "뽐뿌",
-      "title": "[11번가] 로얄라이프 빅플러스 천연펄프 3겹 화장지 27m 40롤 (10,900원/무료)",
-      "shop": "11번가",
-      "price": "10,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756035",
-      "published": "2026-12-12T19:01+09:00"
     }
   ]
 }
