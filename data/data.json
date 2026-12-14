@@ -1,16 +1,7 @@
 {
-  "updated": "2026-12-15T05:01+09:00",
+  "updated": "2026-12-15T06:14+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: 레노버 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "뉴스: 기가바이트 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
     {
       "id": "pp-a1d12e70e4",
