@@ -1,13 +1,52 @@
 {
-  "updated": "2026-12-16T05:46+09:00",
+  "updated": "2026-12-16T08:16+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뽐뿌",
-      "message": "no element found: line 1, column 0"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-8ee57e857a",
+      "source": "뽐뿌",
+      "title": "[G마켓]팔도 김치도시락 12입 + 도시락 12입 (총 24입). 18650원 무배",
+      "shop": "G마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756825",
+      "published": "2026-12-16T08:07+09:00"
+    },
+    {
+      "id": "pp-0f0837e2d2",
+      "source": "뽐뿌",
+      "title": "[종근당건강몰]락토핏 코어 360일분+30포 외 아임비타 이뮨샷 모니모링크(39,548원/무료)",
+      "shop": "종근당건강몰",
+      "price": "39,548원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756824",
+      "published": "2026-12-16T07:24+09:00"
+    },
+    {
+      "id": "pp-d2edaef6b1",
+      "source": "뽐뿌",
+      "title": "[CJ온] 메디힐 모공탄력/콜라겐/수분/브라이트닝 세럼 40ml (8,900원/무배)",
+      "shop": "CJ온",
+      "price": "8,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756823",
+      "published": "2026-12-16T06:45+09:00"
+    },
+    {
+      "id": "pp-4539d73072",
+      "source": "뽐뿌",
+      "title": "[네이버] 아이폰17 256 (1,174,310원/무료)",
+      "shop": "네이버",
+      "price": "1,174,310원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756822",
+      "published": "2026-12-16T05:38+09:00"
+    },
     {
       "id": "pp-fecc3e29ad",
       "source": "뽐뿌",
@@ -3263,50 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756214",
       "published": "2026-12-13T21:50+09:00"
-    },
-    {
-      "id": "pp-571bc4fea1",
-      "source": "뽐뿌",
-      "title": "[네이버] 국내산 한돈 냉동 통삼겹 500g x 2팩 (15,900원/무료)",
-      "shop": "네이버",
-      "price": "15,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756213",
-      "published": "2026-12-13T21:45+09:00"
-    },
-    {
-      "id": "pp-b32745c3b3",
-      "source": "뽐뿌",
-      "title": "[롯데온] 네파 남녀 아르테 미드 시그니처 구스다운 (183,600원/무료)",
-      "shop": "롯데온",
-      "price": "183,600원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756212",
-      "published": "2026-12-13T21:42+09:00"
-    },
-    {
-      "id": "pp-1bcda19aea",
-      "source": "뽐뿌",
-      "title": "[CJ온스타일] 아디다스 남성 소프트 피치 기모 웜웨어 세트 1+1 (카할 48,600원/무료)",
-      "shop": "CJ온스타일",
-      "price": "카할 48,600원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756211",
-      "published": "2026-12-13T21:28+09:00"
-    },
-    {
-      "id": "pp-76e2e8ba7e",
-      "source": "뽐뿌",
-      "title": "[지마켓] 노르웨이 생연어 슈페리얼등급 1kg 50명선착순 (27,990원/무료)",
-      "shop": "지마켓",
-      "price": "27,990원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756209",
-      "published": "2026-12-13T21:14+09:00"
     }
   ]
 }
