@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-16T03:05+09:00",
+  "updated": "2026-12-16T04:27+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-fecc3e29ad",
+      "source": "뽐뿌",
+      "title": "[네이버] 농심 신라면 선물용 20개 (11,950원/무료)",
+      "shop": "네이버",
+      "price": "11,950원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756821",
+      "published": "2026-12-16T03:24+09:00"
+    },
     {
       "id": "pp-890d86bdde",
       "source": "뽐뿌",
@@ -3291,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756209",
       "published": "2026-12-13T21:14+09:00"
-    },
-    {
-      "id": "pp-4855065027",
-      "source": "뽐뿌",
-      "title": "[네이버] 다룸 시그니처 쓰레기통 10L / 20L (48,920원~/무배)",
-      "shop": "네이버",
-      "price": "48,920원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756208",
-      "published": "2026-12-13T21:13+09:00"
     }
   ]
 }
