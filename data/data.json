@@ -1,8 +1,41 @@
 {
-  "updated": "2026-12-16T01:39+09:00",
+  "updated": "2026-12-16T03:05+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-890d86bdde",
+      "source": "뽐뿌",
+      "title": "[비즈인] 100gb+5mbps 밀리의서재 평생요금제 (25,000원/무료)",
+      "shop": "비즈인",
+      "price": "25,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756820",
+      "published": "2026-12-16T02:20+09:00"
+    },
+    {
+      "id": "pp-f06ff45f7a",
+      "source": "뽐뿌",
+      "title": "[네이버] 네이버멤버십_ 하림 크런치킹, 냉장 통닭다리살 장각 2kg, 센소다인 치약, 신라면10+너구리10, 오뚜기 한강라면 (다양/무료)",
+      "shop": "네이버",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756819",
+      "published": "2026-12-16T01:51+09:00"
+    },
+    {
+      "id": "pp-f4edd56ecc",
+      "source": "뽐뿌",
+      "title": "[토스쇼핑] (깜짝쿠폰대상) 더치앤빈 원두커피, 치간칫솔, 밀키스제로 (7,500원/무료)",
+      "shop": "토스쇼핑",
+      "price": "7,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756818",
+      "published": "2026-12-16T01:36+09:00"
+    },
     {
       "id": "pp-0b4a8af7fc",
       "source": "뽐뿌",
@@ -3269,39 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756208",
       "published": "2026-12-13T21:13+09:00"
-    },
-    {
-      "id": "pp-cb829d6c01",
-      "source": "뽐뿌",
-      "title": "[오늘의집] 리퍼 A형 접이식 사다리 3단 (26,611원/무료)",
-      "shop": "오늘의집",
-      "price": "26,611원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756207",
-      "published": "2026-12-13T21:05+09:00"
-    },
-    {
-      "id": "pp-a9d018c9a4",
-      "source": "뽐뿌",
-      "title": "[패션플러스] 아디다스 ZG BOA 스파이크리스 골프화 (89,440원/무료)",
-      "shop": "패션플러스",
-      "price": "89,440원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756206",
-      "published": "2026-12-13T21:03+09:00"
-    },
-    {
-      "id": "pp-b14ccca747",
-      "source": "뽐뿌",
-      "title": "[네이버] 부산 연경 중화군만두 1kg (9,900원/무료배송)",
-      "shop": "네이버",
-      "price": "9,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756205",
-      "published": "2026-12-13T21:01+09:00"
     }
   ]
 }
