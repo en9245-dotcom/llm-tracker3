@@ -1,8 +1,173 @@
 {
-  "updated": "2026-12-15T18:59+09:00",
+  "updated": "2026-12-15T20:39+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-b781e9c1cc",
+      "source": "뽐뿌",
+      "title": "[지마켓] 솔리드 4세대 충전 무선 미니 전동 글루건 (30,900원/무료)",
+      "shop": "지마켓",
+      "price": "30,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756764",
+      "published": "2026-12-15T20:31+09:00"
+    },
+    {
+      "id": "pp-cb4b83b143",
+      "source": "뽐뿌",
+      "title": "[네이버] 티엘푸드 찐 병아리콩 45g 10개 (8,600원/무배)",
+      "shop": "네이버",
+      "price": "8,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756763",
+      "published": "2026-12-15T20:29+09:00"
+    },
+    {
+      "id": "pp-80940534e3",
+      "source": "뽐뿌",
+      "title": "[네이버] 국산 슬라이딩 2단 수납함 (7,000원/무료)",
+      "shop": "네이버",
+      "price": "7,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756762",
+      "published": "2026-12-15T20:27+09:00"
+    },
+    {
+      "id": "pp-9f22f8d031",
+      "source": "뽐뿌",
+      "title": "[네이버] 남해안 햇 최상급 지리멸치, 가이리멸치 750g 외 다양(20,910원~/무배)",
+      "shop": "네이버",
+      "price": "20,910원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756761",
+      "published": "2026-12-15T20:22+09:00"
+    },
+    {
+      "id": "pp-e0d3653534",
+      "source": "뽐뿌",
+      "title": "[카카오선물하기] 앤커 사운드코어 리버티 5 프로 무선 블루투스 이어폰 (161,514원/무료)",
+      "shop": "카카오선물하기",
+      "price": "161,514원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756760",
+      "published": "2026-12-15T20:20+09:00"
+    },
+    {
+      "id": "pp-b749f4c900",
+      "source": "뽐뿌",
+      "title": "[쿠팡] 퓨어그램 모공이별 클렌징폼 120ml 3개 (10,900원/무료)",
+      "shop": "쿠팡",
+      "price": "10,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756759",
+      "published": "2026-12-15T20:18+09:00"
+    },
+    {
+      "id": "pp-cbb4c1292a",
+      "source": "뽐뿌",
+      "title": "[CJ온스타일] 네파 윈터 카고 팬츠 (47,860원/무료)",
+      "shop": "CJ온스타일",
+      "price": "47,860원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756758",
+      "published": "2026-12-15T20:16+09:00"
+    },
+    {
+      "id": "pp-176c225d5c",
+      "source": "뽐뿌",
+      "title": "[톡딜] 피오브 데일리 디퓨저 방향제 500ml 1+1 (14,900원/무료)",
+      "shop": "톡딜",
+      "price": "14,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756757",
+      "published": "2026-12-15T20:11+09:00"
+    },
+    {
+      "id": "pp-20f0618a91",
+      "source": "뽐뿌",
+      "title": "[지마켓] 명장 김치찌개김치찜 10개 (20,790/무료)",
+      "shop": "지마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756756",
+      "published": "2026-12-15T20:11+09:00"
+    },
+    {
+      "id": "pp-4b8ebe82cc",
+      "source": "뽐뿌",
+      "title": "[스포플] 잠스트 연말선물전 최대 50%할인 & 2개입 최대할인,사은품 (다양/무료)",
+      "shop": "스포플",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756755",
+      "published": "2026-12-15T20:06+09:00"
+    },
+    {
+      "id": "pp-a20bde019c",
+      "source": "뽐뿌",
+      "title": "[29CM] 이야이야앤프렌즈 엑스트라 버진 올리브 오일 500ml (46,320원/무배)",
+      "shop": "29CM",
+      "price": "46,320원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756754",
+      "published": "2026-12-15T20:05+09:00"
+    },
+    {
+      "id": "pp-a7958e08d0",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 샤크 무선청소기 에보파워시스템 부스트+ LC751KRLV 라벤더 (649,000원 / 무료)",
+      "shop": "오늘의집",
+      "price": "649,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756753",
+      "published": "2026-12-15T20:03+09:00"
+    },
+    {
+      "id": "pp-0309d0ee35",
+      "source": "뽐뿌",
+      "title": "[네이버] 수동식 흉벽진동기 폐활량 운동기 (22,000원/무료)",
+      "shop": "네이버",
+      "price": "22,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756752",
+      "published": "2026-12-15T20:01+09:00"
+    },
+    {
+      "id": "pp-3a14b68207",
+      "source": "뽐뿌",
+      "title": "[알비레오모바일] 데이터10기가 / 통화무제한/문자무제한 (월900원/4개월간)",
+      "shop": "알비레오모바일",
+      "price": "월900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756751",
+      "published": "2026-12-15T20:00+09:00"
+    },
+    {
+      "id": "pp-8abaf554e3",
+      "source": "뽐뿌",
+      "title": "[지마켓] 아이더 남녀공용 롱패딩 (162,790원/무료)",
+      "shop": "지마켓",
+      "price": "162,790원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756750",
+      "published": "2026-12-15T19:59+09:00"
+    },
     {
       "id": "pp-223534f1e7",
       "source": "뽐뿌",
@@ -3137,171 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756164",
       "published": "2026-12-13T17:38+09:00"
-    },
-    {
-      "id": "pp-2795ace42d",
-      "source": "뽐뿌",
-      "title": "[CJ온] 리바이스 559 릴렉스드 스트레이트 진 (50,490원/무료)",
-      "shop": "CJ온",
-      "price": "50,490원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756152",
-      "published": "2026-12-13T16:47+09:00"
-    },
-    {
-      "id": "pp-52866ea71e",
-      "source": "뽐뿌",
-      "title": "[G마켓] 고당도 제주 콜라비 로얄과 10kg (12,510원/무배)",
-      "shop": "G마켓",
-      "price": "12,510원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756151",
-      "published": "2026-12-13T16:02+09:00"
-    },
-    {
-      "id": "pp-156b1ce53e",
-      "source": "뽐뿌",
-      "title": "[G마켓] 한돈 삼겹살 큐브 1kg+1kg (17,200원/무료)",
-      "shop": "G마켓",
-      "price": "17,200원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756150",
-      "published": "2026-12-13T16:01+09:00"
-    },
-    {
-      "id": "pp-7b02d9aff2",
-      "source": "뽐뿌",
-      "title": "[11번가] 구운란 대란 60구(13,800원/무료)",
-      "shop": "11번가",
-      "price": "13,800원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756149",
-      "published": "2026-12-13T15:58+09:00"
-    },
-    {
-      "id": "pp-b2676eea4c",
-      "source": "뽐뿌",
-      "title": "[네이버] 수육 보쌈용 삼겹살 1kg (6,420원/네멤무료)",
-      "shop": "네이버",
-      "price": "6,420원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756148",
-      "published": "2026-12-13T15:17+09:00"
-    },
-    {
-      "id": "pp-4fd1b073cd",
-      "source": "뽐뿌",
-      "title": "[롯데온] 롯데온, 갈매기살 2kg (500gx4팩) (20,200/무료)",
-      "shop": "롯데온",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756147",
-      "published": "2026-12-13T15:15+09:00"
-    },
-    {
-      "id": "pp-5ca7c762aa",
-      "source": "뽐뿌",
-      "title": "[지마켓]블랙빈 탈모샴푸 520ml 2개 (32900원/무료)",
-      "shop": "지마켓",
-      "price": "32900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756146",
-      "published": "2026-12-13T15:05+09:00"
-    },
-    {
-      "id": "pp-21a818c80c",
-      "source": "뽐뿌",
-      "title": "[GS샵] 설탕줄인 생강진액 500ml 2병 (12,920원/무료)",
-      "shop": "GS샵",
-      "price": "12,920원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756145",
-      "published": "2026-12-13T15:05+09:00"
-    },
-    {
-      "id": "pp-8bf3e589ec",
-      "source": "뽐뿌",
-      "title": "[G마켓] 국내산 통영 생굴 3kg (24,980원/무료)",
-      "shop": "G마켓",
-      "price": "24,980원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756144",
-      "published": "2026-12-13T15:03+09:00"
-    },
-    {
-      "id": "pp-fe22d30477",
-      "source": "뽐뿌",
-      "title": "[네이버] 네이버멤버십_ 퍼실세제, 화산송이 클렌징폼 (다양/무료)",
-      "shop": "네이버",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756143",
-      "published": "2026-12-13T14:54+09:00"
-    },
-    {
-      "id": "pp-db792544c9",
-      "source": "뽐뿌",
-      "title": "[네이버] 카프 타워형 PTC 온풍기 (29,900원/무배)",
-      "shop": "네이버",
-      "price": "29,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756142",
-      "published": "2026-12-13T14:47+09:00"
-    },
-    {
-      "id": "pp-9b55e0ee07",
-      "source": "뽐뿌",
-      "title": "[네이버] 비플레인 녹두 약산성 클렌징폼 100ml 4개 (28,800원/무배)",
-      "shop": "네이버",
-      "price": "28,800원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756141",
-      "published": "2026-12-13T14:47+09:00"
-    },
-    {
-      "id": "pp-a5ff288cf3",
-      "source": "뽐뿌",
-      "title": "[네이버] 극세사 담요 외 모음전 (4,400원~ / 무배)",
-      "shop": "네이버",
-      "price": "4,400원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756140",
-      "published": "2026-12-13T14:34+09:00"
-    },
-    {
-      "id": "pp-8e13e75f05",
-      "source": "뽐뿌",
-      "title": "[GS샵] 장어담은 흑염소 70ml x 30포 2박스 총60포 (29,900원/무료)",
-      "shop": "GS샵",
-      "price": "29,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756139",
-      "published": "2026-12-13T14:27+09:00"
-    },
-    {
-      "id": "pp-42b1972c81",
-      "source": "뽐뿌",
-      "title": "[네이버] 리큐 실내건조 캡슐세제 30개입 2개 (13,800원/네멤 무배)",
-      "shop": "네이버",
-      "price": "13,800원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756138",
-      "published": "2026-12-13T14:15+09:00"
     }
   ]
 }
