@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-17T06:23+09:00",
+  "updated": "2026-12-17T07:50+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-e11738f12e",
+      "source": "뽐뿌",
+      "title": "[지마켓] 성균관 검은콩 고칼슘 달콩 두유 190ml 48팩 (13,990원/무료)",
+      "shop": "지마켓",
+      "price": "13,990원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757095",
+      "published": "2026-12-17T07:35+09:00"
+    },
+    {
+      "id": "pp-cc9e688278",
+      "source": "뽐뿌",
+      "title": "[두타온] 한라봉4.5kg, 오미자닭갈비 2kg, 신동진쌀10kg, 시금치 2kg (12.680원/무료)",
+      "shop": "두타온",
+      "price": "12.680원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757094",
+      "published": "2026-12-17T07:18+09:00"
+    },
     {
       "id": "pp-284a5135fc",
       "source": "뽐뿌",
@@ -3280,28 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756675",
       "published": "2026-12-15T16:47+09:00"
-    },
-    {
-      "id": "pp-ce4fcf4807",
-      "source": "뽐뿌",
-      "title": "[하이마트몰] 메타 어드밴처러 AI 스마트 글래스 안경 외 다양 (340,000원~/무료)",
-      "shop": "하이마트몰",
-      "price": "340,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756674",
-      "published": "2026-12-15T16:46+09:00"
-    },
-    {
-      "id": "pp-f9a79a0906",
-      "source": "뽐뿌",
-      "title": "[NS몰] 에너지바K 크런치넛 40g 16개 + 레드베리 35g 8개 (12,700원/무료)",
-      "shop": "NS몰",
-      "price": "12,700원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756673",
-      "published": "2026-12-15T16:45+09:00"
     }
   ]
 }
