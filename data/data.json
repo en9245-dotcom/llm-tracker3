@@ -1,13 +1,52 @@
 {
-  "updated": "2026-12-17T02:53+09:00",
+  "updated": "2026-12-17T03:41+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: 에이서 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-633b225c41",
+      "source": "뽐뿌",
+      "title": "[네이버] 농심 안성탕면 125g x 20개 / 네이버멤버십 (10,840원)",
+      "shop": "네이버",
+      "price": "10,840원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757091",
+      "published": "2026-12-17T03:27+09:00"
+    },
+    {
+      "id": "pp-fb6935fe33",
+      "source": "뽐뿌",
+      "title": "[네이버] 컬쳐랜드상품권(모바일문화상품권) 5만원 (46,500원/무료)",
+      "shop": "네이버",
+      "price": "46,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757090",
+      "published": "2026-12-17T03:25+09:00"
+    },
+    {
+      "id": "pp-7840b5943c",
+      "source": "뽐뿌",
+      "title": "[네이버] 농심 신라면 120g 20봉 (네멤11,950원/무료)",
+      "shop": "네이버",
+      "price": "네멤11,950원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757089",
+      "published": "2026-12-17T03:15+09:00"
+    },
+    {
+      "id": "pp-e001ae18e1",
+      "source": "뽐뿌",
+      "title": "[네이버] 도서문화상품권 5만원권 (46,350원)",
+      "shop": "네이버",
+      "price": "46,350원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757088",
+      "published": "2026-12-17T02:57+09:00"
+    },
     {
       "id": "pp-f647aff560",
       "source": "뽐뿌",
@@ -3263,50 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756672",
       "published": "2026-12-15T16:41+09:00"
-    },
-    {
-      "id": "pp-a94ed551c1",
-      "source": "뽐뿌",
-      "title": "[11번가] 시골집 보리된장 1kg+1kg (티멤버십 11,880원/무료)",
-      "shop": "11번가",
-      "price": "티멤버십 11,880원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756671",
-      "published": "2026-12-15T16:35+09:00"
-    },
-    {
-      "id": "pp-4564c794d0",
-      "source": "뽐뿌",
-      "title": "[네이버] 맥반석 버터구이 오징어채 30g x 6팩 (7,600원/네멤무료)",
-      "shop": "네이버",
-      "price": "7,600원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756670",
-      "published": "2026-12-15T16:27+09:00"
-    },
-    {
-      "id": "pp-ec14d1148b",
-      "source": "뽐뿌",
-      "title": "[네이버] 롯데웰푸드 구구크러스터 660ml 5개 네멤 (17,900원/무료)",
-      "shop": "네이버",
-      "price": "17,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756669",
-      "published": "2026-12-15T16:23+09:00"
-    },
-    {
-      "id": "pp-32285f23d8",
-      "source": "뽐뿌",
-      "title": "[지마켓] XBOX 키프티콘 10만원 (89,900원/무료)",
-      "shop": "지마켓",
-      "price": "89,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756668",
-      "published": "2026-12-15T16:22+09:00"
     }
   ]
 }
