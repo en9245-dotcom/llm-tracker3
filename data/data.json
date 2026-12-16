@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-16T22:32+09:00",
+  "updated": "2026-12-16T23:23+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-28661d4eff",
+      "source": "뽐뿌",
+      "title": "[지마켓] 한돈 1+등급 구이용 삼겹살 1kg (15,800원/무료)",
+      "shop": "지마켓",
+      "price": "15,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757058",
+      "published": "2026-12-16T22:34+09:00"
+    },
     {
       "id": "pp-992220e67b",
       "source": "뽐뿌",
@@ -3291,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756632",
       "published": "2026-12-15T13:10+09:00"
-    },
-    {
-      "id": "pp-d0eb281796",
-      "source": "뽐뿌",
-      "title": "[옥션] 생선숙편 25년전통 어묵탕 4팩(소스포함) (9,100원/무배)",
-      "shop": "옥션",
-      "price": "9,100원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756631",
-      "published": "2026-12-15T13:08+09:00"
     }
   ]
 }
