@@ -1,8 +1,41 @@
 {
-  "updated": "2026-12-17T00:55+09:00",
+  "updated": "2026-12-17T01:38+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-1c94a1663a",
+      "source": "뽐뿌",
+      "title": "(끌올)[에픽게임즈] 스컬 앤 본즈 디럭스 에디션 외1(무료/무료)",
+      "shop": "",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757086",
+      "published": "2026-12-17T01:07+09:00"
+    },
+    {
+      "id": "pp-23b9ce72fb",
+      "source": "뽐뿌",
+      "title": "[카카오] 제주 노지 조생감귤 중대과 4.5kg (9,630원 / 무배)",
+      "shop": "카카오",
+      "price": "9,630원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757085",
+      "published": "2026-12-17T01:05+09:00"
+    },
+    {
+      "id": "pp-fd21673ccb",
+      "source": "뽐뿌",
+      "title": "[G마켓]한돈 목살1kg(13,900/무료)삼겹살(15,800)",
+      "shop": "G마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757084",
+      "published": "2026-12-17T01:02+09:00"
+    },
     {
       "id": "pp-fbe6ab2531",
       "source": "뽐뿌",
@@ -3269,39 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756667",
       "published": "2026-12-15T15:59+09:00"
-    },
-    {
-      "id": "pp-74d1127bdb",
-      "source": "뽐뿌",
-      "title": "[11번가] 시골집 청국장찌개 450g 6개 (17,900원/무료)",
-      "shop": "11번가",
-      "price": "17,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756666",
-      "published": "2026-12-15T15:55+09:00"
-    },
-    {
-      "id": "pp-e48574903c",
-      "source": "뽐뿌",
-      "title": "[컴퓨존] 7800X3D + RX 9060 XT 16GB 외 다수 (1,849,000원/무배)",
-      "shop": "컴퓨존",
-      "price": "1,849,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756664",
-      "published": "2026-12-15T15:48+09:00"
-    },
-    {
-      "id": "gn-a16f5266b7",
-      "source": "뉴스",
-      "title": "1.29kg 옴니북부터 RTX 5070 오멘까지…HP 노트북 3종 연말 할인",
-      "shop": "뉴스탭",
-      "price": "",
-      "category": "HP 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TbTBrMXRXeGtiN0tqWEROeDFDRW9NV2I4endFVW5ZM0VhM3lrTUlCYXRqcXBIYVdNcTZ5X2lOTkZPNjNGYmhZRlRVUm9UZmNwVzdwNXNqNUlnWkw0UW1HZlI4RzhMV1hxRFAxaQ?oc=5",
-      "published": "2026-12-15T15:47+09:00"
     }
   ]
 }
