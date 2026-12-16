@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-17T03:41+09:00",
+  "updated": "2026-12-17T06:23+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-284a5135fc",
+      "source": "뽐뿌",
+      "title": "[G마켓] 1+1 춤추는 고라파덕 피규어 장난감 (11,700원/무료배송)",
+      "shop": "G마켓",
+      "price": "11,700원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757092",
+      "published": "2026-12-17T06:00+09:00"
+    },
     {
       "id": "pp-633b225c41",
       "source": "뽐뿌",
@@ -3291,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756673",
       "published": "2026-12-15T16:45+09:00"
-    },
-    {
-      "id": "pp-0e548745f8",
-      "source": "뽐뿌",
-      "title": "[톡딜] G7 퓨어블랙커피 100개입 + 샘플킷 2종 증정 + 퓨어라이트 25개입 증정 (18,600원/무료)",
-      "shop": "톡딜",
-      "price": "18,600원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756672",
-      "published": "2026-12-15T16:41+09:00"
     }
   ]
 }
