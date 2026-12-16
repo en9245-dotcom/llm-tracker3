@@ -1,21 +1,85 @@
 {
-  "updated": "2026-12-16T14:26+09:00",
+  "updated": "2026-12-16T15:12+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뉴스: DELL 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "뉴스: 레노버 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "뉴스: 에이서 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-ac7f0f4f4a",
+      "source": "뽐뿌",
+      "title": "[sk스토아] 헹켈 칼갈이 블랙 (HK32591-001) (18,310원/무료)",
+      "shop": "sk스토아",
+      "price": "18,310원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756942",
+      "published": "2026-12-16T14:54+09:00"
+    },
+    {
+      "id": "pp-af7c5f1033",
+      "source": "뽐뿌",
+      "title": "[네이버] 베키아에누보 수크레 크레이프 케이크 950g 냉동케익 네멤 (24,900원/무료)",
+      "shop": "네이버",
+      "price": "24,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756941",
+      "published": "2026-12-16T14:53+09:00"
+    },
+    {
+      "id": "pp-f49f212c36",
+      "source": "뽐뿌",
+      "title": "[네이버] 카파 심리스 드로즈 7종 세트 (37,170원/무료)",
+      "shop": "네이버",
+      "price": "37,170원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756940",
+      "published": "2026-12-16T14:53+09:00"
+    },
+    {
+      "id": "pp-63e2966185",
+      "source": "뽐뿌",
+      "title": "[네이버] 반스 올드스쿨 36 Zip VN000DAABLK 외 할인전 (36,000원 / 무료)",
+      "shop": "네이버",
+      "price": "36,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756939",
+      "published": "2026-12-16T14:42+09:00"
+    },
+    {
+      "id": "pp-879de9157d",
+      "source": "뽐뿌",
+      "title": "[네이버] 폴햄 공용 튜블러 반팔티 5장 (16,910원/무배)",
+      "shop": "네이버",
+      "price": "16,910원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756938",
+      "published": "2026-12-16T14:33+09:00"
+    },
+    {
+      "id": "pp-e26478cfd4",
+      "source": "뽐뿌",
+      "title": "[카카오선물하기] 먼작귀 미니 카메라 (35,910원, 무배)",
+      "shop": "카카오선물하기",
+      "price": "35,910원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756937",
+      "published": "2026-12-16T14:31+09:00"
+    },
+    {
+      "id": "pp-18953edc40",
+      "source": "뽐뿌",
+      "title": "[네이버] 조선호텔 특제육수 포기김치 8kg (네멤 55,900원/무료)",
+      "shop": "네이버",
+      "price": "네멤 55,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756936",
+      "published": "2026-12-16T14:28+09:00"
+    },
     {
       "id": "pp-8a6aace62a",
       "source": "뽐뿌",
@@ -3238,83 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756363",
       "published": "2026-12-14T15:42+09:00"
-    },
-    {
-      "id": "pp-f65a55c20a",
-      "source": "뽐뿌",
-      "title": "[네이버] 삼성 Neo QLED 75인치 TV KQ75QNH70AFXKR 스탠드 (1,643,170원/무료)",
-      "shop": "네이버",
-      "price": "1,643,170원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756362",
-      "published": "2026-12-14T15:39+09:00"
-    },
-    {
-      "id": "pp-41bef1f7de",
-      "source": "뽐뿌",
-      "title": "[롯데온] 원양산 손질 급냉 통오징어 220g 4팩 총 880g (14,850원/무료)",
-      "shop": "롯데온",
-      "price": "14,850원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756361",
-      "published": "2026-12-14T15:25+09:00"
-    },
-    {
-      "id": "pp-3b395d945b",
-      "source": "뽐뿌",
-      "title": "[무신사] 챔피온 스몰 스크립트 로고 맨투맨 블랙 (19,000원/무료)",
-      "shop": "무신사",
-      "price": "19,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756360",
-      "published": "2026-12-14T15:24+09:00"
-    },
-    {
-      "id": "pp-1e0a747ab6",
-      "source": "뽐뿌",
-      "title": "[G마켓] 라이젠7 9800X3D RAM_32GB SSD_1TB 조립PC 반본체 (1,618,250/무료)",
-      "shop": "G마켓",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756359",
-      "published": "2026-12-14T15:15+09:00"
-    },
-    {
-      "id": "pp-595369b033",
-      "source": "뽐뿌",
-      "title": "[롯데온] 피코크 순두부찌개 500g 5팩 등 (14,740원/무료)",
-      "shop": "롯데온",
-      "price": "14,740원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756358",
-      "published": "2026-12-14T15:11+09:00"
-    },
-    {
-      "id": "pp-fea6f0bdc1",
-      "source": "뽐뿌",
-      "title": "[롯데온] 나랑드사이다 제로 345ml 뚱캔 3종 택 1박스 (총24입) (10,000원/무료)",
-      "shop": "롯데온",
-      "price": "10,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756357",
-      "published": "2026-12-14T14:49+09:00"
-    },
-    {
-      "id": "pp-fb5bfbed89",
-      "source": "뽐뿌",
-      "title": "[네이버]더마콜라겐 탱탱 젤리스틱 12포(0원/무료배송) 라운지/첫구매",
-      "shop": "네이버",
-      "price": "0원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756356",
-      "published": "2026-12-14T14:47+09:00"
     }
   ]
 }
