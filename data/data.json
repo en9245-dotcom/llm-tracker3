@@ -1,13 +1,164 @@
 {
-  "updated": "2026-12-16T13:44+09:00",
+  "updated": "2026-12-16T14:26+09:00",
   "note": "",
   "errors": [
     {
-      "source": "뉴스: MSI 할인",
+      "source": "뉴스: DELL 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "뉴스: 레노버 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "뉴스: 에이서 할인",
       "message": "HTTP Error 429: Too Many Requests"
     }
   ],
   "items": [
+    {
+      "id": "pp-8a6aace62a",
+      "source": "뽐뿌",
+      "title": "[컴퓨존] Arctis Nova Pro Wireless(30대 한정) (289,600원/무배)",
+      "shop": "컴퓨존",
+      "price": "289,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756935",
+      "published": "2026-12-16T14:24+09:00"
+    },
+    {
+      "id": "pp-db36cbdf6f",
+      "source": "뽐뿌",
+      "title": "[신세계] 푸마 Caracal/C25K/플라이라이트 남여공용 스니커즈 운동화 4종택1 (32,760원/무료)",
+      "shop": "신세계",
+      "price": "32,760원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756934",
+      "published": "2026-12-16T14:23+09:00"
+    },
+    {
+      "id": "pp-30bd20fc31",
+      "source": "뽐뿌",
+      "title": "[11번가] 노티드 이뮨 멀티비타민 1박스+쇼핑백 (9,890원/무배)",
+      "shop": "11번가",
+      "price": "9,890원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756933",
+      "published": "2026-12-16T14:23+09:00"
+    },
+    {
+      "id": "pp-a386750f41",
+      "source": "뽐뿌",
+      "title": "[G마켓] 푸마 엠보기모 이너웨어 상하세트 (14,290원/무배)",
+      "shop": "G마켓",
+      "price": "14,290원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756932",
+      "published": "2026-12-16T14:15+09:00"
+    },
+    {
+      "id": "pp-44b4f3f409",
+      "source": "뽐뿌",
+      "title": "[G마켓] 국산 양말 10켤레 여성 6,250원 / 남성 (6,880원/무배)",
+      "shop": "G마켓",
+      "price": "6,880원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756931",
+      "published": "2026-12-16T14:13+09:00"
+    },
+    {
+      "id": "pp-c0826d2e73",
+      "source": "뽐뿌",
+      "title": "[톡딜] 피오브 몽때리 디퓨저 500ml 1+1 (14,900원 / 무료)",
+      "shop": "톡딜",
+      "price": "14,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756930",
+      "published": "2026-12-16T14:11+09:00"
+    },
+    {
+      "id": "pp-f93e2bd659",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 26년산 임실농협 행복드림 새청무 특등급 10kg (28,772원/무료)",
+      "shop": "오늘의집",
+      "price": "28,772원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756929",
+      "published": "2026-12-16T14:09+09:00"
+    },
+    {
+      "id": "pp-6f380a9939",
+      "source": "뽐뿌",
+      "title": "[그립] 더세이프 반려동물 영양제 펫파워 2+1박스 (27,580원/무료)",
+      "shop": "그립",
+      "price": "27,580원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756928",
+      "published": "2026-12-16T14:05+09:00"
+    },
+    {
+      "id": "pp-c094a97148",
+      "source": "뽐뿌",
+      "title": "G) 초등인강 단꿈e 종합 프리패스 12개월 수강권 777,600원+3만원 캐시증정",
+      "shop": "",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756927",
+      "published": "2026-12-16T14:05+09:00"
+    },
+    {
+      "id": "pp-b4ce51011c",
+      "source": "뽐뿌",
+      "title": "[G마켓] 클리어 샴푸 650ml 2개 + 샴푸브러쉬 증정 (11,460원/무료)",
+      "shop": "G마켓",
+      "price": "11,460원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756926",
+      "published": "2026-12-16T14:01+09:00"
+    },
+    {
+      "id": "pp-760e1f9d10",
+      "source": "뽐뿌",
+      "title": "[G마켓] 신대장떡볶이 1인분 230g 10팩 (10,660원/무료)",
+      "shop": "G마켓",
+      "price": "10,660원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756925",
+      "published": "2026-12-16T13:59+09:00"
+    },
+    {
+      "id": "pp-279be794b4",
+      "source": "뽐뿌",
+      "title": "[네이버] 안동소주 750ml + 유리잔2개 (38,500/무료)",
+      "shop": "네이버",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756924",
+      "published": "2026-12-16T13:54+09:00"
+    },
+    {
+      "id": "pp-ae06bd7ce0",
+      "source": "뽐뿌",
+      "title": "[네이버] 감자튀김 고구마튀김 2+1 골라담기 (14,220원/무료)",
+      "shop": "네이버",
+      "price": "14,220원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756923",
+      "published": "2026-12-16T13:53+09:00"
+    },
     {
       "id": "pp-4166eff52c",
       "source": "뽐뿌",
@@ -3164,149 +3315,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756356",
       "published": "2026-12-14T14:47+09:00"
-    },
-    {
-      "id": "pp-81cb2866bb",
-      "source": "뽐뿌",
-      "title": "[지마켓] 제니퍼룸 핸즈프리 스탠딩 헤어 드라이기 (179,550원/무료)",
-      "shop": "지마켓",
-      "price": "179,550원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756344",
-      "published": "2026-12-14T14:04+09:00"
-    },
-    {
-      "id": "pp-9a961d58f6",
-      "source": "뽐뿌",
-      "title": "[롯데온] 난각번호 1번 유정란 대란 40구 (12,710원/무료)",
-      "shop": "롯데온",
-      "price": "12,710원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756343",
-      "published": "2026-12-14T14:03+09:00"
-    },
-    {
-      "id": "pp-8f22a6f84d",
-      "source": "뽐뿌",
-      "title": "[네이버] 브리타 마렐라XL 3.5블루+퓨어필터 총4매입 (48,800원/무료)",
-      "shop": "네이버",
-      "price": "48,800원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756342",
-      "published": "2026-12-14T13:58+09:00"
-    },
-    {
-      "id": "pp-1780286c98",
-      "source": "뽐뿌",
-      "title": "[지마켓] 모나리자 소프트리 미용티슈 230매 12개 (12,900원/무배)",
-      "shop": "지마켓",
-      "price": "12,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756341",
-      "published": "2026-12-14T13:58+09:00"
-    },
-    {
-      "id": "pp-4a86c71357",
-      "source": "뽐뿌",
-      "title": "[무신사] 비오템 아쿠아파워 올인원 200ml 듀오 세트 (71,330원/무료)",
-      "shop": "무신사",
-      "price": "71,330원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756340",
-      "published": "2026-12-14T13:56+09:00"
-    },
-    {
-      "id": "pp-f394bcfd45",
-      "source": "뽐뿌",
-      "title": "[지마켓] 빈츠 204g x 2곽 + 칙촉 168g x 4곽 (15,340원/무배)",
-      "shop": "지마켓",
-      "price": "15,340원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756338",
-      "published": "2026-12-14T13:41+09:00"
-    },
-    {
-      "id": "pp-b07863a48c",
-      "source": "뽐뿌",
-      "title": "[네이버] 한촌설렁탕 국/탕/찌개 8종 3+3팩 (15,120원/무료배송)",
-      "shop": "네이버",
-      "price": "15,120원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756337",
-      "published": "2026-12-14T13:36+09:00"
-    },
-    {
-      "id": "pp-d7a8a30756",
-      "source": "뽐뿌",
-      "title": "[오늘의집] 도브 뷰티너리싱 바디워시 1L 3개 + 샤워볼 증정 (16,704원 / 무료배송)",
-      "shop": "오늘의집",
-      "price": "16,704원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756336",
-      "published": "2026-12-14T13:10+09:00"
-    },
-    {
-      "id": "pp-0bc968bb86",
-      "source": "뽐뿌",
-      "title": "[네이버] 메가MGC커피 딸기라떼 (2,880원/무배)",
-      "shop": "네이버",
-      "price": "2,880원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756335",
-      "published": "2026-12-14T12:59+09:00"
-    },
-    {
-      "id": "pp-c367a85e7f",
-      "source": "뽐뿌",
-      "title": "[무신사] 어그 키즈 타즈 슬리퍼 블랙 (103,320원/무료배송)",
-      "shop": "무신사",
-      "price": "103,320원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756334",
-      "published": "2026-12-14T12:55+09:00"
-    },
-    {
-      "id": "pp-18def7224d",
-      "source": "뽐뿌",
-      "title": "[티다이렉트샵] SKT 갤럭시 시리즈 수험생 할인 (요금제별 상이/무료)",
-      "shop": "티다이렉트샵",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756333",
-      "published": "2026-12-14T12:48+09:00"
-    },
-    {
-      "id": "pp-35feb6fae3",
-      "source": "뽐뿌",
-      "title": "[네이버] 세척사과 2kg 8-11과 (8720원/무료배송)",
-      "shop": "네이버",
-      "price": "8720원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756332",
-      "published": "2026-12-14T12:43+09:00"
-    },
-    {
-      "id": "pp-ef6c6dc60b",
-      "source": "뽐뿌",
-      "title": "[G마켓]불스원 그래핀 코팅와이퍼 2개입 SET(8,910원/무배)",
-      "shop": "G마켓",
-      "price": "8,910원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756331",
-      "published": "2026-12-14T12:41+09:00"
     }
   ]
 }
