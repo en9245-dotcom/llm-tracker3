@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-17T01:38+09:00",
+  "updated": "2026-12-17T02:20+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-f647aff560",
+      "source": "뽐뿌",
+      "title": "[롯데온] 냉동 삼겹살 1kg + 1kg 총2kg (16,517원/무료)",
+      "shop": "롯데온",
+      "price": "16,517원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757087",
+      "published": "2026-12-17T01:50+09:00"
+    },
     {
       "id": "pp-1c94a1663a",
       "source": "뽐뿌",
@@ -3291,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756668",
       "published": "2026-12-15T16:22+09:00"
-    },
-    {
-      "id": "pp-4f499dae9f",
-      "source": "뽐뿌",
-      "title": "[G마켓] 고체탈취제 350g x 3개 (18,900/무료)",
-      "shop": "G마켓",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756667",
-      "published": "2026-12-15T15:59+09:00"
     }
   ]
 }
