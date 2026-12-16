@@ -1,8 +1,123 @@
 {
-  "updated": "2026-12-16T12:58+09:00",
+  "updated": "2026-12-16T13:44+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: MSI 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-4166eff52c",
+      "source": "뽐뿌",
+      "title": "[신세계] 본죽 200g 3팩 골라담기 (9,900원/무배)",
+      "shop": "신세계",
+      "price": "9,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756922",
+      "published": "2026-12-16T13:38+09:00"
+    },
+    {
+      "id": "pp-a4eb28743b",
+      "source": "뽐뿌",
+      "title": "[무신사] 베이글 스웨이드 스니커즈  (24,000원/무배)",
+      "shop": "무신사",
+      "price": "24,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756921",
+      "published": "2026-12-16T13:34+09:00"
+    },
+    {
+      "id": "pp-cd2c71e6a8",
+      "source": "뽐뿌",
+      "title": "[네이버] 퍼펙션 초극세모 칫솔 30개+휴대용세트 증정 (10,710원/무료)",
+      "shop": "네이버",
+      "price": "10,710원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756920",
+      "published": "2026-12-16T13:30+09:00"
+    },
+    {
+      "id": "pp-e48760aa98",
+      "source": "뽐뿌",
+      "title": "[G마켓] 용궁 팥 붕어빵 1,050g 2팩 총 30개 (19,600원/무료)",
+      "shop": "G마켓",
+      "price": "19,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756919",
+      "published": "2026-12-16T13:24+09:00"
+    },
+    {
+      "id": "pp-61c096ce8b",
+      "source": "뽐뿌",
+      "title": "[지마켓] 말렌카 허니케이크 100g 2종 4개세트 (17,680원/무료)",
+      "shop": "지마켓",
+      "price": "17,680원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756918",
+      "published": "2026-12-16T13:18+09:00"
+    },
+    {
+      "id": "pp-6960615979",
+      "source": "뽐뿌",
+      "title": "[네이버] 레인OK 빗물을 튕겨주는 발수와이퍼 운+조 세트 (9,810원/무배)",
+      "shop": "네이버",
+      "price": "9,810원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756917",
+      "published": "2026-12-16T13:17+09:00"
+    },
+    {
+      "id": "pp-573a216405",
+      "source": "뽐뿌",
+      "title": "네이버)목우촌 주부9단 살코기햄 1kg, 2개 네멤가(16,060원,무배)",
+      "shop": "",
+      "price": "16,060원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756916",
+      "published": "2026-12-16T13:16+09:00"
+    },
+    {
+      "id": "pp-b69a78069f",
+      "source": "뽐뿌",
+      "title": "[온작몰] 바로국 4종 간편 국물요리 12팩 (39,900원/무료)",
+      "shop": "온작몰",
+      "price": "39,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756915",
+      "published": "2026-12-16T13:08+09:00"
+    },
+    {
+      "id": "pp-358eadddea",
+      "source": "뽐뿌",
+      "title": "[G마켓] 통단팥 동지팥죽 350g 3개 (8,910원/무료)",
+      "shop": "G마켓",
+      "price": "8,910원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756914",
+      "published": "2026-12-16T13:01+09:00"
+    },
+    {
+      "id": "pp-7691f55efa",
+      "source": "뽐뿌",
+      "title": "[지마켓] 초코에몽 진하게 타먹는 초코 스틱 30T + 남양 3.4 우유 스틱 30T (19,640원/무료)",
+      "shop": "지마켓",
+      "price": "19,640원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756913",
+      "published": "2026-12-16T12:59+09:00"
+    },
     {
       "id": "pp-ad3db4742d",
       "source": "뽐뿌",
@@ -3192,116 +3307,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756331",
       "published": "2026-12-14T12:41+09:00"
-    },
-    {
-      "id": "pp-4d0fa3ab67",
-      "source": "뽐뿌",
-      "title": "[지마켓] 좋은느낌 순면프레쉬 팬티라이너 일반 120P (8,970원/무배)",
-      "shop": "지마켓",
-      "price": "8,970원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756330",
-      "published": "2026-12-14T12:39+09:00"
-    },
-    {
-      "id": "pp-e06bfaab30",
-      "source": "뽐뿌",
-      "title": "[토스] HAAN 초저소음 무드등 간편세척 대용량 복합식 가습기, GF-HAD820HA, 5L, 화이트, 리모컨형, 1개(63010/무료)",
-      "shop": "토스",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756329",
-      "published": "2026-12-14T12:34+09:00"
-    },
-    {
-      "id": "pp-eefd2742c7",
-      "source": "뽐뿌",
-      "title": "[롯데온] 예산 엔비사과 프리미엄 정품 3kg,5kg (32,780원~/무배)",
-      "shop": "롯데온",
-      "price": "32,780원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756326",
-      "published": "2026-12-14T12:12+09:00"
-    },
-    {
-      "id": "pp-bed3488d28",
-      "source": "뽐뿌",
-      "title": "[지마켓] 클린스테이션 무선청소기 HA-220BL-CST (147,600원/무료)",
-      "shop": "지마켓",
-      "price": "147,600원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756325",
-      "published": "2026-12-14T12:12+09:00"
-    },
-    {
-      "id": "pp-31ef12b4d9",
-      "source": "뽐뿌",
-      "title": "[지마켓] 제주 효돈감귤 로얄과 10kg (13,740원/무배)",
-      "shop": "지마켓",
-      "price": "13,740원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756324",
-      "published": "2026-12-14T12:10+09:00"
-    },
-    {
-      "id": "pp-c56416d40e",
-      "source": "뽐뿌",
-      "title": "[네이버](네멤) 매일두유 950ml 10개 (16,900원/무료)",
-      "shop": "네이버",
-      "price": "16,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756323",
-      "published": "2026-12-14T12:09+09:00"
-    },
-    {
-      "id": "pp-d2b53eb90a",
-      "source": "뽐뿌",
-      "title": "[논산육군병장몰] 국내산 한우 1등급 갈비살 구이용 300g (22,500원/무배)",
-      "shop": "논산육군병장몰",
-      "price": "22,500원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756322",
-      "published": "2026-12-14T12:09+09:00"
-    },
-    {
-      "id": "pp-e12cc2d24a",
-      "source": "뽐뿌",
-      "title": "[롯데온] 프리미엄 산지직송 감귤 3kg,5kg,10kg (9,090원~/무배)",
-      "shop": "롯데온",
-      "price": "9,090원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756321",
-      "published": "2026-12-14T12:05+09:00"
-    },
-    {
-      "id": "pp-3e4b426616",
-      "source": "뽐뿌",
-      "title": "[네이버][난각번호1번] 인생식탁 무항생제 유정란 20구 자유방목 방사 (9,800/무배)",
-      "shop": "네이버",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756320",
-      "published": "2026-12-14T12:05+09:00"
-    },
-    {
-      "id": "pp-be96dcc734",
-      "source": "뽐뿌",
-      "title": "[네이버] 아디다스 클라이마웜 와이드 헤드밴드 (15,820원/3,000원)",
-      "shop": "네이버",
-      "price": "15,820원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756319",
-      "published": "2026-12-14T12:03+09:00"
     }
   ]
 }
