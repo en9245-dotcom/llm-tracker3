@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-17T02:20+09:00",
+  "updated": "2026-12-17T02:53+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: 에이서 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
     {
       "id": "pp-f647aff560",
