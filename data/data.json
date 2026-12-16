@@ -1,8 +1,35 @@
 {
-  "updated": "2026-12-17T07:50+09:00",
+  "updated": "2026-12-17T08:48+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: 레노버 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-0d0a222252",
+      "source": "뽐뿌",
+      "title": "[지마켓]인포켓치즈 200g x 3ea (17,070/무료)",
+      "shop": "지마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757097",
+      "published": "2026-12-17T08:41+09:00"
+    },
+    {
+      "id": "pp-57d97f42b8",
+      "source": "뽐뿌",
+      "title": "[두타온] 오미자 닭갈비 500*4개 18,000원, 26년 햅쌀 새청무 10kg 26,930원, 전라도식 포기김치 벌크 14,250원, 닥터바이오 티타이드크림 등 다수 (무료)",
+      "shop": "두타온",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757096",
+      "published": "2026-12-17T08:37+09:00"
+    },
     {
       "id": "pp-e11738f12e",
       "source": "뽐뿌",
@@ -3280,28 +3307,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756717",
       "published": "2026-12-15T18:05+09:00"
-    },
-    {
-      "id": "gn-4defcda04f",
-      "source": "뉴스",
-      "title": "MSI '빡세일' 참가해 게이밍 데스크톱 할인 행사 진행",
-      "shop": "게임메카",
-      "price": "",
-      "category": "데스크탑 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fSk9BSUhDTE5FRjk2UWYya0M0d3JNU2IzdzVlTTJIOXkyOGVHdlpSS1JjeWtXUFdEUlJCTkhZc3RHX1d5QlBwTXZ3UTdxTldSQzhNSEFrYVfSAVtBVV95cUxQR044M1dBT0hNZ0VCMUxQeVgtNDI0aVc5MUdsd0gyVUpiVE00V2kyNUpGcXJBNXB0Rk5RZVpELThzRmNFOWpFRG94UkJVSFVBa0x3OGVCUlYzX1dB?oc=5",
-      "published": "2026-12-15T17:31+09:00"
-    },
-    {
-      "id": "pp-1964bead9c",
-      "source": "뽐뿌",
-      "title": "[카카오톡딜] 서울우유 고칼슘 검은콩 블랙9곡 두유 190ml 20팩 등 (9,800원, 무료배송)",
-      "shop": "카카오톡딜",
-      "price": "9,800원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756675",
-      "published": "2026-12-15T16:47+09:00"
     }
   ]
 }
