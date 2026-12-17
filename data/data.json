@@ -1,13 +1,19 @@
 {
-  "updated": "2026-12-18T07:11+09:00",
+  "updated": "2026-12-18T07:49+09:00",
   "note": "",
-  "errors": [
-    {
-      "source": "뽐뿌",
-      "message": "no element found: line 1, column 0"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "pp-0e945bd29b",
+      "source": "뽐뿌",
+      "title": "[종근당건강몰]락토핏 코어 360일분+30포 외 아임비타 이뮨샷 모니모링크(39,548원/무료)",
+      "shop": "종근당건강몰",
+      "price": "39,548원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757341",
+      "published": "2026-12-18T06:43+09:00"
+    },
     {
       "id": "pp-404c0561ba",
       "source": "뽐뿌",
@@ -3295,17 +3301,6 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756970",
-      "published": "2026-12-16T17:04+09:00"
-    },
-    {
-      "id": "pp-18a5b94900",
-      "source": "뽐뿌",
-      "title": "[카카오] 뷰카 고불소 구취케어 치약 8+2개 (17,300원/무료)",
-      "shop": "카카오",
-      "price": "17,300원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756969",
       "published": "2026-12-16T17:04+09:00"
     }
   ]
