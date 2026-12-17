@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-17T18:23+09:00",
+  "updated": "2026-12-17T19:17+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
     {
       "id": "pp-8fb6533e73",
