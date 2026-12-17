@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-18T00:40+09:00",
+  "updated": "2026-12-18T01:24+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-b916cbd590",
+      "source": "뽐뿌",
+      "title": "[에픽게임즈] My Time at Sandrock (무료/무료)",
+      "shop": "에픽게임즈",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757339",
+      "published": "2026-12-18T01:00+09:00"
+    },
+    {
+      "id": "pp-1ec090895a",
+      "source": "뽐뿌",
+      "title": "[토스] 날아라 병아리콩 50g 10개 (9,460원/무배)",
+      "shop": "토스",
+      "price": "9,460원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757338",
+      "published": "2026-12-18T00:38+09:00"
+    },
     {
       "id": "pp-4bd2468981",
       "source": "뽐뿌",
@@ -3280,28 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756967",
       "published": "2026-12-16T17:01+09:00"
-    },
-    {
-      "id": "pp-3d701561b9",
-      "source": "뽐뿌",
-      "title": "[지마켓] 오징어집 78g 20개 (18,710원/무료)",
-      "shop": "지마켓",
-      "price": "18,710원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756966",
-      "published": "2026-12-16T17:01+09:00"
-    },
-    {
-      "id": "gn-7750f70a27",
-      "source": "뉴스",
-      "title": "삼성전자, 美 가전시장 공략에 '주택보험료 할인' 승부수",
-      "shop": "경기신문",
-      "price": "",
-      "category": "삼성 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nYXJvLXdjWWIwXy1YLXgzYTlnSnlhZlcxWW5OeU1zamZrUzdLQVQwb1VRQXRfVl9aZklUVUR2ajVaOTkwN3ZEOWVRQjFQbWhfTkw5LVRwN21CeWtqMGZiek9n?oc=5",
-      "published": "2026-12-16T16:26+09:00"
     }
   ]
 }
