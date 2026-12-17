@@ -1,8 +1,85 @@
 {
-  "updated": "2026-12-17T15:28+09:00",
+  "updated": "2026-12-17T16:38+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-1f8083a2cf",
+      "source": "뽐뿌",
+      "title": "[G마켓] 에이서 아스파이어 GO 14 울트라9 185H 16GB 512GB (1,029,000원/무료)",
+      "shop": "G마켓",
+      "price": "1,029,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757208",
+      "published": "2026-12-17T16:29+09:00"
+    },
+    {
+      "id": "pp-4ed57fff05",
+      "source": "뽐뿌",
+      "title": "[카시나] 에어맥스 95 고어택스 40% 할인 (155,400원)",
+      "shop": "카시나",
+      "price": "155,400원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757207",
+      "published": "2026-12-17T16:16+09:00"
+    },
+    {
+      "id": "pp-1bda905790",
+      "source": "뽐뿌",
+      "title": "[네이버]삼성 26년 신제품 인피니트AI공기청정기 100 리유저블 공기청정기 (1,213,730원/무료)",
+      "shop": "네이버",
+      "price": "1,213,730원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757206",
+      "published": "2026-12-17T16:13+09:00"
+    },
+    {
+      "id": "pp-685c9ad294",
+      "source": "뽐뿌",
+      "title": "[롯데온] 베키아에누보 케이크 4종 + 크리스마스 랜덤초 증정 (15,900원~/무료)",
+      "shop": "롯데온",
+      "price": "15,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757205",
+      "published": "2026-12-17T16:11+09:00"
+    },
+    {
+      "id": "pp-f9422185eb",
+      "source": "뽐뿌",
+      "title": "[롯데온] 빙그레 아이스크림 바 20+20개 (19,500원/무배)",
+      "shop": "롯데온",
+      "price": "19,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757204",
+      "published": "2026-12-17T15:59+09:00"
+    },
+    {
+      "id": "pp-68e14d5983",
+      "source": "뽐뿌",
+      "title": "[카카오선물하기] 본죽 단팥죽 교환권 (8,400원/무료)",
+      "shop": "카카오선물하기",
+      "price": "8,400원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757203",
+      "published": "2026-12-17T15:45+09:00"
+    },
+    {
+      "id": "pp-adc752a055",
+      "source": "뽐뿌",
+      "title": "[지마켓] 해남 꿀고구마 3kg 특상 베니하루카 (9,000원/무료)",
+      "shop": "지마켓",
+      "price": "9,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757202",
+      "published": "2026-12-17T15:45+09:00"
+    },
     {
       "id": "pp-7068553991",
       "source": "뽐뿌",
@@ -717,6 +794,17 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757125",
       "published": "2026-12-17T10:28+09:00"
+    },
+    {
+      "id": "gn-ff08d56720",
+      "source": "뉴스",
+      "title": "삼성화재, 불법사금융 피해 예방부터 자동차보험료 할인까지…취약계층 생활안전망 넓힌다",
+      "shop": "이코노미사이언스",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OTDd5UXQwUFFsR0ZZcVR6Tm1lNThCZENROV9qQ2lvMzB0bExmQVhURFV2Y1RSOERULVVzVmFEaFlTV0VrWFVEbHdHY3p2SmdnYzNTTzhCUDFsWXY1ZlFWWFdieEpvMWM5S3V6b3g0MA?oc=5",
+      "published": "2026-12-17T10:23+09:00"
     },
     {
       "id": "pp-073acc71cb",
@@ -3214,94 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756854",
       "published": "2026-12-16T10:18+09:00"
-    },
-    {
-      "id": "pp-fff9c2c647",
-      "source": "뽐뿌",
-      "title": "[지마켓] 26년 제조 국산 해피데이 군용 핫팩 포켓용 150g 30매 (13,550원/무료)",
-      "shop": "지마켓",
-      "price": "13,550원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756853",
-      "published": "2026-12-16T10:16+09:00"
-    },
-    {
-      "id": "pp-2382fab815",
-      "source": "뽐뿌",
-      "title": "[sk스토아] 프로바이오틱스 유산균 120포 2세트 (15,960원/무료)",
-      "shop": "sk스토아",
-      "price": "15,960원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756852",
-      "published": "2026-12-16T10:14+09:00"
-    },
-    {
-      "id": "pp-13bd3c9499",
-      "source": "뽐뿌",
-      "title": "[SSG]신세계백화점 나이키 여성 윈드푸퍼 루즈 스톰 핏 후드 다운 재킷 IF5916-010 (106,695원/무료)",
-      "shop": "SSG",
-      "price": "106,695원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756833",
-      "published": "2026-12-16T09:20+09:00"
-    },
-    {
-      "id": "pp-7bc2c7e9ac",
-      "source": "뽐뿌",
-      "title": "[토스] 펩시 제로슈거 라임향 210ml 60개(20,800/무료)",
-      "shop": "토스",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756832",
-      "published": "2026-12-16T09:20+09:00"
-    },
-    {
-      "id": "pp-c9ab3d5536",
-      "source": "뽐뿌",
-      "title": "[G마켓] 도브 포밍 핸드워시 딥너리싱 본품 240ml+리필 430ml 2개 (9,300원/무료)",
-      "shop": "G마켓",
-      "price": "9,300원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756831",
-      "published": "2026-12-16T09:01+09:00"
-    },
-    {
-      "id": "pp-6d3c90a1a0",
-      "source": "뽐뿌",
-      "title": "[오늘의집] 도톰한 3겹 퀼팅 광폭 화장지 30m 48롤 (19,930원/무료)",
-      "shop": "오늘의집",
-      "price": "19,930원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756830",
-      "published": "2026-12-16T08:55+09:00"
-    },
-    {
-      "id": "pp-f282da7d7b",
-      "source": "뽐뿌",
-      "title": "[옥션] 춘천 가마솥 간장 매콤 찜닭 1kg+1kg (12,960원/무료)",
-      "shop": "옥션",
-      "price": "12,960원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756829",
-      "published": "2026-12-16T08:53+09:00"
-    },
-    {
-      "id": "pp-211194291f",
-      "source": "뽐뿌",
-      "title": "[네이버] 크리스마스 간식선물상자 11종/13종+증정 (네멤13,900원/무료)",
-      "shop": "네이버",
-      "price": "네멤13,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756828",
-      "published": "2026-12-16T08:26+09:00"
     }
   ]
 }
