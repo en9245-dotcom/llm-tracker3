@@ -1,10 +1,14 @@
 {
-  "updated": "2026-12-18T02:14+09:00",
+  "updated": "2026-12-18T02:51+09:00",
   "note": "",
   "errors": [
     {
-      "source": "뽐뿌",
-      "message": "no element found: line 1, column 0"
+      "source": "뉴스: MSI 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "뉴스: HP 할인",
+      "message": "HTTP Error 429: Too Many Requests"
     }
   ],
   "items": [
