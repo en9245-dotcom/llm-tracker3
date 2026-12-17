@@ -1,8 +1,96 @@
 {
-  "updated": "2026-12-17T21:21+09:00",
+  "updated": "2026-12-17T22:23+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-8fceba4f7b",
+      "source": "뽐뿌",
+      "title": "[지마켓]나가사끼짬뽕x10개우지라면x8개(12,900원/무료)",
+      "shop": "지마켓",
+      "price": "12,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757316",
+      "published": "2026-12-17T22:03+09:00"
+    },
+    {
+      "id": "pp-f9dfabc6b1",
+      "source": "뽐뿌",
+      "title": "[카카오] 예일키즈 컬러 믹스드 기모 맨투맨 (18,507원/무료)",
+      "shop": "카카오",
+      "price": "18,507원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757315",
+      "published": "2026-12-17T22:01+09:00"
+    },
+    {
+      "id": "pp-a94241a113",
+      "source": "뽐뿌",
+      "title": "[지마켓] 코몽트 후리스 하이넥 집업자켓 (6,440원/무배)",
+      "shop": "지마켓",
+      "price": "6,440원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757314",
+      "published": "2026-12-17T21:58+09:00"
+    },
+    {
+      "id": "pp-14e97f918b",
+      "source": "뽐뿌",
+      "title": "[SSG] 파라다이스 호텔 부산 씨메르, 오션스파 풀 무제한 (22만원대~)",
+      "shop": "SSG",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757313",
+      "published": "2026-12-17T21:29+09:00"
+    },
+    {
+      "id": "pp-7a0160b1f5",
+      "source": "뽐뿌",
+      "title": "[동원몰] 동원참치 150g 15캔+적립 2,600원 (28,600원/무료)",
+      "shop": "동원몰",
+      "price": "28,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757312",
+      "published": "2026-12-17T21:28+09:00"
+    },
+    {
+      "id": "pp-38a1cfbab8",
+      "source": "뽐뿌",
+      "title": "[네이버] 고급 생 다크 초콜릿+당안심 혈당 케어 저당 건강 다이어트 디저트 간식 (38,610/무료)",
+      "shop": "네이버",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757311",
+      "published": "2026-12-17T21:27+09:00"
+    },
+    {
+      "id": "pp-73e15ca9d1",
+      "source": "뽐뿌",
+      "title": "[11번가] 참기름 350ml 2병 (9,900원/무료)",
+      "shop": "11번가",
+      "price": "9,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757310",
+      "published": "2026-12-17T21:23+09:00"
+    },
+    {
+      "id": "pp-cfed4a59eb",
+      "source": "뽐뿌",
+      "title": "[GS샵] 마이녹셀 현대약품 맥주효모 로즈PDRN 브러쉬 앰플 80ml (14,900원/무료)",
+      "shop": "GS샵",
+      "price": "14,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757309",
+      "published": "2026-12-17T21:22+09:00"
+    },
     {
       "id": "pp-868ccfd910",
       "source": "뽐뿌",
@@ -1366,6 +1454,17 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757134",
       "published": "2026-12-17T10:56+09:00"
+    },
+    {
+      "id": "gn-b1c05fade5",
+      "source": "뉴스",
+      "title": "“불법사금융 싹 막는다”… 삼성화재, ‘사람 살리는 금융’ 릴레이 합류",
+      "shop": "스마트경제",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Rak05R1FTZE9DMmZfamRiVmQ0QjBKeUpzY3p2dENST2V3X19JM19LdnBhRzYwMzVvRGFDWnlUVEpTTEFvX291Q1phVGs4WnAyNUR2ZlZDdVJ5dnE5c0dmcFQ1VHNlU3NmN1V6dzRoWQ?oc=5",
+      "published": "2026-12-17T10:52+09:00"
     },
     {
       "id": "pp-26f5ca2ab5",
@@ -3203,105 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756939",
       "published": "2026-12-16T14:42+09:00"
-    },
-    {
-      "id": "pp-879de9157d",
-      "source": "뽐뿌",
-      "title": "[네이버] 폴햄 공용 튜블러 반팔티 5장 (16,910원/무배)",
-      "shop": "네이버",
-      "price": "16,910원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756938",
-      "published": "2026-12-16T14:33+09:00"
-    },
-    {
-      "id": "pp-e26478cfd4",
-      "source": "뽐뿌",
-      "title": "[카카오선물하기] 먼작귀 미니 카메라 (35,910원, 무배)",
-      "shop": "카카오선물하기",
-      "price": "35,910원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756937",
-      "published": "2026-12-16T14:31+09:00"
-    },
-    {
-      "id": "pp-18953edc40",
-      "source": "뽐뿌",
-      "title": "[네이버] 조선호텔 특제육수 포기김치 8kg (네멤 55,900원/무료)",
-      "shop": "네이버",
-      "price": "네멤 55,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756936",
-      "published": "2026-12-16T14:28+09:00"
-    },
-    {
-      "id": "pp-8a6aace62a",
-      "source": "뽐뿌",
-      "title": "[컴퓨존] Arctis Nova Pro Wireless(30대 한정) (289,600원/무배)",
-      "shop": "컴퓨존",
-      "price": "289,600원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756935",
-      "published": "2026-12-16T14:24+09:00"
-    },
-    {
-      "id": "pp-db36cbdf6f",
-      "source": "뽐뿌",
-      "title": "[신세계] 푸마 Caracal/C25K/플라이라이트 남여공용 스니커즈 운동화 4종택1 (32,760원/무료)",
-      "shop": "신세계",
-      "price": "32,760원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756934",
-      "published": "2026-12-16T14:23+09:00"
-    },
-    {
-      "id": "pp-30bd20fc31",
-      "source": "뽐뿌",
-      "title": "[11번가] 노티드 이뮨 멀티비타민 1박스+쇼핑백 (9,890원/무배)",
-      "shop": "11번가",
-      "price": "9,890원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756933",
-      "published": "2026-12-16T14:23+09:00"
-    },
-    {
-      "id": "pp-a386750f41",
-      "source": "뽐뿌",
-      "title": "[G마켓] 푸마 엠보기모 이너웨어 상하세트 (14,290원/무배)",
-      "shop": "G마켓",
-      "price": "14,290원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756932",
-      "published": "2026-12-16T14:15+09:00"
-    },
-    {
-      "id": "pp-44b4f3f409",
-      "source": "뽐뿌",
-      "title": "[G마켓] 국산 양말 10켤레 여성 6,250원 / 남성 (6,880원/무배)",
-      "shop": "G마켓",
-      "price": "6,880원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756931",
-      "published": "2026-12-16T14:13+09:00"
-    },
-    {
-      "id": "pp-c0826d2e73",
-      "source": "뽐뿌",
-      "title": "[톡딜] 피오브 몽때리 디퓨저 500ml 1+1 (14,900원 / 무료)",
-      "shop": "톡딜",
-      "price": "14,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756930",
-      "published": "2026-12-16T14:11+09:00"
     }
   ]
 }
