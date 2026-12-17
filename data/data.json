@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-18T04:08+09:00",
+  "updated": "2026-12-18T04:52+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-404c0561ba",
+      "source": "뽐뿌",
+      "title": "[스팀] Train Simulator Classic DLC 외 (무료/무료)",
+      "shop": "스팀",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757340",
+      "published": "2026-12-18T04:33+09:00"
+    },
     {
       "id": "pp-b916cbd590",
       "source": "뽐뿌",
@@ -3291,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756969",
       "published": "2026-12-16T17:04+09:00"
-    },
-    {
-      "id": "pp-2693fce80b",
-      "source": "뽐뿌",
-      "title": "[네이버] 히알루론산 수분 앰플 80ml, 2개세트 (9,900원/무배)",
-      "shop": "네이버",
-      "price": "9,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756968",
-      "published": "2026-12-16T17:03+09:00"
     }
   ]
 }
