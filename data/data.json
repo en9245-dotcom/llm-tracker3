@@ -1,8 +1,41 @@
 {
-  "updated": "2026-12-18T07:49+09:00",
+  "updated": "2026-12-18T08:46+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-deea6ebd0a",
+      "source": "뽐뿌",
+      "title": "토스",
+      "shop": "",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757345",
+      "published": "2026-12-18T08:31+09:00"
+    },
+    {
+      "id": "pp-48fca9fc9d",
+      "source": "뽐뿌",
+      "title": "[지마켓] 뚜레쥬르 홀리데이 스트로베리 퀸 28,880원 (24%)",
+      "shop": "지마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757344",
+      "published": "2026-12-18T08:25+09:00"
+    },
+    {
+      "id": "pp-e4dc9a2526",
+      "source": "뽐뿌",
+      "title": "[지마켓] 롯데 PTC 저소음 이동식 온풍기 EH-2500 (68,400원/무료)",
+      "shop": "지마켓",
+      "price": "68,400원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757343",
+      "published": "2026-12-18T08:24+09:00"
+    },
     {
       "id": "pp-0e945bd29b",
       "source": "뽐뿌",
@@ -3269,39 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756973",
       "published": "2026-12-16T17:06+09:00"
-    },
-    {
-      "id": "pp-ad760945ba",
-      "source": "뽐뿌",
-      "title": "[G마켓] 헬스브로 칼슘 마그네슘 아연 비타민D 6개월분 (11,590원/무료)",
-      "shop": "G마켓",
-      "price": "11,590원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756972",
-      "published": "2026-12-16T17:05+09:00"
-    },
-    {
-      "id": "pp-f9e92991b7",
-      "source": "뽐뿌",
-      "title": "[카카오] 제주 구좌 당근 3kg (8,640원 / 무배)",
-      "shop": "카카오",
-      "price": "8,640원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756971",
-      "published": "2026-12-16T17:05+09:00"
-    },
-    {
-      "id": "pp-7695fc68fc",
-      "source": "뽐뿌",
-      "title": "[톡딜] 두웰 보들뱀부 호텔수건 180g 7장 (27,810원~/무료)",
-      "shop": "톡딜",
-      "price": "27,810원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756970",
-      "published": "2026-12-16T17:04+09:00"
     }
   ]
 }
