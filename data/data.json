@@ -1,8 +1,90 @@
 {
-  "updated": "2026-12-18T14:44+09:00",
+  "updated": "2026-12-18T15:23+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뉴스: LG 할인",
+      "message": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "items": [
+    {
+      "id": "pp-372c85b501",
+      "source": "뽐뿌",
+      "title": "[라비킷] 분유포트, 아기 베개, 방수패드~ 64% (43,900원/무배)",
+      "shop": "라비킷",
+      "price": "43,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757442",
+      "published": "2026-12-18T15:16+09:00"
+    },
+    {
+      "id": "pp-67e43f0ac5",
+      "source": "뽐뿌",
+      "title": "[컬리] 종근당건강 락토핏 솔루션 프라임 100억 유산균,아연 60일분+쇼핑백 (22,900원/조건부무료)",
+      "shop": "컬리",
+      "price": "22,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757441",
+      "published": "2026-12-18T15:13+09:00"
+    },
+    {
+      "id": "pp-ef1487bdcc",
+      "source": "뽐뿌",
+      "title": "[네이버] 펩타이드 탄력 크림 50ml (5,990원/무배)",
+      "shop": "네이버",
+      "price": "5,990원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757440",
+      "published": "2026-12-18T15:07+09:00"
+    },
+    {
+      "id": "pp-061006af1e",
+      "source": "뽐뿌",
+      "title": "[지그재그] 메디힐 에센셜 마스크팩 30매 (22,420원/무료)",
+      "shop": "지그재그",
+      "price": "22,420원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757439",
+      "published": "2026-12-18T15:07+09:00"
+    },
+    {
+      "id": "pp-6f954e360c",
+      "source": "뽐뿌",
+      "title": "[11번가] 1++등급 냉장 갈비살 400g (46,900원/무료)",
+      "shop": "11번가",
+      "price": "46,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757438",
+      "published": "2026-12-18T15:06+09:00"
+    },
+    {
+      "id": "pp-61fa9190fe",
+      "source": "뽐뿌",
+      "title": "[지마켓] 고당도 경북 부사 사과 10kg 1박스 중대과랜덤 (18-40과) (카드16,140원/무료)",
+      "shop": "지마켓",
+      "price": "카드16,140원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757437",
+      "published": "2026-12-18T15:02+09:00"
+    },
+    {
+      "id": "pp-b2770b6176",
+      "source": "뽐뿌",
+      "title": "[29CM] 잔스포츠 슈퍼브레이크 모노크롬 블랙 (30,980원/무료)",
+      "shop": "29CM",
+      "price": "30,980원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757436",
+      "published": "2026-12-18T14:55+09:00"
+    },
     {
       "id": "pp-4de8e607b2",
       "source": "뽐뿌",
@@ -3225,83 +3307,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757072",
       "published": "2026-12-17T00:10+09:00"
-    },
-    {
-      "id": "pp-1977b63e8d",
-      "source": "뽐뿌",
-      "title": "[지마켓] 한일의료기 오브휴 워셔블 이중열선 탄소 전기요 싱글 (26,500원/무료)",
-      "shop": "지마켓",
-      "price": "26,500원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757071",
-      "published": "2026-12-17T00:10+09:00"
-    },
-    {
-      "id": "pp-9becb2dc30",
-      "source": "뽐뿌",
-      "title": "[지마켓] 신세계푸드 올반 정통 삼선 해물 누룽지탕 500g x 3팩 (17,630원/무료)",
-      "shop": "지마켓",
-      "price": "17,630원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757070",
-      "published": "2026-12-17T00:10+09:00"
-    },
-    {
-      "id": "pp-aba6a5b9f3",
-      "source": "뽐뿌",
-      "title": "[토스쇼핑] 셰프초이스 육즙가득 도톰도톰 떡갈비, 2kg(12,900원/무배)",
-      "shop": "토스쇼핑",
-      "price": "12,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757069",
-      "published": "2026-12-17T00:09+09:00"
-    },
-    {
-      "id": "pp-3e7118dc89",
-      "source": "뽐뿌",
-      "title": "[지마켓] 장평방앗간 누텔라 다크초코칩 초코설기 1kg(13,520원/무료)",
-      "shop": "지마켓",
-      "price": "13,520원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757068",
-      "published": "2026-12-17T00:09+09:00"
-    },
-    {
-      "id": "pp-f8cb3dcdea",
-      "source": "뽐뿌",
-      "title": "[네이버] 푸로포뮬라 올리브오일 발사믹식초 선물세트 외 (29,100원/3,000원)",
-      "shop": "네이버",
-      "price": "29,100원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757067",
-      "published": "2026-12-17T00:08+09:00"
-    },
-    {
-      "id": "pp-1e45ac37bf",
-      "source": "뽐뿌",
-      "title": "[네이버] 삼양라면 오리지널120g, 20개 20입 (9,850원/무료)",
-      "shop": "네이버",
-      "price": "9,850원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757066",
-      "published": "2026-12-17T00:07+09:00"
-    },
-    {
-      "id": "pp-68a3d556de",
-      "source": "뽐뿌",
-      "title": "[지마켓] 배스킨라빈스 쿼터 아이스크림 (15,920원/무료)",
-      "shop": "지마켓",
-      "price": "15,920원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757065",
-      "published": "2026-12-17T00:06+09:00"
     }
   ]
 }
