@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-20T02:33+09:00",
+  "updated": "2026-12-20T05:28+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-6658e6bf84",
+      "source": "뽐뿌",
+      "title": "[네이버] 북앤라이프 도서문화상품권 5만원권 (46,350원/무료)",
+      "shop": "네이버",
+      "price": "46,350원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757675",
+      "published": "2026-12-20T03:47+09:00"
+    },
     {
       "id": "pp-d5ae390236",
       "source": "뽐뿌",
@@ -3291,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757192",
       "published": "2026-12-17T14:34+09:00"
-    },
-    {
-      "id": "pp-ea6436fbc7",
-      "source": "뽐뿌",
-      "title": "[옥션] 제주 머리 손질 조기 1kg 18~22마리 (17,090원/무료)",
-      "shop": "옥션",
-      "price": "17,090원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757191",
-      "published": "2026-12-17T14:25+09:00"
     }
   ]
 }
