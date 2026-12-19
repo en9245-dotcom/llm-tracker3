@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-20T05:28+09:00",
+  "updated": "2026-12-20T08:23+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-239cd5fe4f",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 폰타나 콰트로치즈 크림파스타소스 430g 2병+스파게티면 1kg(9,900원/무배)",
+      "shop": "오늘의집",
+      "price": "9,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757676",
+      "published": "2026-12-20T08:17+09:00"
+    },
+    {
+      "id": "gn-d02ca86884",
+      "source": "뉴스",
+      "title": "삼성전자, UAE 정부와 '고객 확보' 맞손…현지 근로자에 최대 30% 할인",
+      "shop": "더구루",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZZ1A5TWZIeTNnYVBMenZtMlgyZG5TOU1GMnNMTnVKX0s1MC1OLXNuLUc0WE9wdWRrSjNTclVFRHRIUkZSeFJ0MEdyOEdhRlZyQjl3cTh2M0xXR0R3WUdaMUtoQQ?oc=5",
+      "published": "2026-12-20T07:45+09:00"
+    },
     {
       "id": "pp-6658e6bf84",
       "source": "뽐뿌",
@@ -673,6 +695,17 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757555",
       "published": "2026-12-19T09:34+09:00"
+    },
+    {
+      "id": "gn-8cf144827a",
+      "source": "뉴스",
+      "title": "[12/24까지]Lenovo 겨울 보너스 세일 최대 52% 할인! 기간 한정 특별 쿠폰으로 신제품까지 노릴 수 있는 추천 PC & 최저가 구매 가이드｜成田のしん@Webクリエイター",
+      "shop": "note",
+      "price": "",
+      "category": "레노버 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OMmpfVHJhSklrajJ3Tzhud2RKcWd5OWlNaUpmQ3JkZzRMTG1MaXEzQk1MbVJ4YTZ5Y1RPYU1SWE5GVlJVT21DZW1lbmNta3MtalFNZGtGVFVrZlZJRkItQVU4Yw?oc=5",
+      "published": "2026-12-19T06:00+09:00"
     },
     {
       "id": "pp-960d3ec20d",
@@ -3269,39 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757195",
       "published": "2026-12-17T15:02+09:00"
-    },
-    {
-      "id": "pp-ba1e998dd5",
-      "source": "뽐뿌",
-      "title": "[네이버] 국내산 참송이버섯 1kg 가정용 (25,000원/무료)",
-      "shop": "네이버",
-      "price": "25,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757194",
-      "published": "2026-12-17T14:59+09:00"
-    },
-    {
-      "id": "pp-da1411fbd6",
-      "source": "뽐뿌",
-      "title": "[11번가] 생선숙편 야채봉 꼬치어묵 10개입 1+1 (9,960원/무료)",
-      "shop": "11번가",
-      "price": "9,960원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757193",
-      "published": "2026-12-17T14:40+09:00"
-    },
-    {
-      "id": "pp-fb1e4ae2f7",
-      "source": "뽐뿌",
-      "title": "[sk스토아] 롤리키드 기내 반입 20인치 수화물 하드 캐리어가방 (39,800원/무료)",
-      "shop": "sk스토아",
-      "price": "39,800원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757192",
-      "published": "2026-12-17T14:34+09:00"
     }
   ]
 }
