@@ -1,8 +1,52 @@
 {
-  "updated": "2026-12-22T02:07+09:00",
+  "updated": "2026-12-22T08:38+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-a28d4aaba3",
+      "source": "뽐뿌",
+      "title": "[롯데온]스너글 초고농축 섬유유연제 2L + 탈취제 470ml+ 세탁망 증정(12,900원/무료)",
+      "shop": "롯데온",
+      "price": "12,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758110",
+      "published": "2026-12-22T08:24+09:00"
+    },
+    {
+      "id": "pp-560a7f0dd7",
+      "source": "뽐뿌",
+      "title": "[오늘의집]베베앙 물티슈 82g 골드 블랙 캡형 70매 20팩(18,800원/무료)",
+      "shop": "오늘의집",
+      "price": "18,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758109",
+      "published": "2026-12-22T08:20+09:00"
+    },
+    {
+      "id": "pp-47c9220006",
+      "source": "뽐뿌",
+      "title": "[두타온] 오미자 닭갈비 500*4개 18,000원, 26년 햅쌀 새청무 10kg 26,930원, 전라도식 포기김치 벌크 14,250원 등 다수(무배)",
+      "shop": "두타온",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758108",
+      "published": "2026-12-22T07:59+09:00"
+    },
+    {
+      "id": "pp-90ceee01f9",
+      "source": "뽐뿌",
+      "title": "[옥션] 모나리자 소프트리 미용티슈 230매 12개 (13,890원/무배)",
+      "shop": "옥션",
+      "price": "13,890원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758107",
+      "published": "2026-12-22T07:57+09:00"
+    },
     {
       "id": "pp-ae06b45600",
       "source": "뽐뿌",
@@ -3258,50 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757340",
       "published": "2026-12-18T04:33+09:00"
-    },
-    {
-      "id": "pp-b916cbd590",
-      "source": "뽐뿌",
-      "title": "[에픽게임즈] My Time at Sandrock (무료/무료)",
-      "shop": "에픽게임즈",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757339",
-      "published": "2026-12-18T01:00+09:00"
-    },
-    {
-      "id": "pp-1ec090895a",
-      "source": "뽐뿌",
-      "title": "[토스] 날아라 병아리콩 50g 10개 (9,460원/무배)",
-      "shop": "토스",
-      "price": "9,460원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757338",
-      "published": "2026-12-18T00:38+09:00"
-    },
-    {
-      "id": "pp-4bd2468981",
-      "source": "뽐뿌",
-      "title": "[옥션] 참맛나 참기름 350ml x 2병 (12,990원/무료)",
-      "shop": "옥션",
-      "price": "12,990원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757337",
-      "published": "2026-12-18T00:29+09:00"
-    },
-    {
-      "id": "pp-c00d20287f",
-      "source": "뽐뿌",
-      "title": "[11번가] 국내산 경북 부사사과 4kg (30과내외) (9,950원/무료)",
-      "shop": "11번가",
-      "price": "9,950원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757336",
-      "published": "2026-12-18T00:26+09:00"
     }
   ]
 }
