@@ -1,17 +1,22 @@
 {
-  "updated": "2026-12-21T10:20+09:00",
+  "updated": "2026-12-21T16:23+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
     {
-      "id": "gn-c1c96aaebd",
+      "id": "gn-e5f57ad91c",
       "source": "뉴스",
       "title": "LG유플러스·쑥쑥찰칵, 1월 10일까지 20% 할인·무료 요금제 이벤트",
       "shop": "스페셜타임스",
       "price": "",
       "category": "LG 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zV3VHUmxZV2VoeUZ2Zks3VGREdWJocXhKWHpMT3ZGWkY0M0V3dzc0RFE0dEl1TUt5UU1seWhuU1dSZDFKNW9MN1V4emIyNWE2QlVCaUpuZGtBXzZvWF82TVlKRWpWUUhLWS15Q1JHa2lLUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UTUdOa0hUNjdNVGxuckRiNmpTRWkybjhnSllKTlp3WXU2ZFVmZnJjV2NrZHAzODk4aFN0dDBVUi1PdjBpakt6U3FZZ0VhdGZTVmlVSklDNkZVM2Z2WF92cVlpNmQzWWpfUDR0bkp0TThCS2s?oc=5",
       "published": "2026-12-21T10:09+09:00"
     },
     {
@@ -114,17 +119,6 @@
       "published": "2026-12-21T09:52+09:00"
     },
     {
-      "id": "pp-8ef8f3dab6",
-      "source": "뽐뿌",
-      "title": "[sk스토아] 삼립 호빵네빵 12입 1박스+단팥호빵 1입 증정 (12,510원/무료)",
-      "shop": "sk스토아",
-      "price": "12,510원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757845",
-      "published": "2026-12-21T09:45+09:00"
-    },
-    {
       "id": "gn-20b01fda9d",
       "source": "뉴스",
       "title": "SKT, 연말 맞이 T멤버십 할인 혜택 제공",
@@ -133,6 +127,17 @@
       "category": "삼성 할인",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91U1dFQmk5blVZa0d5VXpHandXUWZnWklkQzRlWmt2V0lFSl9UMWQ2Smd0ZGpRSTlMUXRsdXNLUjNxdk12ajhvS2pnb3p6TzVjZE4zdS1vWFVCeWZoZlJMdll0VkYxTFh0NVozamppSQ?oc=5",
+      "published": "2026-12-21T09:45+09:00"
+    },
+    {
+      "id": "pp-8ef8f3dab6",
+      "source": "뽐뿌",
+      "title": "[sk스토아] 삼립 호빵네빵 12입 1박스+단팥호빵 1입 증정 (12,510원/무료)",
+      "shop": "sk스토아",
+      "price": "12,510원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757845",
       "published": "2026-12-21T09:45+09:00"
     },
     {
@@ -878,7 +883,7 @@
       "title": "[최대 58% 할인]HP 연말 대감사제 2026! 연내 배송이 가능한 개인용 추천 PC 베스트셀러 6선",
       "shop": "note",
       "price": "",
-      "category": "HP 할인",
+      "category": "데스크탑 할인",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJbFZYNTh0V0tsV1AxaGVGVnp4Q1NOXzJJY3pUX0xLR3k1eFJUQzVwUWROeV9OMnJvTFdnV3NlRWtfQTFEM3k3VDBQd0t2c21UWjNURmwwM29YMXVTRENfMVpfMA?oc=5",
       "published": "2026-12-20T10:24+09:00"
