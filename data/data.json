@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T02:37+09:00",
+  "updated": "2026-12-24T07:16+09:00",
   "note": "",
   "errors": [],
   "items": [
@@ -255,6 +255,17 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758577",
       "published": "2026-12-23T19:19+09:00"
+    },
+    {
+      "id": "gn-bc38e16731",
+      "source": "뉴스",
+      "title": "연말을 맞아 삼성 갤럭시 탭 최고의 할인 혜택을 확인하세요",
+      "shop": "Vietnam.vn",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LYzU2VnhlY2JheW50MFo1WTlJaU5oOUV4c3ZMYURfOUZKY21OcDhsMzBTVUZxNU51YjRSZnNwWHVKMHdtRjJyQkxZOGhTM05scGN0ZDVNb0FMZU9qY3Z4NGpLZmk0YkFCSGl6SDduTUlEUzFRSlVfVA?oc=5",
+      "published": "2026-12-23T19:11+09:00"
     },
     {
       "id": "pp-860680c5ee",
@@ -3291,17 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757447",
       "published": "2026-12-18T16:01+09:00"
-    },
-    {
-      "id": "pp-9a3a6e7b1c",
-      "source": "뽐뿌",
-      "title": "[스팀] 바둑 (6,300원/무료)",
-      "shop": "스팀",
-      "price": "6,300원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757446",
-      "published": "2026-12-18T15:53+09:00"
     }
   ]
 }
