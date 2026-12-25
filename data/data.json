@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:52+09:00",
+  "updated": "2026-12-26T06:30+09:00",
   "note": "",
   "errors": [
     {
@@ -1056,7 +1056,7 @@
     {
       "id": "gn-bc38e16731",
       "source": "뉴스",
-      "title": "연말을 맞아 삼성 갤럭시 탭 최고의 할인 혜택을 확인하세요",
+      "title": "연말 삼성 갤럭시 탭 최고 할인 상품",
       "shop": "Vietnam.vn",
       "price": "",
       "category": "삼성 할인",
@@ -2108,6 +2108,17 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZNXBMUWZ1RFNScTlJbDAwOHFPb2VjWUFLdlNtTnVBMExzeWUzQklfRUhIaE42V0hZSk9vbFRkWHA1NlZxTi16LXpLcU9sbkN0OVM5MEV6NzJzZ2ZVYkI2OERZVXFiOUN0NVVRWA?oc=5",
       "published": "2026-12-21T17:50+09:00"
+    },
+    {
+      "id": "gn-d7d5515cd5",
+      "source": "뉴스",
+      "title": "최대 88%, 아크시스템웍스 연말연시 할인 시작",
+      "shop": "게임메카",
+      "price": "",
+      "category": "기가바이트 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12OGJIR291OHZSR0dBNnlKd2NGcnVvWUhwX1Uxd1plYjc2aXI0ZWlfQ05OVE91Qlc3NFpmOU0xdzY1U3JKYWowWDlGQVVxNUk5dHk4Qzg5SFPSAVtBVV95cUxPNnRNYVlSSHV4LXkwQjktUmFlY0lQNnYtd1lpQjhOSUVmUGNTeDRQazRqTzBIRXBnS1djTHE1U25HOTl5M0dmT1hzdXdmUW56bWlBUTBkTUJFdkRr?oc=5",
+      "published": "2026-12-21T14:15+09:00"
     },
     {
       "id": "gn-e5f57ad91c",
@@ -3296,17 +3307,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757649",
       "published": "2026-12-19T20:59+09:00"
-    },
-    {
-      "id": "pp-ee71f8358f",
-      "source": "뽐뿌",
-      "title": "[네이버]수제 쇼콜라 롤케잌 (10,610/무배)",
-      "shop": "네이버",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757648",
-      "published": "2026-12-19T20:57+09:00"
     }
   ]
 }
