@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-25T10:54+09:00",
+  "updated": "2026-12-25T17:52+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
+    {
+      "id": "gn-8a2255088b",
+      "source": "뉴스",
+      "title": "알뜰폰 사용자도 인터넷 결합할인 받을 수 있을까… 기가요, SK·KT·LG 인터넷가입 조건과 통신비 절약 방법 분석",
+      "shop": "뉴스N연합",
+      "price": "",
+      "category": "LG 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Vb0ZWdGhRZWs3czNTRVZPOXA1Y1N2WlE5NDBLeGtPX0pQWFRJcU5vZ0RSRFNTak5teVJSZHZGNklScEFBMlFEdXFB?oc=5",
+      "published": "2026-12-25T11:15+09:00"
+    },
     {
       "id": "pp-4ac1b4808b",
       "source": "뽐뿌",
@@ -574,17 +590,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDV1VWaFhWRllxcnNlS2tUaEd4QnpiYnA3SFBzX2d5ay1HclpSalpScENOVXotcTBKSjFWX2c1TWVXTWRfaGJTUDRQZzQ1V0h0dlc1RkY5YlVlUmVFXzBWNDhCa0VSMW5MUkJPcGVmUQ?oc=5",
       "published": "2026-12-24T16:33+09:00"
-    },
-    {
-      "id": "gn-f9f0e12e14",
-      "source": "뉴스",
-      "title": "알뜰폰 사용자도 인터넷 결합할인 받을 수 있을까… 기가요, SK·KT·LG 인터넷가입 조건과 통신비 절약 방법 분석",
-      "shop": "유스연합",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BakFqRWxMN3NyRVZqdGVRUzZmRmZqTHQtM0NsYUJ2SXNFbkpmY3RGaVJCVG55SnB3OElueGdmQndIVlk3M1o3aUkwUHZWNHFWQzNV?oc=5",
-      "published": "2026-12-24T13:56+09:00"
     },
     {
       "id": "gn-5cbcccf591",
