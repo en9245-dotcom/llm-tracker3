@@ -1,8 +1,30 @@
 {
-  "updated": "2026-12-27T04:02+09:00",
+  "updated": "2026-12-27T07:42+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-8735153431",
+      "source": "뽐뿌",
+      "title": "[네이버] 퀘이커 오트 그래놀라 + 골든넛츠 클래식 오트 시리얼 2개 (9,900원 / 무료배송)",
+      "shop": "네이버",
+      "price": "9,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759078",
+      "published": "2026-12-27T04:51+09:00"
+    },
+    {
+      "id": "pp-cad42f4db7",
+      "source": "뽐뿌",
+      "title": "[카카오] BHC 콰삭킹+뿌링치즈볼+코카-콜라제로1.25L (21,500원/교환권)",
+      "shop": "카카오",
+      "price": "21,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759077",
+      "published": "2026-12-27T04:04+09:00"
+    },
     {
       "id": "pp-c0a35e8e14",
       "source": "뽐뿌",
@@ -3280,28 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757803",
       "published": "2026-12-20T21:01+09:00"
-    },
-    {
-      "id": "pp-7152e2f042",
-      "source": "뽐뿌",
-      "title": "[네이버] 콜라겐 리턴 크림 50ml (5,990원/무배)",
-      "shop": "네이버",
-      "price": "5,990원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757802",
-      "published": "2026-12-20T20:59+09:00"
-    },
-    {
-      "id": "pp-ca8cea42f0",
-      "source": "뽐뿌",
-      "title": "[자사몰] 메트로시티 클리어런스 카드지갑 바디백 외 할인 (다양/무료)",
-      "shop": "자사몰",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757801",
-      "published": "2026-12-20T20:58+09:00"
     }
   ]
 }
