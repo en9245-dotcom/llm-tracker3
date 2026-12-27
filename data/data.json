@@ -1,8 +1,52 @@
 {
-  "updated": "2026-12-28T00:42+09:00",
+  "updated": "2026-12-28T05:08+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-386d838553",
+      "source": "뽐뿌",
+      "title": "[네이버] 돼지갈비 맛 양념구이 왕십리 칼집 돼지 왕구이 1kg (9,900원/무료)",
+      "shop": "네이버",
+      "price": "9,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759210",
+      "published": "2026-12-28T04:59+09:00"
+    },
+    {
+      "id": "pp-1b6c6039a2",
+      "source": "뽐뿌",
+      "title": "[종근당건강몰]아임비타 멀티비타민 이뮨샷 52병 외 삼성카드 모니모링크(53,196원/무료)",
+      "shop": "종근당건강몰",
+      "price": "53,196원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759209",
+      "published": "2026-12-28T01:35+09:00"
+    },
+    {
+      "id": "pp-b86f374501",
+      "source": "뽐뿌",
+      "title": "[에픽게임즈] 모뉴먼트 밸리 3 (무료/무료)",
+      "shop": "에픽게임즈",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759208",
+      "published": "2026-12-28T01:00+09:00"
+    },
+    {
+      "id": "pp-6dedca1687",
+      "source": "뽐뿌",
+      "title": "[롯데온] [딜크릿] 풀무원 샘물 생수 2L X 12병 (4,990원/무료)",
+      "shop": "롯데온",
+      "price": "4,990원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759207",
+      "published": "2026-12-28T00:46+09:00"
+    },
     {
       "id": "pp-831951ed9a",
       "source": "뽐뿌",
@@ -26,17 +70,6 @@
       "published": "2026-12-28T00:32+09:00"
     },
     {
-      "id": "pp-beb0af5c20",
-      "source": "뽐뿌",
-      "title": "[네이버] 물티슈 저자극 엠보 유아용 대용량 20팩 80매 캡형 (17,910원/무료)",
-      "shop": "네이버",
-      "price": "17,910원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759204",
-      "published": "2026-12-28T00:31+09:00"
-    },
-    {
       "id": "pp-eccee17453",
       "source": "뽐뿌",
       "title": "[G마켓] 산아푸드 구워먹는 모짜렐라치즈 400g 2개 (16,020원 / 무료)",
@@ -45,6 +78,17 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759203",
+      "published": "2026-12-28T00:31+09:00"
+    },
+    {
+      "id": "pp-beb0af5c20",
+      "source": "뽐뿌",
+      "title": "[네이버] 물티슈 저자극 엠보 유아용 대용량 20팩 80매 캡형 (17,910원/무료)",
+      "shop": "네이버",
+      "price": "17,910원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759204",
       "published": "2026-12-28T00:31+09:00"
     },
     {
@@ -3258,50 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758097",
       "published": "2026-12-22T00:27+09:00"
-    },
-    {
-      "id": "pp-352155b59f",
-      "source": "뽐뿌",
-      "title": "[네이버] 조선호텔 특제육수 포기김치 4kg (29,800원/무료)",
-      "shop": "네이버",
-      "price": "29,800원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758096",
-      "published": "2026-12-22T00:25+09:00"
-    },
-    {
-      "id": "pp-6952909298",
-      "source": "뽐뿌",
-      "title": "[G마켓] 고당도 프리미엄 바나나 3수 3~4kg (8,650원/무료)",
-      "shop": "G마켓",
-      "price": "8,650원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758095",
-      "published": "2026-12-22T00:20+09:00"
-    },
-    {
-      "id": "pp-4869766bc8",
-      "source": "뽐뿌",
-      "title": "[옥션] 슈퍼 비타민C 3000 100포 x 3박스 (22,900원/무료)",
-      "shop": "옥션",
-      "price": "22,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758094",
-      "published": "2026-12-22T00:16+09:00"
-    },
-    {
-      "id": "pp-ed1ac7b4c7",
-      "source": "뽐뿌",
-      "title": "[킴스클럽] 애슐리 홈파티 세트 (투움바빠네+원팩감바스+바질크림뇨끼+그릴드 폭립500g) (31,900원/무료)",
-      "shop": "킴스클럽",
-      "price": "31,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758093",
-      "published": "2026-12-22T00:15+09:00"
     }
   ]
 }
