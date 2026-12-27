@@ -1,8 +1,85 @@
 {
-  "updated": "2026-12-28T05:08+09:00",
+  "updated": "2026-12-28T08:59+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-3da4c8b351",
+      "source": "뽐뿌",
+      "title": "[지마켓] 13브릭스 이상 제주 레드향 2kg (16,470원/무료배송)",
+      "shop": "지마켓",
+      "price": "16,470원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759212",
+      "published": "2026-12-28T08:48+09:00"
+    },
+    {
+      "id": "pp-045c96507d",
+      "source": "뽐뿌",
+      "title": "[토스] 산과들에 윤서의 달밤, 30g, 20봉 (9,900원/무료)",
+      "shop": "토스",
+      "price": "9,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759211",
+      "published": "2026-12-28T08:35+09:00"
+    },
+    {
+      "id": "gn-421bed39d1",
+      "source": "뉴스",
+      "title": "삼성전자 세일 페스타 1월 1일 시작…가전에서 스마트폰까지",
+      "shop": "PRESS9",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85UWxfdWZxcGN3bGtvMFNjUEN6eldLQVI4cXVENzlNbHdCVXhIUkVncWNaa2RVY1F5bHlmckxZTDhzek9MajlMWjZhSDJXSlZ5QllGZlJweTFHVU0tS2ZRdDdyVDdYZw?oc=5",
+      "published": "2026-12-28T08:32+09:00"
+    },
+    {
+      "id": "gn-a74ff2367c",
+      "source": "뉴스",
+      "title": "[온체인 주식선물] 삼성전자, 정규장 종가보다 2.25% 할인",
+      "shop": "토큰포스트",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95STFJZHlCenpLVnlZZWJRYkNQNGExaXFLQUFqSm5xS3ZvbURKS3FwaU1aVnl3Zmt3YnpxTV9lb1JnVmV5M3dpbjdPczgyQ3BqcUtwVHZnUTLSAV5BVV95cUxPQWl5RElxdUswSl9yc3hORDU5U2tOUGo5N3VHRGVTSFBBZ0FwOGJQTzRZSjBjdnB3T3VOc0FUZzNTS0c5RmhnSEM0QzBVaEpTWm95TWJjVmZBbEJYWExR?oc=5",
+      "published": "2026-12-28T08:30+09:00"
+    },
+    {
+      "id": "gn-72233b2bb7",
+      "source": "뉴스",
+      "title": "\"최대 700만원 할인받자\"...삼성전자, 새해부터 '세일 페스타' 진행",
+      "shop": "핀포인트뉴스",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oa3BrdjNwUnliVVMzaVZfekhFT3J4c2N3cDRxaXdTcXB4cG9VRTZHaFlUbERMWUR4TGR5Ym1CcUxpZkJERFQ4MDZjQ1d0VzlzVmhiTGJqa1VJQ1lTNVpQVC1Hal9BV1RnclVXN1YyTUJMR2M?oc=5",
+      "published": "2026-12-28T08:25+09:00"
+    },
+    {
+      "id": "gn-687a539905",
+      "source": "뉴스",
+      "title": "삼성전자, ‘2027 세일 페스타’ 개막",
+      "shop": "부산일보",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tLTRiNENwcFd6Y0Nzb2RfQ0tUbm1aZVJwMGFxdlEtX0lTamFiaW12Ymo5YV9aZmxCSU5seDh3NEdIWDlXdDRfbEJXeDN2SEF4WFQ1cWdXUW1DM0ptOURMRWJWMTQ5OHVHeVBVd1FjQ0pfQ29V?oc=5",
+      "published": "2026-12-28T08:22+09:00"
+    },
+    {
+      "id": "gn-549dfecde6",
+      "source": "뉴스",
+      "title": "삼성전자, 삼세페서 스마트폰 포함 23개 품목 할인 진행",
+      "shop": "데일리바이트",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZEVtSDZmVC1GeE5VbUJpWUlxY3haMnVxdGxQUTc4ci16WkRkaFk2WHNJaDlka0F4N0FvbWpSamRocVJSOU1aY29IRDczQnNmRlpNUTQxQzhTQmxEYnJ2TnVQUWxvVWNCM0xTczlKMG1ObUNMV1VuWkZKdVMwaDZEZmdieGNRNGx0cGF1OHZ6Q0JwQWs1ZVE?oc=5",
+      "published": "2026-12-28T08:19+09:00"
+    },
     {
       "id": "pp-386d838553",
       "source": "뽐뿌",
@@ -541,17 +618,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759086",
       "published": "2026-12-27T09:20+09:00"
-    },
-    {
-      "id": "gn-f52ea7b54f",
-      "source": "뉴스",
-      "title": "[온체인 주식선물] 삼성전자, 정규장 종가보다 2.33% 할인",
-      "shop": "토큰포스트",
-      "price": "",
-      "category": "삼성 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41emptOHlQSGNTYXVXMkVHTFVhbUFWTl9WUnVySEZ5ZS1aRWRXTWt2c2VoSFFUQWhsRHBiRkdmRDRqeFRNdVRxZzlYS0g2ZFFweHFrMUZoaUrSAV5BVV95cUxNaDVkLTd4aWZhMUZnalhiMUg5R3hJRXhRM3NSU1JzODZjVjJDQlZtY3pTaHZXdXVQRDVwTmlUQzN1V015UDdzelp5VjBTN0h6LU9HaWNLOHRJTmdlTXhB?oc=5",
-      "published": "2026-12-27T08:30+09:00"
     },
     {
       "id": "pp-8735153431",
@@ -3236,72 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758103",
       "published": "2026-12-22T01:01+09:00"
-    },
-    {
-      "id": "pp-8b834329b3",
-      "source": "뽐뿌",
-      "title": "[네이버스토어] 통영할매 홍가리비 3kg 제철 조개 가리비 구이 [원산지:국산(경상남도)] (9900/무료)",
-      "shop": "네이버스토어",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758102",
-      "published": "2026-12-22T00:53+09:00"
-    },
-    {
-      "id": "pp-2f7db4cdbb",
-      "source": "뽐뿌",
-      "title": "[톡딜] 크리스마스 머그컵 338ml 실리콘 뚜껑 트리/산타 (9,900원/무배)",
-      "shop": "톡딜",
-      "price": "9,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758101",
-      "published": "2026-12-22T00:38+09:00"
-    },
-    {
-      "id": "pp-433bded0f0",
-      "source": "뽐뿌",
-      "title": "[롯데온] 투뿔 1++등급 국내산 한우 갈비살 400g 구이용 (47,410원/무료)",
-      "shop": "롯데온",
-      "price": "47,410원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758100",
-      "published": "2026-12-22T00:36+09:00"
-    },
-    {
-      "id": "pp-a2b8c444b9",
-      "source": "뽐뿌",
-      "title": "[11번가] 유아동 내복 / 모달기모 실내복 (4,720원~/3벌무배)",
-      "shop": "11번가",
-      "price": "4,720원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758099",
-      "published": "2026-12-22T00:30+09:00"
-    },
-    {
-      "id": "pp-57b83ea08b",
-      "source": "뽐뿌",
-      "title": "[지마켓] 국내산 깻잎김치 500g (10,240원/무배)",
-      "shop": "지마켓",
-      "price": "10,240원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758098",
-      "published": "2026-12-22T00:29+09:00"
-    },
-    {
-      "id": "pp-3016144631",
-      "source": "뽐뿌",
-      "title": "[오늘의집] 잘풀리는집 키친타월 150매 x 12롤 x 2팩 총 24롤 (11,970원/무배)",
-      "shop": "오늘의집",
-      "price": "11,970원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758097",
-      "published": "2026-12-22T00:27+09:00"
     }
   ]
 }
