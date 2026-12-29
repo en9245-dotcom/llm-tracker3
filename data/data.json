@@ -1,8 +1,96 @@
 {
-  "updated": "2026-12-29T01:15+09:00",
+  "updated": "2026-12-29T09:38+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-8f11e460fd",
+      "source": "뽐뿌",
+      "title": "[G마켓] 냉동 삼겹살 구이용/수육용 3kg (27,200원/무료)",
+      "shop": "G마켓",
+      "price": "27,200원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759428",
+      "published": "2026-12-29T09:33+09:00"
+    },
+    {
+      "id": "pp-a420dd50d8",
+      "source": "뽐뿌",
+      "title": "[SSG] 메가MGC커피 인기메뉴 20% 할인(1,600원/무료)",
+      "shop": "SSG",
+      "price": "1,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759427",
+      "published": "2026-12-29T09:20+09:00"
+    },
+    {
+      "id": "pp-f0ca112b21",
+      "source": "뽐뿌",
+      "title": "[네이버] 프레티 립슬리핑마스크 립밤 15g 3+3개 (13,500원/무배)",
+      "shop": "네이버",
+      "price": "13,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759426",
+      "published": "2026-12-29T09:14+09:00"
+    },
+    {
+      "id": "pp-d62ec772f3",
+      "source": "뽐뿌",
+      "title": "[G마켓] 단백질 쉐이크 대용량 600g 3종 (15,340/무료)",
+      "shop": "G마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759425",
+      "published": "2026-12-29T09:11+09:00"
+    },
+    {
+      "id": "pp-8d749ca736",
+      "source": "뽐뿌",
+      "title": "[카카오] 멍석말이 돈구이 돼지갈비 3kg (25,900/무료)",
+      "shop": "카카오",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759424",
+      "published": "2026-12-29T09:08+09:00"
+    },
+    {
+      "id": "pp-732ab58e90",
+      "source": "뽐뿌",
+      "title": "[G마켓] 국내생산 대용량 군인 핫팩 160g 50개 (16,350원/무배)",
+      "shop": "G마켓",
+      "price": "16,350원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759423",
+      "published": "2026-12-29T08:59+09:00"
+    },
+    {
+      "id": "pp-904188f4c6",
+      "source": "뽐뿌",
+      "title": "[농심몰]신라면 120g 40개 1박스(24,315원/무료)",
+      "shop": "농심몰",
+      "price": "24,315원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759421",
+      "published": "2026-12-29T05:49+09:00"
+    },
+    {
+      "id": "pp-45669e20a9",
+      "source": "뽐뿌",
+      "title": "[카카오] 제주 서귀포 레드향 로얄과 2kg (15,700원 / 무료)",
+      "shop": "카카오",
+      "price": "15,700원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759420",
+      "published": "2026-12-29T01:14+09:00"
+    },
     {
       "id": "pp-11ada0639f",
       "source": "뽐뿌",
@@ -488,6 +576,17 @@
       "published": "2026-12-28T10:11+09:00"
     },
     {
+      "id": "gn-2b70418ea9",
+      "source": "뉴스",
+      "title": "삼성전자, 새해 벽두부터 ‘세일 페스타’ 포문…갤럭시도 첫 포함, 최대 700만원 할인",
+      "shop": "CEO스코어데일리",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DQmpWcTFTTDE1dzd6SGhObTVTaThTOUV1dGV3Q2IzSEJrdTBhTVJianBtZFpqcEhlRWh0OHNTYkI0cl9WRW0zTnpqWUNpODFocUxFUDRXYUI4a3hQOVduUlVoOGhkb3Bh?oc=5",
+      "published": "2026-12-28T10:04+09:00"
+    },
+    {
       "id": "gn-35aa2003aa",
       "source": "뉴스",
       "title": "삼성전자, 새해 맞이 대규모 할인…소상공인 B2B고객까지",
@@ -552,6 +651,17 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VelRrWGl1bVpZeDVnZTJvSmxlRE1nSGtTaERTMVhBWDdtNUpVbnhQUWl4SmxkVnA2MDFsTGQ1NzBBOC00VjI0U0lzNnU2dGxveEJNS2RSM3kwNGRXZWluQW5ZRnJRaUJwSDZES1oxONIBc0FVX3lxTE9zOHA5bDBrZmVOaXgzZ2xUQUM5ckFfal9tUFNwSUE0T2swcU11U0RDUTdoYnNKUzl1YlY3MnRULVpFYnlOT1Qwc2xjZTJxalhPeHhfOW5EOFJkdFdpR01KaUtOekFFdUpPczVtck9aTzkwdUE?oc=5",
       "published": "2026-12-28T08:46+09:00"
+    },
+    {
+      "id": "gn-a584892a07",
+      "source": "뉴스",
+      "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
+      "shop": "연합뉴스",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EUDlQZVROSUFJSXBjalJrNHNEYlh0S2JPZktQZlYyYTJWVG9VWjc2cEpPR1JaVkxxeW9hd1F2ZV9NSmh3UElkeEFTQms2Y1ZNUW5GSS10WTM2RTjSAWBBVV95cUxOVFNrRDJoSktJTjM5Y0NaOHR1QUYtU21pNVpwVjFlY200alR4VlZBMnRfd01ZbjFhcmNpajhkZW93RHNUcEdkdGRuNTFhcW1xSUlXNjZoTk92NE5EOXdlV2w?oc=5",
+      "published": "2026-12-28T08:39+09:00"
     },
     {
       "id": "pp-045c96507d",
@@ -3192,116 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758453",
       "published": "2026-12-23T11:34+09:00"
-    },
-    {
-      "id": "pp-2678a1117a",
-      "source": "뽐뿌",
-      "title": "[지마켓] 정품 찰 토마토 5kg 5번/소과 (14,880원/무료)",
-      "shop": "지마켓",
-      "price": "14,880원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758452",
-      "published": "2026-12-23T11:28+09:00"
-    },
-    {
-      "id": "pp-e5db88b284",
-      "source": "뽐뿌",
-      "title": "[네이버] 사업자만 가능 / 코스트코 커클랜드 프리미엄 3겹화장지 40m x 30롤 두루마리휴지 (24,930원/무료)",
-      "shop": "네이버",
-      "price": "24,930원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758451",
-      "published": "2026-12-23T11:27+09:00"
-    },
-    {
-      "id": "pp-31a9a60b99",
-      "source": "뽐뿌",
-      "title": "[11번가]크리넥스 3겹 데코앤소프트 37m 24롤 3팩 (43,900원/무료)",
-      "shop": "11번가",
-      "price": "43,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758450",
-      "published": "2026-12-23T11:27+09:00"
-    },
-    {
-      "id": "pp-9bca939d49",
-      "source": "뽐뿌",
-      "title": "[지마겟] 영진약품 황금 쌍화골드 100ml 50병(21,420/무료)",
-      "shop": "지마겟",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758393",
-      "published": "2026-12-23T08:10+09:00"
-    },
-    {
-      "id": "pp-228d73c3fa",
-      "source": "뽐뿌",
-      "title": "[지마켓] 1+1 국산 멀티탭 2구/3구/4구/5구/6구 (10,360원~/무료)",
-      "shop": "지마켓",
-      "price": "10,360원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758392",
-      "published": "2026-12-23T07:53+09:00"
-    },
-    {
-      "id": "pp-eed6ff5459",
-      "source": "뽐뿌",
-      "title": "[지마켓] 광동 헛개차 무라벨 1.5L 12입. 13810원 무배",
-      "shop": "지마켓",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758391",
-      "published": "2026-12-23T07:05+09:00"
-    },
-    {
-      "id": "pp-51b5505941",
-      "source": "뽐뿌",
-      "title": "[쿠팡] 쿠팡을 추천합니다!이니스프리 에너지 마스크 스페셜 10종 x 2p 세트 8,900원 (무배)",
-      "shop": "쿠팡",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758390",
-      "published": "2026-12-23T05:17+09:00"
-    },
-    {
-      "id": "pp-6455228476",
-      "source": "뽐뿌",
-      "title": "[네이버] 로아커 웨하스 바닐라 9개입 (11,900원 / 무료)",
-      "shop": "네이버",
-      "price": "11,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758389",
-      "published": "2026-12-23T05:03+09:00"
-    },
-    {
-      "id": "pp-06feb097a3",
-      "source": "뽐뿌",
-      "title": "[네이버] 놀부 부대찌개 600g (4,990원/무료)",
-      "shop": "네이버",
-      "price": "4,990원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758388",
-      "published": "2026-12-23T01:16+09:00"
-    },
-    {
-      "id": "pp-ac684e4528",
-      "source": "뽐뿌",
-      "title": "[네이버] 우르오스 페이스워시 100ml 2개 8,900원 무배",
-      "shop": "네이버",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758387",
-      "published": "2026-12-23T01:09+09:00"
     }
   ]
 }
