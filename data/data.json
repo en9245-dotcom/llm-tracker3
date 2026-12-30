@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-30T18:56+09:00",
+  "updated": "2026-12-31T02:34+09:00",
   "note": "",
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
+    {
+      "id": "gn-d0ec94362d",
+      "source": "뉴스",
+      "title": "한 구매자가 AMD 라이젠 AI 7 350 프로세서와 32GB RAM을 탑재한 ASUS 젠북 14 OLED 노트북을 500달러 할인된 가격에 구매했습니다.",
+      "shop": "GameGPU",
+      "price": "",
+      "category": "ASUS 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFA0a0dMM082R2dBVFBlcE9oekZubkVHUzNFYW1zdkhYZXJldW84dEpqLVZreVZBaXV4cFZ5enpJOWZCZ3R4dXRrLTJfYWpiX2V0LUQ1bjkxcFZiWmY3UXJDUzVDcm0wUGllVmxxMzBQM1duX2ZTU3p3X0d2aVdWNFhFZlIwdloyX2ZfZFNxSjM3cDZUNEpzc1hBT3N3cnc1N0RhLU5oeDFHUktoLUd6T256VDNBQUhYc1cw?oc=5",
+      "published": "2026-12-30T22:46+09:00"
+    },
     {
       "id": "pp-ab90f2a39f",
       "source": "뽐뿌",
@@ -378,6 +394,17 @@
       "published": "2026-12-30T10:30+09:00"
     },
     {
+      "id": "gn-4eaa0be2b1",
+      "source": "뉴스",
+      "title": "알뜰폰 이용자 인터넷가입, KT·SK·LG 결합할인은 누구에게 적용될까?",
+      "shop": "뉴스N연합",
+      "price": "",
+      "category": "LG 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE80QXB4dHFhdzE5bFYzRWF1Yk5SVkFPWER3U3daeXhYODZwNDg0U19zRWVnbVUwa19zNWEyUUFsZlNiY0drSXI3Nnp3?oc=5",
+      "published": "2026-12-30T10:24+09:00"
+    },
+    {
       "id": "gn-418804d661",
       "source": "뉴스",
       "title": "롯데하이마트, 새해 가전 할인전···갤럭시Z폴드8 107만원",
@@ -442,17 +469,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
       "published": "2026-12-30T09:27+09:00"
-    },
-    {
-      "id": "gn-30bfaa0aee",
-      "source": "뉴스",
-      "title": "알뜰폰 이용자 인터넷가입, KT·SK·LG 결합할인은 누구에게 적용될까?",
-      "shop": "유스연합",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IZldla2xBRzVJd185TXg3NGdmU2l0X3VxUTVmZWlEUEVJMlp2RWh6Q19xZEVFaGVnU0dOUWdOaXJFNHlWQmp6Qmp0b2wxaDZfUkRz?oc=5",
-      "published": "2026-12-30T09:22+09:00"
     },
     {
       "id": "gn-7e3329a311",
@@ -3291,17 +3307,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758851",
       "published": "2026-12-25T09:46+09:00"
-    },
-    {
-      "id": "pp-708ab13bcc",
-      "source": "뽐뿌",
-      "title": "[신세계몰] 삼성전자 갤럭시 A57 5G 글로벌판 128G (삼성카드 497,000원/무료배송)",
-      "shop": "신세계몰",
-      "price": "삼성카드 497,000원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758850",
-      "published": "2026-12-25T09:40+09:00"
     }
   ]
 }
