@@ -1,8 +1,118 @@
 {
-  "updated": "2027-01-01T03:57+09:00",
+  "updated": "2027-01-01T09:15+09:00",
   "note": "",
   "errors": [],
   "items": [
+    {
+      "id": "pp-d21962dcb9",
+      "source": "뽐뿌",
+      "title": "[지마켓] 국내산 시나노골드 쥬스용 10kg (17,100원/무료)",
+      "shop": "지마켓",
+      "price": "17,100원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759944",
+      "published": "2027-01-01T09:09+09:00"
+    },
+    {
+      "id": "pp-a9eb5c7b3a",
+      "source": "뽐뿌",
+      "title": "[지마켓]백미 상등급 영호진미10kg(26,720/무료)",
+      "shop": "지마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759943",
+      "published": "2027-01-01T09:01+09:00"
+    },
+    {
+      "id": "pp-51ffa6da27",
+      "source": "뽐뿌",
+      "title": "[롯데온] CJ푸드빌 통합 기프트카드 3만원권 (25,650원/무료)",
+      "shop": "롯데온",
+      "price": "25,650원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759942",
+      "published": "2027-01-01T08:47+09:00"
+    },
+    {
+      "id": "pp-012cbbb23d",
+      "source": "뽐뿌",
+      "title": "[지마켓] 나린뜰 원주 전주희님의 구운계란 2판 60알. 13210원 무배",
+      "shop": "지마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759941",
+      "published": "2027-01-01T08:40+09:00"
+    },
+    {
+      "id": "gn-363efb66bf",
+      "source": "뉴스",
+      "title": "中 선전, 6000위안 넘는 스마트폰만 지원…삼성 갤럭시 할인 셈법 바뀐다",
+      "shop": "글로벌이코노믹",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRGRad1I3aUlaSlVJVTBWMzRscXRBZWZlV0YyRGVLcDFyR2RHUThLcVloV01ZZ01KWGhiUGNmdkpZSzcyNFZXN0tSQ1g3Q19hc1dEWElHSE55N0hsV0U1NjJNRGRrM2stbVZPRUNRSnE3RUZvZWl6MXF3eTRpRmt0dV9R?oc=5",
+      "published": "2027-01-01T08:30+09:00"
+    },
+    {
+      "id": "gn-4d37fd5eac",
+      "source": "뉴스",
+      "title": "병원비 30% 할인은 기본···국민·삼성·신한 '펫 카드' 혜택 따져보니",
+      "shop": "뉴스웨이",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Cd0QtdDdvQ0FReDJsSDFac0swc2Y3VTBoYTdnLUxmTzVPS0lySmVCN0xSQ1RMZ0ZEdElZWmJwaVh2MFZXRzdMWEhWckY5cGZObGZhT2pTTlhqdGJ0UGNuejFZdF9rM0lO?oc=5",
+      "published": "2027-01-01T08:27+09:00"
+    },
+    {
+      "id": "pp-b8d3541bcc",
+      "source": "뽐뿌",
+      "title": "[옥션] 컬쳐랜드5만 (46,550원/무료)",
+      "shop": "옥션",
+      "price": "46,550원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759940",
+      "published": "2027-01-01T08:10+09:00"
+    },
+    {
+      "id": "pp-3bd5b73e04",
+      "source": "뽐뿌",
+      "title": "[아워홈몰]온더고 골라담기 16개 삼성카드 모니모 링크(40,974원/무료)",
+      "shop": "아워홈몰",
+      "price": "40,974원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759939",
+      "published": "2027-01-01T08:07+09:00"
+    },
+    {
+      "id": "pp-16c00eb6b7",
+      "source": "뽐뿌",
+      "title": "[11번가] 밥알이 살아있는 백미밥 200g 24개 (25,800원/무료)",
+      "shop": "11번가",
+      "price": "25,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759938",
+      "published": "2027-01-01T04:57+09:00"
+    },
+    {
+      "id": "gn-7f22b7e8fe",
+      "source": "뉴스",
+      "title": "삼성전자 새해 파격 할인…최대 700만원 혜택, 갤럭시 S26까지 포함된 2027 삼세페 총정리",
+      "shop": "네이버 프리미엄콘텐츠",
+      "price": "",
+      "category": "삼성 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
+      "published": "2027-01-01T03:56+09:00"
+    },
     {
       "id": "pp-5bbfb41fdd",
       "source": "뽐뿌",
@@ -167,17 +277,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759923",
       "published": "2027-01-01T00:23+09:00"
-    },
-    {
-      "id": "gn-7f22b7e8fe",
-      "source": "뉴스",
-      "title": "삼성전자 새해 파격 할인…최대 700만원 혜택, 갤럭시 S26까지 포함된 2027 삼세페 총정리",
-      "shop": "네이버 프리미엄콘텐츠",
-      "price": "",
-      "category": "삼성 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
-      "published": "2026-12-31T23:21+09:00"
     },
     {
       "id": "pp-1fcf4e5b4b",
@@ -3203,105 +3302,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759044",
       "published": "2026-12-26T20:54+09:00"
-    },
-    {
-      "id": "pp-95d62a97f6",
-      "source": "뽐뿌",
-      "title": "[G마켓] 닥터지 레드 블레미쉬 포맨 진정 올인원 150ml (16,640원/무료)",
-      "shop": "G마켓",
-      "price": "16,640원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759043",
-      "published": "2026-12-26T20:48+09:00"
-    },
-    {
-      "id": "pp-5184c21535",
-      "source": "뽐뿌",
-      "title": "[11번가] 돼지 옛날 양념갈비 1KG 2팩 (16,900원/무료)",
-      "shop": "11번가",
-      "price": "16,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759042",
-      "published": "2026-12-26T20:32+09:00"
-    },
-    {
-      "id": "pp-f06715a263",
-      "source": "뽐뿌",
-      "title": "[롯데온] 마나도 3박 5일 NO쇼핑,NO팁 올인클루시브 포함 (686,300원/무료)",
-      "shop": "롯데온",
-      "price": "686,300원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759041",
-      "published": "2026-12-26T20:07+09:00"
-    },
-    {
-      "id": "gn-645c9f2718",
-      "source": "뉴스",
-      "title": "LG 모니터 12월 기획전, 카카오페이 BC카드 즉시할인 | is보험 토크",
-      "shop": "이즈보험",
-      "price": "",
-      "category": "LG 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jd1NtX0twTDB6OE5vZFNWNEJSeThWaTF2UnBFY2RGcFIyNnlpRjVLeU13TlZieEZJc1Bxc2RjV3NNVzRFQ2ZXQmNLRHNPUFdTaW1ycF9pUTBza1M2Sy1VS2Zn?oc=5",
-      "published": "2026-12-26T19:33+09:00"
-    },
-    {
-      "id": "pp-e6d0f4d4cc",
-      "source": "뽐뿌",
-      "title": "[쿠팡] 굳센 젖산마그네슘 14포 (5,800원/와우무료)",
-      "shop": "쿠팡",
-      "price": "5,800원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759013",
-      "published": "2026-12-26T16:44+09:00"
-    },
-    {
-      "id": "pp-77ab2b2ed9",
-      "source": "뽐뿌",
-      "title": "[자사몰] 쿤달 클리어런스 연말 세일(다양/4만이상무배)",
-      "shop": "자사몰",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759012",
-      "published": "2026-12-26T16:20+09:00"
-    },
-    {
-      "id": "pp-8075dc8366",
-      "source": "뽐뿌",
-      "title": "[네이버] 엘레나 질유산균 프로바이오틱스 60캡슐 2개 (68,990원/무료)",
-      "shop": "네이버",
-      "price": "68,990원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759011",
-      "published": "2026-12-26T16:14+09:00"
-    },
-    {
-      "id": "pp-663eb3e0a7",
-      "source": "뽐뿌",
-      "title": "[카카오선물하기] BHC 뿌링클+치즈볼+코카-콜라제로1.25L (20,500원 / 무료)",
-      "shop": "카카오선물하기",
-      "price": "20,500원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759010",
-      "published": "2026-12-26T16:07+09:00"
-    },
-    {
-      "id": "pp-ead7ab88d4",
-      "source": "뽐뿌",
-      "title": "[롯데온] 아임비타 이뮨샷 5입 4박스+4병 증정 (41,390원/무료)",
-      "shop": "롯데온",
-      "price": "41,390원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759009",
-      "published": "2026-12-26T15:52+09:00"
     }
   ]
 }
